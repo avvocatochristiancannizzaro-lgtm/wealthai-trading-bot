@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "25/12 22:02:21",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7649,
+    "Sicurezza": "72%",
+    "Spiegazione": "XRP è posizionato a ridosso della banda superiore con RSI neutrale: non sussistono i presupposti di sconto per un ingresso prudente."
+  },
+  {
+    "Data/Ora": "25/12 22:02:21",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 57.23,
+    "Sicurezza": "68%",
+    "Spiegazione": "Solana presenta un indicatore RSI neutrale vicino a 53. Manteniamo la posizione senza incrementare né liquidare."
+  },
+  {
+    "Data/Ora": "25/12 22:02:21",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1483.12,
+    "Sicurezza": "70%",
+    "Spiegazione": "Ethereum si mantiene stabile in lieve ascesa senza eccessi di ipercomprato. Si consiglia di conservare la posizione aperta in portafoglio."
+  },
+  {
+    "Data/Ora": "25/12 22:02:21",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46593.3,
+    "Sicurezza": "75%",
+    "Spiegazione": "Bitcoin viaggia sopra la media mobile e tocca la banda superiore, ma l'RSI a 64 non giustifica vendite repentine. Conviene mantenere."
+  },
+  {
     "Data/Ora": "25/12 21:46:48",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
