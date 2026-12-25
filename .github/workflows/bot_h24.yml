@@ -1,8 +1,10 @@
-name: WealthAI Trading Bot H24
+name: WealthAI Trading Bot H24 (Kraken)
 
 on:
   schedule:
+    # Si avvia automaticamente ogni 15 minuti, 24 ore su 24
     - cron: '*/15 * * * *'
+  # Permette l'avvio manuale con un clic per testare subito
   workflow_dispatch:
 
 permissions:
@@ -26,12 +28,12 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Esegui ciclo di analisi e trading
+      - name: Esegui ciclo di analisi e trading su Kraken
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          BINANCE_API_KEY: ${{ secrets.BINANCE_API_KEY }}
-          BINANCE_SECRET_KEY: ${{ secrets.BINANCE_SECRET_KEY }}
-          USA_TESTNET: "True"
+          KRAKEN_API_KEY: ${{ secrets.KRAKEN_API_KEY }}
+          KRAKEN_SECRET_KEY: ${{ secrets.KRAKEN_SECRET_KEY }}
+          USA_TESTNET: "False"
         run: |
           python -u ciclo_singolo.py
 
@@ -40,4 +42,4 @@ jobs:
           git config --local user.email "bot@wealthai.local"
           git config --local user.name "WealthAI Bot"
           git add -A
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Aggiornamento ciclo trading H24" && git push)
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Aggiornamento ciclo trading Kraken" && git push)
