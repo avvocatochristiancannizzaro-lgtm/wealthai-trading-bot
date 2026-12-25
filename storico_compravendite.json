@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "25/12 17:02:23",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7609,
+    "Sicurezza": "80%",
+    "Spiegazione": "XRP è sotto la media mobile senza configurazioni rialziste evidenti; è opportuno attendere prima di entrare a mercato."
+  },
+  {
+    "Data/Ora": "25/12 17:02:23",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 57.08,
+    "Sicurezza": "70%",
+    "Spiegazione": "Solana è debole ma l'RSI a 40 non è ancora in ipervenduto; manteniamo la posizione senza forzare vendite affrettate."
+  },
+  {
+    "Data/Ora": "25/12 17:02:23",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1475.74,
+    "Sicurezza": "75%",
+    "Spiegazione": "Ethereum si muove a metà del canale delle bande di Bollinger, consigliando il mantenimento in attesa di direzionalità."
+  },
+  {
+    "Data/Ora": "25/12 17:02:23",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46325.0,
+    "Sicurezza": "75%",
+    "Spiegazione": "Bitcoin mostra un trend neutro con RSI equilibrato; non ci sono motivi per vendere la posizione né per incrementarla."
+  },
+  {
     "Data/Ora": "25/12 16:46:45",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
