@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "25/12 16:32:11",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7585,
+    "Sicurezza": "72%",
+    "Spiegazione": "L'asset non e in portafoglio e si muove al di sotto della media SMA 20 senza segnali di rimbalzo; opportuno attendere conferme rialziste."
+  },
+  {
+    "Data/Ora": "25/12 16:32:11",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 57.01,
+    "Sicurezza": "65%",
+    "Spiegazione": "L'indicatore RSI e vicino a 36 ma non abbastanza scarico per giustificare nuovi acquisti ne ci sono segnali per chiudere la posizione."
+  },
+  {
+    "Data/Ora": "25/12 16:32:11",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1474.34,
+    "Sicurezza": "68%",
+    "Spiegazione": "Quotazione stabile sotto la SMA 20 con RSI a 43.4; conviene mantenere la posizione in portafoglio in attesa di un trend definito."
+  },
+  {
+    "Data/Ora": "25/12 16:32:11",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46234.3,
+    "Sicurezza": "70%",
+    "Spiegazione": "Il prezzo si trova al di sotto della media a 20 periodi con RSI neutrale a 42.3; non ci sono segnali di inversione o ipercomprato per vendere."
+  },
+  {
     "Data/Ora": "25/12 16:16:37",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
