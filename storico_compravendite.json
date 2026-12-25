@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "25/12 17:46:36",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7569,
+    "Sicurezza": "70%",
+    "Spiegazione": "Prezzo stabile sotto la media mobile e senza momentum direzionale. Non ci sono motivi per aprire una nuova posizione ora."
+  },
+  {
+    "Data/Ora": "25/12 17:46:36",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.9,
+    "Sicurezza": "70%",
+    "Spiegazione": "Solana si avvicina alla zona di ipervenduto e alla banda inferiore ma non ha ancora confermato un rimbalzo chiaro. Si consiglia di attendere."
+  },
+  {
+    "Data/Ora": "25/12 17:46:36",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1468.34,
+    "Sicurezza": "65%",
+    "Spiegazione": "Ethereum mostra un trend laterale debole senza segnali di ripartenza o di vendita urgente. Rimaniamo in attesa."
+  },
+  {
+    "Data/Ora": "25/12 17:46:36",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46200.0,
+    "Sicurezza": "65%",
+    "Spiegazione": "Bitcoin scambia poco sotto la media a 20 periodi con RSI neutrale. Conviene mantenere la posizione senza ulteriori acquisti."
+  },
+  {
     "Data/Ora": "25/12 17:32:05",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
