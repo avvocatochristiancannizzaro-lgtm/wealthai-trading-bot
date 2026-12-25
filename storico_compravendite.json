@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "25/12 10:35:32",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7755,
+    "Sicurezza": "80%",
+    "Spiegazione": "L'RSI supera la soglia di 70 segnalando eccesso rialzista. Non avendo la moneta in portafoglio, e' prudente aspettare prezzi piu vantaggiosi."
+  },
+  {
+    "Data/Ora": "25/12 10:35:32",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 58.33,
+    "Sicurezza": "75%",
+    "Spiegazione": "Quotazione vicina alla resistenza superiore con indicatori non favorevoli per un acquisto immediato. Si attende un test del supporto."
+  },
+  {
+    "Data/Ora": "25/12 10:35:32",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1513.72,
+    "Sicurezza": "85%",
+    "Spiegazione": "RSI superiore a 80 e prezzo oltre la banda di Bollinger superiore. Rischio correzione elevato a breve termine, meglio restare liquidi."
+  },
+  {
+    "Data/Ora": "25/12 10:35:32",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 47259.2,
+    "Sicurezza": "80%",
+    "Spiegazione": "Il prezzo e' a contatto con la banda superiore e l'RSI indica ipercomprato marcato. Conviene attendere uno storno verso la media mobile prima di entrare."
+  },
+  {
     "Data/Ora": "25/12 10:28:50",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
