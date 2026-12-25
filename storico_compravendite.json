@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "25/12 13:31:56",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7634,
+    "Sicurezza": "70%",
+    "Spiegazione": "Il prezzo si muove senza una direzione decisa all'interno del canale, suggerendo di rimanere alla finestra."
+  },
+  {
+    "Data/Ora": "25/12 13:31:56",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 57.41,
+    "Sicurezza": "68%",
+    "Spiegazione": "Il valore è prossimo alla banda inferiore ma l'RSI non evidenzia ancora un ipervenduto sufficiente per giustificare un rimbalzo affidabile."
+  },
+  {
+    "Data/Ora": "25/12 13:31:56",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1483.41,
+    "Sicurezza": "70%",
+    "Spiegazione": "Ethereum si trova in fase laterale al di sotto della media a 20 periodi; conviene attendere un segnale chiaro di recupero prima di entrare."
+  },
+  {
+    "Data/Ora": "25/12 13:31:56",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46365.1,
+    "Sicurezza": "75%",
+    "Spiegazione": "La posizione in portafoglio viene mantenuta: il prezzo si trova vicino al supporto inferiore ma senza segnali di ipercomprato che giustifichino la vendita."
+  },
+  {
     "Data/Ora": "25/12 13:17:06",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
