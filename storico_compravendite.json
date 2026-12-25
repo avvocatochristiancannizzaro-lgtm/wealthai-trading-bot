@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "25/12 11:32:08",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.772,
+    "Sicurezza": "65%",
+    "Spiegazione": "Il prezzo si trova vicino alla banda superiore con RSI oltre 61. Manca un chiaro segnale di breakout convincente per giustificare un acquisto immediato."
+  },
+  {
+    "Data/Ora": "25/12 11:32:08",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 58.24,
+    "Sicurezza": "65%",
+    "Spiegazione": "Quotazione a ridosso della resistenza superiore e oscillatore neutro-alto. Conviene aspettare un ritorno verso la media mobile prima di entrare."
+  },
+  {
+    "Data/Ora": "25/12 11:32:08",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1501.0,
+    "Sicurezza": "70%",
+    "Spiegazione": "ETH e vicino alla banda superiore con RSI a 65.95, indicando possibile esaurimento della spinta nel breve termine. Non ci sono estremi per comprare."
+  },
+  {
+    "Data/Ora": "25/12 11:32:08",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46971.7,
+    "Sicurezza": "65%",
+    "Spiegazione": "Il prezzo e sopra la media a 20 periodi ma l'RSI a 60 non offre un punto d'ingresso vantaggioso. Meglio attendere un consolidamento o un ritracciamento."
+  },
+  {
     "Data/Ora": "25/12 11:16:51",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
