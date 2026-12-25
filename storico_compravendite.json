@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "25/12 21:32:02",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7634,
+    "Sicurezza": "80%",
+    "Spiegazione": "L'asset non è in portafoglio e l'RSI a 54 non offre un punto d'ingresso a sconto o con forte slancio. Restiamo alla finestra."
+  },
+  {
+    "Data/Ora": "25/12 21:32:02",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 57.23,
+    "Sicurezza": "70%",
+    "Spiegazione": "Solana mantiene un trend stabile poco sopra la media mobile. Con RSI a 54 conviene attendere e preservare la posizione in portafoglio."
+  },
+  {
+    "Data/Ora": "25/12 21:32:02",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1481.94,
+    "Sicurezza": "75%",
+    "Spiegazione": "Ethereum consolida sopra la banda superiore con forza moderata; non ci sono segnali di debolezza né ipercomprato oltre 70."
+  },
+  {
+    "Data/Ora": "25/12 21:32:02",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46511.3,
+    "Sicurezza": "75%",
+    "Spiegazione": "Il prezzo si trova sopra la media a 20 periodi con RSI neutrale a 61. Manteniamo la posizione in attesa di segnali più decisi."
+  },
+  {
     "Data/Ora": "25/12 21:23:18",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
