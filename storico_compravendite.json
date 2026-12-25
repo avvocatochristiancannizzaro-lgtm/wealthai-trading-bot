@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "25/12 09:51:09",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7701,
+    "Sicurezza": "70%",
+    "Spiegazione": "Prezzo esteso oltre la banda superiore e RSI a 66: meglio attendere una fase di consolidamento."
+  },
+  {
+    "Data/Ora": "25/12 09:51:09",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 58.08,
+    "Sicurezza": "70%",
+    "Spiegazione": "Quotazione vicina alla banda superiore con RSI elevato: si raccomanda di attendere un calo prima di comprare."
+  },
+  {
+    "Data/Ora": "25/12 09:51:09",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1493.2,
+    "Sicurezza": "75%",
+    "Spiegazione": "Asset in forte ipercomprato non presente in portafoglio; mancano i presupposti tecnici per un acquisto a basso rischio."
+  },
+  {
+    "Data/Ora": "25/12 09:51:09",
+    "Moneta": "BTC",
+    "Azione": "VENDI",
+    "Prezzo (€)": 47053.8,
+    "Sicurezza": "85%",
+    "Spiegazione": "L'RSI sopra 71 e il prezzo oltre la banda superiore segnalano ipercomprato: ideale per incassare i guadagni."
+  },
+  {
     "Data/Ora": "25/12 08:34:07",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
