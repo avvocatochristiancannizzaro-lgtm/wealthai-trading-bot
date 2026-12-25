@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "25/12 11:16:51",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7716,
+    "Sicurezza": "74%",
+    "Spiegazione": "XRP sfiora la banda superiore di Bollinger con RSI sopra 60. E preferibile attendere un consolidamento o un supporto piu basso."
+  },
+  {
+    "Data/Ora": "25/12 11:16:51",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 58.22,
+    "Sicurezza": "72%",
+    "Spiegazione": "Solana scambia appena sotto la banda alta con forza moderata. Il rapporto rischio/rendimento non e ottimale per entrare ora."
+  },
+  {
+    "Data/Ora": "25/12 11:16:51",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1502.43,
+    "Sicurezza": "78%",
+    "Spiegazione": "Ethereum e vicino all'ipercomprato con RSI a 67 e a ridosso della resistenza superiore. Conviene attendere un ritracciamento."
+  },
+  {
+    "Data/Ora": "25/12 11:16:51",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46951.7,
+    "Sicurezza": "75%",
+    "Spiegazione": "Bitcoin si trova a meta strada verso la banda superiore con RSI neutrale. Mancano segnali evidenti di rimbalzo o rottura per comprare."
+  },
+  {
     "Data/Ora": "25/12 10:35:32",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
