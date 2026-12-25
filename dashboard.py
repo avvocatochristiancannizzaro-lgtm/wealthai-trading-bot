@@ -1,6 +1,5 @@
 import json
 import os
-from datetime import datetime
 import streamlit as st
 import plotly.graph_objects as go
 import pandas as pd
@@ -65,23 +64,81 @@ st.markdown("""
     }
 
     /* Card KPI compatte */
+    .kpi-card,
     div[data-testid="stMetric"] {
         background: rgba(15, 23, 42, 0.88);
         border: 1px solid rgba(148, 163, 184, 0.18);
         border-radius: 14px;
         padding: 12px 14px;
         box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+        margin-bottom: 10px;
     }
+    .kpi-label,
     div[data-testid="stMetric"] label {
         color: #94a3b8 !important;
         font-size: 0.72rem !important;
         letter-spacing: 0.04em;
         text-transform: uppercase;
+        display: block;
     }
+    .kpi-value,
     div[data-testid="stMetric"] [data-testid="stMetricValue"] {
         font-size: 1.2rem !important;
         font-weight: 700 !important;
         color: #f8fafc !important;
+        margin: 4px 0;
+    }
+    .kpi-sub {
+        font-size: 0.78rem;
+        color: #38bdf8;
+    }
+
+    /* Card crypto per griglia 2x2 su mobile */
+    .crypto-card {
+        background: rgba(15, 23, 42, 0.9);
+        border: 1px solid rgba(148, 163, 184, 0.18);
+        border-radius: 14px;
+        padding: 12px 13px;
+        margin-bottom: 10px;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+    }
+    .crypto-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 4px;
+    }
+    .crypto-name {
+        font-weight: 700;
+        font-size: 0.98rem;
+        color: #f8fafc;
+    }
+    .crypto-price {
+        font-size: 1.18rem;
+        font-weight: 700;
+        color: #ffffff;
+        margin-bottom: 3px;
+    }
+    .crypto-status {
+        font-size: 0.74rem;
+        color: #cbd5e1;
+        line-height: 1.25;
+    }
+    .pill-up {
+        background: rgba(34, 197, 94, 0.18);
+        color: #4ade80;
+        padding: 2px 7px;
+        border-radius: 999px;
+        font-size: 0.72rem;
+        font-weight: 600;
+    }
+    .pill-down {
+        background: rgba(239, 68, 68, 0.18);
+        color: #f87171;
+        padding: 2px 7px;
+        border-radius: 999px;
+        font-size: 0.72rem;
+        font-weight: 600;
     }
 
     /* Tabella coerente col tema scuro */
@@ -93,6 +150,7 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
+
 def carica_storico():
     if os.path.exists(FILE_STORICO_ORDINI):
         try:
@@ -101,6 +159,7 @@ def carica_storico():
         except Exception:
             return []
     return []
+
 
 st.title("💎 WealthAI • Monitor Cloud Kraken")
 st.caption("Il bot gira automaticamente su GitHub Actions ogni 15 minuti (a PC spento).")
@@ -117,10 +176,10 @@ errore_kraken = None
 try:
     ex = esecutore.connetti_exchange()
     bilancio = ex.fetch_balance()
-    eur_liquidi = float(bilancio.get('free', {}).get('EUR', 0.0) or 0.0)
+    eur_liquidi = float(bilancio.get("free", {}).get("EUR", 0.0) or 0.0)
     simboli_base = [s.split("/")[0] for s in getattr(config, "WATCHLIST_CRYPTO", config.CRYPTO_PRINCIPALI)]
     for k in simboli_base:
-        tot = float(bilancio.get('total', {}).get(k, 0.0) or 0.0)
+        tot = float(bilancio.get("total", {}).get(k, 0.0) or 0.0)
         if tot > 0.00001:
             monete_possedute.append({"Moneta": k, "Quantità": round(tot, 6)})
 except Exception as e:
@@ -129,32 +188,43 @@ except Exception as e:
 if errore_kraken:
     st.warning(f"Nota lettura saldo Kraken: {errore_kraken}")
 
-# --- PREZZI LIVE ---
+# --- PREZZI LIVE (GRIGLIA 2x2) ---
 simboli = getattr(config, "WATCHLIST_CRYPTO", config.CRYPTO_PRINCIPALI)
 mappa_prezzi = {}
+carte_crypto = []
 valore_crypto_eur = 0.0
 
-cols = st.columns(len(simboli))
-for i, sim in enumerate(simboli):
+for sim in simboli:
     try:
         df_s = analista.scarica_dati(sim, config.TIMEFRAME)
-        prezzo = float(df_s['close'].iloc[-1])
-        prezzo_prec = float(df_s['close'].iloc[0])
-        var_pct = ((prezzo - prezzo_prec) / prezzo_prec) * 100
-        mappa_prezzi[sim.split("/")[0]] = prezzo
-        colore = "#4ade80" if var_pct >= 0 else "#f87171"
-        with cols[i]:
-            st.markdown(f"""
-            <div class="crypto-card">
-                <div style="display:flex; justify-content:space-between;">
-                    <b>{sim.replace('/EUR', '')}</b>
-                    <span style="color:{colore}; font-weight:600;">{var_pct:+.2f}%</span>
-                </div>
-                <div style="font-size:1.35rem; font-weight:700; margin-top:6px;">€{prezzo:,.2f}</div>
-            </div>
-            """, unsafe_allow_html=True)
+        prezzo = float(df_s["close"].iloc[-1])
+        prezzo_prec = float(df_s["close"].iloc[0])
+        var_pct = ((prezzo - prezzo_prec) / prezzo_prec) * 100 if prezzo_prec else 0.0
+        base = sim.split("/")[0]
+        mappa_prezzi[base] = prezzo
+        carte_crypto.append((base, prezzo, var_pct))
     except Exception:
         pass
+
+if carte_crypto:
+    st.markdown("### 🏆 Criptovalute Monitorate (EUR)")
+    for i in range(0, len(carte_crypto), 2):
+        cols = st.columns(2)
+        for j, (nome, prezzo, var_pct) in enumerate(carte_crypto[i:i + 2]):
+            pill_class = "pill-up" if var_pct >= 0 else "pill-down"
+            segno = "+" if var_pct >= 0 else ""
+            prezzo_fmt = f"€{prezzo:,.2f}" if prezzo >= 10 else f"€{prezzo:,.4f}"
+            with cols[j]:
+                st.markdown(f"""
+                <div class="crypto-card">
+                    <div class="crypto-header">
+                        <span class="crypto-name">{nome}</span>
+                        <span class="{pill_class}">{segno}{var_pct:.2f}%</span>
+                    </div>
+                    <div class="crypto-price">{prezzo_fmt}</div>
+                    <div class="crypto-status">Coppia {nome}/EUR</div>
+                </div>
+                """, unsafe_allow_html=True)
 
 for m in monete_possedute:
     p = mappa_prezzi.get(m["Moneta"], 0.0)
@@ -207,12 +277,12 @@ with tab_pf:
 with tab_graf:
     scelta = st.selectbox("Seleziona criptovaluta:", simboli)
     df_g = analista.scarica_dati(scelta, config.TIMEFRAME)
-    df_g['Ora'] = pd.to_datetime(df_g['timestamp'], unit='ms')
+    df_g["Ora"] = pd.to_datetime(df_g["timestamp"], unit="ms")
     fig = go.Figure()
     fig.add_trace(go.Scatter(
-        x=df_g['Ora'], y=df_g['close'], mode='lines',
-        line=dict(color='#38bdf8', width=3, shape='spline'),
-        fill='tozeroy', fillcolor='rgba(56, 189, 248, 0.14)'
+        x=df_g["Ora"], y=df_g["close"], mode="lines",
+        line=dict(color="#38bdf8", width=3, shape="spline"),
+        fill="tozeroy", fillcolor="rgba(56, 189, 248, 0.14)"
     ))
     fig.update_layout(
         template="plotly_dark", height=340, margin=dict(l=0, r=0, t=10, b=0),
