@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "25/12 16:02:16",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.757,
+    "Sicurezza": "72%",
+    "Spiegazione": "XRP rimane debole sotto la media mobile senza segnali tecnici favorevoli all'ingresso. È consigliabile restare alla finestra."
+  },
+  {
+    "Data/Ora": "25/12 16:02:16",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.96,
+    "Sicurezza": "65%",
+    "Spiegazione": "La moneta si avvicina al supporto della banda inferiore con RSI a 36.8, ma manca ancora una chiara conferma di inversione per incrementare."
+  },
+  {
+    "Data/Ora": "25/12 16:02:16",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1470.3,
+    "Sicurezza": "68%",
+    "Spiegazione": "Ethereum consolida sopra la banda inferiore con RSI neutrale. Nessun segnale di vendita urgente o di nuovo acquisto, prudente attendere."
+  },
+  {
+    "Data/Ora": "25/12 16:02:16",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46176.0,
+    "Sicurezza": "70%",
+    "Spiegazione": "Il prezzo si trova sotto la media mobile di breve periodo ma non in ipervenduto estremo. Conviene mantenere la posizione aperta e attendere un segnale di ripartenza."
+  },
+  {
     "Data/Ora": "25/12 15:48:28",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
