@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "25/12 21:02:20",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7604,
+    "Sicurezza": "80%",
+    "Spiegazione": "Prezzo perfettamente allineato alla media mobile e privo di spunti direzionali. Non ci sono le condizioni per un ingresso."
+  },
+  {
+    "Data/Ora": "25/12 21:02:20",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.97,
+    "Sicurezza": "70%",
+    "Spiegazione": "Quotazione appena sotto la media a 20 periodi ma senza pressioni ribassiste gravi. La strategia piu saggia e attendere."
+  },
+  {
+    "Data/Ora": "25/12 21:02:20",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1472.96,
+    "Sicurezza": "75%",
+    "Spiegazione": "Movimento piatto al centro delle bande di Bollinger con oscillatore neutrale. Conviene mantenere la posizione in portafoglio."
+  },
+  {
+    "Data/Ora": "25/12 21:02:20",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46237.5,
+    "Sicurezza": "75%",
+    "Spiegazione": "Prezzo stabile vicino alla media mobile con RSI neutrale a 47. Non ci sono segnali di pericolo ne di ripartenza immediata."
+  },
+  {
     "Data/Ora": "25/12 20:46:46",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
