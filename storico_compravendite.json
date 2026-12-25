@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "25/12 23:32:04",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.764,
+    "Sicurezza": "60%",
+    "Spiegazione": "Oscillazioni ridotte a ridosso della media mobile. Si raccomanda prudenza e attesa di un trend piu definito."
+  },
+  {
+    "Data/Ora": "25/12 23:32:04",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 57.31,
+    "Sicurezza": "65%",
+    "Spiegazione": "Asset in portafoglio con andamento stabile sopra la media a 20 periodi. RSI a 52 non segnala ipercomprato, ideale mantenere."
+  },
+  {
+    "Data/Ora": "25/12 23:32:04",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1483.06,
+    "Sicurezza": "60%",
+    "Spiegazione": "Fase di equilibrio senza direzione chiara. Mancano catalizzatori tecnici o rimbalzi significativi dalle bande inferiori."
+  },
+  {
+    "Data/Ora": "25/12 23:32:04",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46588.0,
+    "Sicurezza": "60%",
+    "Spiegazione": "Prezzo in fase neutrale vicino alla media mobile e RSI a 55.7. Nessun eccesso di ipervenduto per giustificare un acquisto immediato."
+  },
+  {
     "Data/Ora": "25/12 23:16:45",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 47037.4,
     "Sicurezza": "70%",
     "Spiegazione": "Il prezzo si trova nella parte alta delle Bande di Bollinger con RSI a 61.74; non ci sono gli estremi per un acquisto a basso rischio."
-  },
-  {
-    "Data/Ora": "25/12 11:32:08",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.772,
-    "Sicurezza": "65%",
-    "Spiegazione": "Il prezzo si trova vicino alla banda superiore con RSI oltre 61. Manca un chiaro segnale di breakout convincente per giustificare un acquisto immediato."
-  },
-  {
-    "Data/Ora": "25/12 11:32:08",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 58.24,
-    "Sicurezza": "65%",
-    "Spiegazione": "Quotazione a ridosso della resistenza superiore e oscillatore neutro-alto. Conviene aspettare un ritorno verso la media mobile prima di entrare."
-  },
-  {
-    "Data/Ora": "25/12 11:32:08",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1501.0,
-    "Sicurezza": "70%",
-    "Spiegazione": "ETH e vicino alla banda superiore con RSI a 65.95, indicando possibile esaurimento della spinta nel breve termine. Non ci sono estremi per comprare."
-  },
-  {
-    "Data/Ora": "25/12 11:32:08",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46971.7,
-    "Sicurezza": "65%",
-    "Spiegazione": "Il prezzo e sopra la media a 20 periodi ma l'RSI a 60 non offre un punto d'ingresso vantaggioso. Meglio attendere un consolidamento o un ritracciamento."
   }
 ]
