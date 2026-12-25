@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "25/12 10:28:50",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7731,
+    "Sicurezza": "80%",
+    "Spiegazione": "Prezzo al di sopra della banda superiore e RSI prossimo a 69. Meglio attendere una fase di consolidamento o un ritorno verso la media mobile a 20 periodi."
+  },
+  {
+    "Data/Ora": "25/12 10:28:50",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 58.19,
+    "Sicurezza": "80%",
+    "Spiegazione": "Quotazione a ridosso della resistenza superiore con RSI a circa 63. Non emergono segnali di rimbalzo da ipervenduto per giustificare un acquisto prudente."
+  },
+  {
+    "Data/Ora": "25/12 10:28:50",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1500.87,
+    "Sicurezza": "85%",
+    "Spiegazione": "Ethereum ha toccato la banda alta con un RSI vicino a 75. Il rischio di correzione a breve termine è elevato; conviene attendere prezzi più bassi."
+  },
+  {
+    "Data/Ora": "25/12 10:28:50",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 47185.4,
+    "Sicurezza": "85%",
+    "Spiegazione": "Il prezzo si trova sopra la banda superiore di Bollinger con RSI a 74, indicando forte ipercomprato. Non avendo la moneta in portafoglio, è opportuno attendere un ritracciamento prima di comprare."
+  },
+  {
     "Data/Ora": "25/12 09:51:09",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
