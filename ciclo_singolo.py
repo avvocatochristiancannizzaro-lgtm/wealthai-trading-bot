@@ -1,9 +1,40 @@
+import json
+import os
 from datetime import datetime
 import analista
 import esecutore
 import tesoriere
 import config
-from main import registra_compravendite_su_file
+
+FILE_STORICO_ORDINI = "storico_compravendite.json"
+
+
+def registra_compravendite_su_file(piano: dict):
+    """Salva le decisioni e le operazioni eseguite nello storico JSON."""
+    storico = []
+    if os.path.exists(FILE_STORICO_ORDINI):
+        try:
+            with open(FILE_STORICO_ORDINI, "r", encoding="utf-8") as f:
+                storico = json.load(f)
+        except Exception:
+            storico = []
+
+    ora_str = datetime.now().strftime("%d/%m %H:%M:%S")
+    for op in piano.get("operazioni", []):
+        storico.insert(0, {
+            "Data/Ora": ora_str,
+            "Moneta": op["simbolo"].replace("/EUR", "").replace("/USDT", ""),
+            "Azione": op["azione"],
+            "Prezzo (€)": op["prezzo_attuale"],
+            "Sicurezza": f"{op['fiducia']}%",
+            "Spiegazione": op.get("spiegazione_semplice", "")
+        })
+
+    try:
+        with open(FILE_STORICO_ORDINI, "w", encoding="utf-8") as f:
+            json.dump(storico[:200], f, indent=2, ensure_ascii=False)
+    except Exception as e:
+        print(f"[AVVISO] Impossibile salvare lo storico ordini: {e}")
 
 
 def esegui_ciclo_singolo():
