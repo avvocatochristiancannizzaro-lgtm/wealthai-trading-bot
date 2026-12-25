@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "25/12 19:16:41",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7621,
+    "Sicurezza": "60%",
+    "Spiegazione": "Prezzo vicino alla banda superiore ma con RSI a 50.86, senza un impulso rialzista sufficientemente forte per giustificare un nuovo ingresso."
+  },
+  {
+    "Data/Ora": "25/12 19:16:41",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 57.0,
+    "Sicurezza": "60%",
+    "Spiegazione": "L'asset si muove a metà delle bande di Bollinger con RSI a 41.97. Non emergono segnali di ipervenduto estremo né di inversione ribassista."
+  },
+  {
+    "Data/Ora": "25/12 19:16:41",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1472.43,
+    "Sicurezza": "65%",
+    "Spiegazione": "Quotazione a ridosso della media a 20 periodi con oscillatore RSI neutrale a 45.27. Non ci sono motivi di vendita né di incremento."
+  },
+  {
+    "Data/Ora": "25/12 19:16:41",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46227.3,
+    "Sicurezza": "65%",
+    "Spiegazione": "Il prezzo è stabile attorno alla media mobile e l'RSI a 44.97 indica neutralità. Si mantiene la posizione in attesa di segnali direzionali più chiari."
+  },
+  {
     "Data/Ora": "25/12 19:02:15",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
