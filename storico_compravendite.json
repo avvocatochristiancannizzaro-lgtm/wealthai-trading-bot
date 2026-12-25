@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "25/12 22:32:07",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7652,
+    "Sicurezza": "60%",
+    "Spiegazione": "Movimento laterale con indicatori neutrali attorno alla media; non sono presenti segnali operativi chiari."
+  },
+  {
+    "Data/Ora": "25/12 22:32:07",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 57.43,
+    "Sicurezza": "70%",
+    "Spiegazione": "Asset già in portafoglio: l'RSI a 57 non indica ipercomprato né inversioni ribassiste, quindi manteniamo la posizione."
+  },
+  {
+    "Data/Ora": "25/12 22:32:07",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1488.66,
+    "Sicurezza": "65%",
+    "Spiegazione": "Quotazione vicina alla resistenza della banda superiore senza segnali di ipervenduto; conviene attendere un ritracciamento."
+  },
+  {
+    "Data/Ora": "25/12 22:32:07",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46679.7,
+    "Sicurezza": "65%",
+    "Spiegazione": "Il prezzo è a ridosso della banda superiore con RSI neutrale a 61, non ci sono condizioni convenienti per comprare ora."
+  },
+  {
     "Data/Ora": "25/12 22:16:50",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 47185.4,
     "Sicurezza": "85%",
     "Spiegazione": "Il prezzo si trova sopra la banda superiore di Bollinger con RSI a 74, indicando forte ipercomprato. Non avendo la moneta in portafoglio, è opportuno attendere un ritracciamento prima di comprare."
-  },
-  {
-    "Data/Ora": "25/12 09:51:09",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7701,
-    "Sicurezza": "70%",
-    "Spiegazione": "Prezzo esteso oltre la banda superiore e RSI a 66: meglio attendere una fase di consolidamento."
-  },
-  {
-    "Data/Ora": "25/12 09:51:09",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 58.08,
-    "Sicurezza": "70%",
-    "Spiegazione": "Quotazione vicina alla banda superiore con RSI elevato: si raccomanda di attendere un calo prima di comprare."
-  },
-  {
-    "Data/Ora": "25/12 09:51:09",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1493.2,
-    "Sicurezza": "75%",
-    "Spiegazione": "Asset in forte ipercomprato non presente in portafoglio; mancano i presupposti tecnici per un acquisto a basso rischio."
-  },
-  {
-    "Data/Ora": "25/12 09:51:09",
-    "Moneta": "BTC",
-    "Azione": "VENDI",
-    "Prezzo (€)": 47053.8,
-    "Sicurezza": "85%",
-    "Spiegazione": "L'RSI sopra 71 e il prezzo oltre la banda superiore segnalano ipercomprato: ideale per incassare i guadagni."
   }
 ]
