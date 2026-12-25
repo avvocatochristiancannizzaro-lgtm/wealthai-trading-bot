@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "25/12 18:46:52",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7609,
+    "Sicurezza": "80%",
+    "Spiegazione": "Non sono presenti segnali di ipervenduto ne rotture rialziste convincenti per giustificare un nuovo acquisto prudente."
+  },
+  {
+    "Data/Ora": "25/12 18:46:52",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 57.11,
+    "Sicurezza": "70%",
+    "Spiegazione": "Il titolo staziona sulla propria media mobile a 20 periodi senza segnali di ipercomprato o debolezza critica. E' opportuno mantenere l'asset."
+  },
+  {
+    "Data/Ora": "25/12 18:46:52",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1474.3,
+    "Sicurezza": "75%",
+    "Spiegazione": "Quotazione stabile al centro delle bande di oscillazione con volumi contenuti. Si consiglia di attendere conferme prima di intervenire."
+  },
+  {
+    "Data/Ora": "25/12 18:46:52",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46277.0,
+    "Sicurezza": "75%",
+    "Spiegazione": "Il prezzo e' neutrale e poco sopra la media a 20 periodi con RSI equilibrato. Conviene mantenere la posizione in portafoglio senza apportare modifiche."
+  },
+  {
     "Data/Ora": "25/12 18:32:04",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
