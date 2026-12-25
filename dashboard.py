@@ -19,27 +19,76 @@ st.set_page_config(
 
 st.markdown("""
 <style>
-    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
-    html, body, [class*="css"] { font-family: 'Inter', sans-serif; }
+    /* Nasconde barra superiore, toolbar e badge di Streamlit Cloud */
+    #MainMenu,
+    header,
+    footer,
+    [data-testid="stToolbar"],
+    [data-testid="stDecoration"],
+    [data-testid="stStatusWidget"],
+    .viewerBadge_container__r5tak,
+    .styles_viewerBadge__CvC9N {
+        display: none !important;
+    }
+
+    /* Riduce i margini per sembrare un'app nativa */
+    .block-container {
+        padding-top: 0.9rem !important;
+        padding-bottom: 2.2rem !important;
+        padding-left: 0.85rem !important;
+        padding-right: 0.85rem !important;
+        max-width: 100% !important;
+    }
+
+    /* Sfondo scuro uniforme control room */
     .stApp {
-        background: radial-gradient(circle at 15% 10%, #131c31 0%, #090d16 55%, #06080f 100%);
-        color: #f1f5f9;
+        background: radial-gradient(circle at top, #131c31 0%, #090d16 62%);
+        color: #f8fafc;
     }
-    .kpi-card {
-        background: linear-gradient(145deg, rgba(30, 41, 59, 0.65), rgba(15, 23, 42, 0.85));
-        border: 1px solid rgba(255, 255, 255, 0.09);
-        border-radius: 16px;
-        padding: 18px 20px;
+
+    /* Titolo più compatto su mobile */
+    h1 {
+        font-size: 1.55rem !important;
+        line-height: 1.15 !important;
+        margin-bottom: 0.35rem !important;
     }
-    .kpi-label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; color: #94a3b8; font-weight: 600; }
-    .kpi-value { font-size: 1.65rem; font-weight: 700; color: #ffffff; margin: 4px 0; }
-    .kpi-sub { font-size: 0.82rem; color: #38bdf8; }
-    .crypto-card {
-        background: rgba(22, 30, 46, 0.75);
-        border: 1px solid rgba(255, 255, 255, 0.08);
-        border-radius: 16px;
-        padding: 16px;
-        margin-bottom: 12px;
+
+    /* Bottone Aggiorna ben leggibile */
+    .stButton > button {
+        background: linear-gradient(135deg, #2563eb, #1d4ed8) !important;
+        color: #ffffff !important;
+        border: 1px solid rgba(147, 197, 253, 0.35) !important;
+        border-radius: 12px !important;
+        font-weight: 600 !important;
+        padding: 0.55rem 1rem !important;
+        width: 100%;
+    }
+
+    /* Card KPI compatte */
+    div[data-testid="stMetric"] {
+        background: rgba(15, 23, 42, 0.88);
+        border: 1px solid rgba(148, 163, 184, 0.18);
+        border-radius: 14px;
+        padding: 12px 14px;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+    }
+    div[data-testid="stMetric"] label {
+        color: #94a3b8 !important;
+        font-size: 0.72rem !important;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+    }
+    div[data-testid="stMetric"] [data-testid="stMetricValue"] {
+        font-size: 1.2rem !important;
+        font-weight: 700 !important;
+        color: #f8fafc !important;
+    }
+
+    /* Tabella coerente col tema scuro */
+    [data-testid="stDataFrame"] > div {
+        background: rgba(15, 23, 42, 0.92) !important;
+        border: 1px solid rgba(148, 163, 184, 0.2) !important;
+        border-radius: 12px !important;
     }
 </style>
 """, unsafe_allow_html=True)
