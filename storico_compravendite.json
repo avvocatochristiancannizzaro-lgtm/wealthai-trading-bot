@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "25/12 14:46:48",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7624,
+    "Sicurezza": "60%",
+    "Spiegazione": "La tendenza a 15 minuti e debole e priva di forza rialzista sufficiente per giustificare un acquisto."
+  },
+  {
+    "Data/Ora": "25/12 14:46:48",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 57.38,
+    "Sicurezza": "65%",
+    "Spiegazione": "Il prezzo e compresso verso la banda inferiore senza chiari pattern di inversione; meglio restare alla finestra."
+  },
+  {
+    "Data/Ora": "25/12 14:46:48",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1476.71,
+    "Sicurezza": "65%",
+    "Spiegazione": "Prezzo sotto la media mobile e indicatore RSI a 39.12; non sussistono le condizioni per un acquisto sicuro al momento."
+  },
+  {
+    "Data/Ora": "25/12 14:46:48",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46300.1,
+    "Sicurezza": "70%",
+    "Spiegazione": "La posizione attuale in portafoglio viene mantenuta: non ci sono segnali di ipercomprato per vendere ne rimbalzi chiari per incrementare."
+  },
+  {
     "Data/Ora": "25/12 14:32:10",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
