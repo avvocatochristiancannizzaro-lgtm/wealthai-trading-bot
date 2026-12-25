@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "25/12 21:46:48",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7648,
+    "Sicurezza": "70%",
+    "Spiegazione": "Non fa parte del portafoglio e non offre un punto di ingresso conveniente data la vicinanza alla banda superiore."
+  },
+  {
+    "Data/Ora": "25/12 21:46:48",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 57.31,
+    "Sicurezza": "70%",
+    "Spiegazione": "Solana e stabile e scambia poco sopra la media mobile. Non ci sono motivi per vendere o incrementare al momento."
+  },
+  {
+    "Data/Ora": "25/12 21:46:48",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1483.24,
+    "Sicurezza": "75%",
+    "Spiegazione": "Ethereum si trova vicino alla banda superiore senza eccessi di ipercomprato. Si consiglia di conservare l'asset in attesa di sviluppi."
+  },
+  {
+    "Data/Ora": "25/12 21:46:48",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46470.3,
+    "Sicurezza": "75%",
+    "Spiegazione": "Il prezzo e sopra la media a 20 periodi con RSI neutrale a 57. Conviene mantenere la posizione in portafoglio senza intervenire."
+  },
+  {
     "Data/Ora": "25/12 21:32:02",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
