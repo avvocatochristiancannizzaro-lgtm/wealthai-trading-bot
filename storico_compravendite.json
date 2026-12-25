@@ -1,0 +1,34 @@
+[
+  {
+    "Data/Ora": "25/12 08:34:07",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7648,
+    "Sicurezza": "65%",
+    "Spiegazione": "Oscillatori in zona neutrale e volatilità contenuta. È preferibile attendere un pullback verso i supporti prima di aprire posizioni."
+  },
+  {
+    "Data/Ora": "25/12 08:34:07",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 57.86,
+    "Sicurezza": "68%",
+    "Spiegazione": "Il movimento è positivo ma vicino alla resistenza superiore. Mancano le condizioni di sconto o rottura netta per comprare."
+  },
+  {
+    "Data/Ora": "25/12 08:34:07",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1480.0,
+    "Sicurezza": "70%",
+    "Spiegazione": "Il prezzo è a ridosso della banda superiore con RSI a circa 65. Entrare ora comporterebbe un rischio eccessivo di ritracciamento."
+  },
+  {
+    "Data/Ora": "25/12 08:34:07",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46537.1,
+    "Sicurezza": "75%",
+    "Spiegazione": "La posizione in portafoglio è solida sopra la media mobile. L'RSI a 60 non richiede prese di profitto immediate, conviene mantenere."
+  }
+]
