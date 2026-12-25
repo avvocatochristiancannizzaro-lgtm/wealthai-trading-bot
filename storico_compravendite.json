@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "25/12 13:17:06",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7631,
+    "Sicurezza": "50%",
+    "Spiegazione": "Il movimento laterale-ribassista non presenta conferme rialziste sufficienti; è prudente attendere un segnale di inversione più marcato."
+  },
+  {
+    "Data/Ora": "25/12 13:17:06",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 57.46,
+    "Sicurezza": "55%",
+    "Spiegazione": "La pressione ribassista persiste sotto la media mobile e l'oscillatore non ha ancora toccato livelli ottimali di ipervenduto per acquistare con sicurezza."
+  },
+  {
+    "Data/Ora": "25/12 13:17:06",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1481.84,
+    "Sicurezza": "55%",
+    "Spiegazione": "Il prezzo si trova vicino al supporto ma l'RSI sopra 41 non evidenzia ancora un chiaro segnale di esaurimento della discesa."
+  },
+  {
+    "Data/Ora": "25/12 13:17:06",
+    "Moneta": "BTC",
+    "Azione": "COMPRA",
+    "Prezzo (€)": 46320.2,
+    "Sicurezza": "74%",
+    "Spiegazione": "L'indicatore RSI è sceso sotto 36 e il prezzo ha perforato al ribasso la banda inferiore, creando i presupposti per un pronto rimbalzo tecnico."
+  },
+  {
     "Data/Ora": "25/12 13:02:21",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
