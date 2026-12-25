@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "25/12 15:48:28",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7558,
+    "Sicurezza": "70%",
+    "Spiegazione": "L'RSI a 36.18 non scende sotto la soglia richiesta di 36 e il prezzo resta sotto la media mobile a 20 periodi."
+  },
+  {
+    "Data/Ora": "25/12 15:48:28",
+    "Moneta": "SOL",
+    "Azione": "COMPRA",
+    "Prezzo (€)": 56.82,
+    "Sicurezza": "88%",
+    "Spiegazione": "Forte ipervenduto con RSI a 31.72 a ridosso della banda inferiore di Bollinger e prime candele di reazione positiva."
+  },
+  {
+    "Data/Ora": "25/12 15:48:28",
+    "Moneta": "ETH",
+    "Azione": "COMPRA",
+    "Prezzo (€)": 1465.61,
+    "Sicurezza": "85%",
+    "Spiegazione": "RSI a 33.88 vicino al supporto della banda inferiore con accenno di recupero, configurando un segnale rialzista affidabile."
+  },
+  {
+    "Data/Ora": "25/12 15:48:28",
+    "Moneta": "BTC",
+    "Azione": "COMPRA",
+    "Prezzo (€)": 46078.6,
+    "Sicurezza": "85%",
+    "Spiegazione": "Il prezzo sta rimbalzando sopra la banda inferiore con RSI a 35.25 in ripartenza, offrendo un ottimo punto di acquisto o accumulo."
+  },
+  {
     "Data/Ora": "25/12 15:33:19",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
