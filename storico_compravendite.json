@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "25/12 11:46:58",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7736,
+    "Sicurezza": "70%",
+    "Spiegazione": "Il token naviga poco sotto la banda superiore con RSI neutro-alto; è preferibile aspettare un supporto più solido prima di comprare."
+  },
+  {
+    "Data/Ora": "25/12 11:46:58",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 58.31,
+    "Sicurezza": "68%",
+    "Spiegazione": "Quotazione a ridosso della resistenza della banda superiore con RSI a 61; mancano le condizioni di sconto o rottura netta richieste per entrare."
+  },
+  {
+    "Data/Ora": "25/12 11:46:58",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1502.42,
+    "Sicurezza": "75%",
+    "Spiegazione": "L'RSI a 66.54 indica una spinta vicina all'ipercomprato a ridosso della banda superiore; conviene attendere un ritracciamento verso la media mobile."
+  },
+  {
+    "Data/Ora": "25/12 11:46:58",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 47037.4,
+    "Sicurezza": "70%",
+    "Spiegazione": "Il prezzo si trova nella parte alta delle Bande di Bollinger con RSI a 61.74; non ci sono gli estremi per un acquisto a basso rischio."
+  },
+  {
     "Data/Ora": "25/12 11:32:08",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
