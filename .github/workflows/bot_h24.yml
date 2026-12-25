@@ -3,7 +3,7 @@ name: WealthAI Trading Bot H24 (Kraken)
 on:
   schedule:
     # Si avvia automaticamente ogni 15 minuti, 24 ore su 24
-     cron: '*/15 * * * *'
+    - cron: '*/15 * * * *'
   # Permette l'avvio manuale con un clic per testare subito
   workflow_dispatch:
 
