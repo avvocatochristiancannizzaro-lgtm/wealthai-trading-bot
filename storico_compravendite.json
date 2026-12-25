@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "25/12 22:16:50",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7698,
+    "Sicurezza": "70%",
+    "Spiegazione": "Prezzo a contatto con la banda superiore e RSI a 64; mancano i presupposti per un acquisto a sconto o segnali di rimbalzo dalla media."
+  },
+  {
+    "Data/Ora": "25/12 22:16:50",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 57.79,
+    "Sicurezza": "75%",
+    "Spiegazione": "L'asset è in portafoglio e vicino all'ipercomprato ma mantiene forza rialzista. Manteniamo la posizione proteggendo i guadagni con lo stop loss."
+  },
+  {
+    "Data/Ora": "25/12 22:16:50",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1496.6,
+    "Sicurezza": "78%",
+    "Spiegazione": "RSI sopra 71 ed estensione oltre la banda superiore. Si consiglia prudenza e attesa di un consolidamento prima di considerare ingressi."
+  },
+  {
+    "Data/Ora": "25/12 22:16:50",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46940.0,
+    "Sicurezza": "80%",
+    "Spiegazione": "Il prezzo è in forte ipercomprato sopra la banda superiore con RSI a 74. Acquistare ora comporterebbe un rischio elevato di ritracciamento."
+  },
+  {
     "Data/Ora": "25/12 22:04:09",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 47053.8,
     "Sicurezza": "85%",
     "Spiegazione": "L'RSI sopra 71 e il prezzo oltre la banda superiore segnalano ipercomprato: ideale per incassare i guadagni."
-  },
-  {
-    "Data/Ora": "25/12 08:34:07",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7648,
-    "Sicurezza": "65%",
-    "Spiegazione": "Oscillatori in zona neutrale e volatilità contenuta. È preferibile attendere un pullback verso i supporti prima di aprire posizioni."
-  },
-  {
-    "Data/Ora": "25/12 08:34:07",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 57.86,
-    "Sicurezza": "68%",
-    "Spiegazione": "Il movimento è positivo ma vicino alla resistenza superiore. Mancano le condizioni di sconto o rottura netta per comprare."
-  },
-  {
-    "Data/Ora": "25/12 08:34:07",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1480.0,
-    "Sicurezza": "70%",
-    "Spiegazione": "Il prezzo è a ridosso della banda superiore con RSI a circa 65. Entrare ora comporterebbe un rischio eccessivo di ritracciamento."
-  },
-  {
-    "Data/Ora": "25/12 08:34:07",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46537.1,
-    "Sicurezza": "75%",
-    "Spiegazione": "La posizione in portafoglio è solida sopra la media mobile. L'RSI a 60 non richiede prese di profitto immediate, conviene mantenere."
   }
 ]
