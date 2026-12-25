@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "25/12 17:25:28",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7584,
+    "Sicurezza": "72%",
+    "Spiegazione": "Non presente in portafoglio, XRP viaggia a metà del canale senza una chiara rottura rialzista che giustifichi un ingresso."
+  },
+  {
+    "Data/Ora": "25/12 17:25:28",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.93,
+    "Sicurezza": "65%",
+    "Spiegazione": "L'oscillatore RSI è vicino alla zona di ipervenduto ma non abbastanza scarico da garantire un rimbalzo sicuro; meglio mantenere e monitorare."
+  },
+  {
+    "Data/Ora": "25/12 17:25:28",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1469.81,
+    "Sicurezza": "68%",
+    "Spiegazione": "Ethereum si mantiene stabile all'interno delle bande di oscillazione; non ci sono segnali sufficienti per vendere o incrementare."
+  },
+  {
+    "Data/Ora": "25/12 17:25:28",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46281.0,
+    "Sicurezza": "70%",
+    "Spiegazione": "Il prezzo si trova poco sotto la media a breve termine con RSI neutrale; si consiglia di mantenere la posizione senza ulteriori acquisti."
+  },
+  {
     "Data/Ora": "25/12 17:16:53",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
