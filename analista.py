@@ -12,9 +12,7 @@ client = genai.Client(api_key=config.GEMINI_API_KEY)
 FILE_QUOTA_AI = "quota_ai_giornaliera.json"
 
 
-# --- CONTROLLO QUOTA GRATUITA GOOGLE AI STUDIO ---
 def controlla_e_registra_quota_ai():
-    """Impedisce di superare il limite giornaliero gratuito delle API di Google."""
     oggi = str(date.today())
     limite_giornaliero = getattr(config, "MAX_CHIAMATE_AI_GIORNO", 240)
     dati = {"data": oggi, "chiamate": 0}
@@ -30,8 +28,7 @@ def controlla_e_registra_quota_ai():
 
     if dati["chiamate"] >= limite_giornaliero:
         raise RuntimeError(
-            f"Limite giornaliero di sicurezza AI raggiunto ({dati['chiamate']}/{limite_giornaliero}). "
-            "Il bot riprenderà automaticamente domani a mezzanotte senza costi."
+            f"Limite giornaliero di sicurezza AI raggiunto ({dati['chiamate']}/{limite_giornaliero})."
         )
 
     dati["chiamate"] += 1
@@ -42,13 +39,12 @@ def controlla_e_registra_quota_ai():
         pass
 
 
-# --- SCHEMI STRUTTURATI PER L'INTELLIGENZA ARTIFICIALE ---
 class OperazioneSingola(BaseModel):
-    simbolo: str = Field(description="Coppia esatta es. 'BTC/USDT'")
+    simbolo: str = Field(description="Coppia esatta es. 'BTC/EUR'")
     azione: str = Field(description="Esattamente 'COMPRA', 'VENDI' o 'ATTENDI'")
-    prezzo_attuale: float = Field(description="Prezzo attuale di riferimento")
-    stop_loss: float = Field(description="Prezzo di uscita di sicurezza (1.2%-1.5% sotto il prezzo)")
-    take_profit: float = Field(description="Prezzo obiettivo di guadagno (1.5%-2.2% sopra il prezzo)")
+    prezzo_attuale: float = Field(description="Prezzo attuale di riferimento in EUR")
+    stop_loss: float = Field(description="Prezzo di uscita di sicurezza (1.5%-2% sotto il prezzo)")
+    take_profit: float = Field(description="Prezzo obiettivo di guadagno (2.5%-3.5% sopra il prezzo)")
     fiducia: int = Field(description="Livello di sicurezza da 1 a 100")
     spiegazione_semplice: str = Field(description="Spiegazione chiara in italiano semplice (max 2 righe)")
 
@@ -58,12 +54,9 @@ class PianoMercato(BaseModel):
     operazioni: list[OperazioneSingola] = Field(description="Lista delle decisioni per ciascuna criptovaluta analizzata")
 
 
-# --- SCARICAMENTO DATI E CALCOLO INDICATORI ---
 def scarica_dati(simbolo: str, timeframe: str = None, limite: int = 100) -> pd.DataFrame:
     tf = timeframe or config.TIMEFRAME
-    exchange = ccxt.binance({'enableRateLimit': True})
-    if config.USA_TESTNET:
-        exchange.set_sandbox_mode(True)
+    exchange = ccxt.kraken({'enableRateLimit': True})
 
     ohlcv = exchange.fetch_ohlcv(simbolo, timeframe=tf, limit=limite)
     df = pd.DataFrame(ohlcv, columns=['timestamp', 'open', 'high', 'low', 'close', 'volume'])
@@ -85,9 +78,7 @@ def _estrai_bollinger(df: pd.DataFrame, riga: pd.Series) -> tuple[float, float]:
     return bbl, bbu
 
 
-# --- SCANSIONE VELOCE SENZA CONSUMARE CHIAMATE AI ---
 def scansiona_tutto_il_mercato(lista_simboli: list[str], timeframe: str = None) -> tuple[pd.DataFrame, str]:
-    """Calcola prezzi, variazioni e stato tecnico localmente senza usare quota Gemini."""
     tf = timeframe or config.TIMEFRAME
     righe = []
     riassunto_testuale = []
@@ -102,8 +93,8 @@ def scansiona_tutto_il_mercato(lista_simboli: list[str], timeframe: str = None) 
             rsi = float(ultimo['RSI_14']) if pd.notna(ultimo['RSI_14']) else 50.0
             sma = float(ultimo['SMA_20']) if pd.notna(ultimo['SMA_20']) else prezzo
 
-            if rsi < 42:
-                situazione = "🟢 Prezzo scontato (Opportunità)"
+            if rsi < 32:
+                situazione = "🟢 Prezzo basso (Ipervenduto)"
             elif rsi > 68:
                 situazione = "🔴 Prezzo alto (Ipercomprato)"
             elif prezzo > sma:
@@ -111,17 +102,17 @@ def scansiona_tutto_il_mercato(lista_simboli: list[str], timeframe: str = None) 
             else:
                 situazione = "⏸️ Fase laterale"
 
-            nome = simbolo.replace("/USDT", "")
+            nome = simbolo.replace("/EUR", "")
             righe.append({
                 "Coppia": simbolo,
                 "Criptovaluta": nome,
-                "Prezzo ($)": prezzo,
+                "Prezzo (€)": prezzo,
                 "Andamento %": var_pct,
                 "RSI": round(rsi, 1),
                 "Situazione": situazione
             })
             riassunto_testuale.append(
-                f"- {nome} ({simbolo}): prezzo ${prezzo:,.2f}, variazione {var_pct:+.2f}%, RSI={rsi:.1f}, stato: {situazione}"
+                f"- {nome} ({simbolo}): prezzo €{prezzo:,.2f}, variazione {var_pct:+.2f}%, RSI={rsi:.1f}, stato: {situazione}"
             )
         except Exception as e:
             riassunto_testuale.append(f"- {simbolo}: errore lettura dati ({e})")
@@ -129,18 +120,15 @@ def scansiona_tutto_il_mercato(lista_simboli: list[str], timeframe: str = None) 
     return pd.DataFrame(righe), "\n".join(riassunto_testuale)
 
 
-# --- ANALISI MULTI-ASSET CON GEMINI (PROFILO DINAMICO E REATTIVO) ---
 def analizza_tutto_e_decidi(
     lista_simboli: list[str],
     portafoglio_attuale: dict,
     timeframe: str = None
 ) -> dict:
     tf = timeframe or config.TIMEFRAME
-    # Estende l'analisi a tutta la watchlist configurata se disponibile
-    simboli_da_analizzare = getattr(config, "WATCHLIST_CRYPTO", lista_simboli)
     dettagli_mercato = []
 
-    for simbolo in simboli_da_analizzare:
+    for simbolo in lista_simboli:
         try:
             df = scarica_dati(simbolo, tf, limite=100)
             ultimo = df.iloc[-1]
@@ -148,10 +136,9 @@ def analizza_tutto_e_decidi(
             bbl, bbu = _estrai_bollinger(df, ultimo)
             rsi = float(ultimo['RSI_14']) if pd.notna(ultimo['RSI_14']) else 50.0
             sma = float(ultimo['SMA_20']) if pd.notna(ultimo['SMA_20']) else float(ultimo['close'])
-            var_candela = ((float(ultimo['close']) - float(precedente['close'])) / float(precedente['close'])) * 100
 
             dettagli_mercato.append(
-                f"Asset: {simbolo} | Prezzo: {ultimo['close']:.4f} (Var ultima candela: {var_candela:+.2f}%) | "
+                f"Asset: {simbolo} | Prezzo: {ultimo['close']:.4f} EUR (Prec: {precedente['close']:.4f}) | "
                 f"RSI(14): {rsi:.2f} | SMA(20): {sma:.4f} | BB_Inf: {bbl:.4f} | BB_Sup: {bbu:.4f}"
             )
         except Exception as e:
@@ -160,19 +147,16 @@ def analizza_tutto_e_decidi(
     controlla_e_registra_quota_ai()
 
     prompt = f"""
-    Sei un trader quantitativo attivo e dinamico (Timeframe {tf}). Il tuo obiettivo è cogliere le buone
-    opportunità di breve periodo su tutto il paniere crypto mantenendo sempre la protezione tramite Stop-Loss e Take-Profit.
+    Sei un analista finanziario quantitativo prudente. Analizza le criptovalute seguenti (Timeframe {tf}, quotate in EUR su Kraken)
+    e il portafoglio attuale dell'utente per decidere cosa fare su ciascuna moneta.
 
     Portafoglio attuale: {json.dumps(portafoglio_attuale, ensure_ascii=False)}
 
-    Regole operative bilanciate:
-    1. Scegli 'COMPRA' quando una moneta NON è già in portafoglio e presenta una di queste due condizioni:
-       - Ritracciamento/Prezzo scontato: RSI < 44 oppure prezzo vicino/sotto la banda inferiore BB_Inf con accenno di tenuta.
-       - Slancio rialzista sano: prezzo sopra SMA_20 (o in risalita dall'ultima candela) con RSI compreso tra 45 e 62 (non ancora in ipercomprato).
-       Non essere eccessivamente passivo: se ci sono segnali tecnici validi su 1 o 2 monete, cogli l'opportunità.
-    2. Scegli 'VENDI' se la moneta è già in portafoglio e mostra ipercomprato (RSI > 68) o chiara inversione ribassista sotto SMA_20.
-    3. Scegli 'ATTENDI' solo se la moneta è in ipercomprato (RSI > 64 senza averla in portafoglio) oppure completamente piatta senza direzione.
-    4. Imposta sempre stop_loss tra 1.2% e 1.5% sotto il prezzo attuale, e take_profit tra 1.5% e 2.2% sopra il prezzo attuale (target rapidi adatti al timeframe {tf}).
+    Regole operative ferree:
+    1. Scegli 'COMPRA' solo se c'è un chiaro segnale di rimbalzo o trend rialzista (es. RSI < 36 vicino alla banda inferiore o rottura rialzista sopra SMA_20).
+    2. Scegli 'VENDI' se la moneta è già in portafoglio e mostra ipercomprato (RSI > 70) o inversione ribassista.
+    3. Altrimenti scegli 'ATTENDI'.
+    4. Imposta sempre stop_loss tra 1.5% e 2.0% sotto il prezzo attuale, e take_profit tra 2.5% e 3.5% sopra il prezzo attuale.
     5. Scrivi spiegazioni chiare in italiano semplice, comprensibili anche a chi non è esperto.
 
     Dati tecnici rilevati:
@@ -192,19 +176,18 @@ def analizza_tutto_e_decidi(
     return piano.model_dump()
 
 
-# --- ASSISTENTE CHAT PER LA DASHBOARD ---
 def chiedi_all_assistente(domanda: str, contesto_mercato: str, monete_possedute: list) -> str:
     controlla_e_registra_quota_ai()
 
     prompt = f"""
-    Sei l'assistente finanziario personale dell'utente dentro la sua dashboard crypto.
+    Sei l'assistente finanziario personale dell'utente dentro la sua dashboard crypto (exchange Kraken, valuta EUR).
     Rispondi in italiano chiaro, amichevole e sintetico (massimo 5-6 righe), basandoti sui dati reali forniti.
     Ricorda sempre la prudenza e non promettere mai guadagni garantiti.
 
     Situazione attuale delle criptovalute principali:
     {contesto_mercato}
 
-    Monete attualmente possedute nel portafoglio Binance dell'utente:
+    Monete attualmente possedute nel portafoglio Kraken dell'utente:
     {json.dumps(monete_possedute, ensure_ascii=False)}
 
     Domanda dell'utente:
@@ -218,7 +201,6 @@ def chiedi_all_assistente(domanda: str, contesto_mercato: str, monete_possedute:
     return risposta.text.strip()
 
 
-# --- COMPATIBILITÀ CON EVENTUALI SCRIPT SINGOLI ---
 def esegui_analisi() -> dict:
     simbolo_default = getattr(config, "SIMBOLO", config.CRYPTO_PRINCIPALI[0])
     piano = analizza_tutto_e_decidi([simbolo_default], {}, config.TIMEFRAME)

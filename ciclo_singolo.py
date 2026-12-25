@@ -7,10 +7,9 @@ from main import registra_compravendite_su_file
 
 
 def esegui_ciclo_singolo():
-    modalita = "TESTNET (PROVA)" if config.USA_TESTNET else "CONTO REALE"
     ora = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
     print("=====================================================")
-    print(f"💎 WEALTHAI • CICLO CLOUD GITHUB ACTIONS ({modalita})")
+    print("💎 WEALTHAI • CICLO CLOUD GITHUB ACTIONS (KRAKEN)")
     print(f"Avviato alle: {ora} | Timeframe: {config.TIMEFRAME}")
     print("=====================================================")
 
@@ -26,7 +25,7 @@ def esegui_ciclo_singolo():
     for op in piano.get("operazioni", []):
         print(
             f"   • {op['simbolo']}: {op['azione']} "
-            f"(Prezzo: ${op['prezzo_attuale']:,.2f} | Fiducia: {op['fiducia']}%)"
+            f"(Prezzo: €{op['prezzo_attuale']:,.2f} | Fiducia: {op['fiducia']}%)"
         )
 
     esiti = esecutore.esegui_piano_completo(piano)

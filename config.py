@@ -4,21 +4,27 @@ from dotenv import load_dotenv
 load_dotenv()
 
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
-BINANCE_API_KEY = os.getenv("BINANCE_API_KEY")
-BINANCE_SECRET_KEY = os.getenv("BINANCE_SECRET_KEY")
-USA_TESTNET = os.getenv("USA_TESTNET", "True").lower() == "true"
+KRAKEN_API_KEY = os.getenv("KRAKEN_API_KEY")
+KRAKEN_SECRET_KEY = os.getenv("KRAKEN_SECRET_KEY")
+USA_TESTNET = False  # Kraken opera in reale con il tuo saldo
 
-# Asset monitorati
-CRYPTO_PRINCIPALI = ["BTC/USDT", "ETH/USDT", "SOL/USDT", "BNB/USDT"]
-ALTRE_CRYPTO = ["XRP/USDT", "LINK/USDT", "ADA/USDT", "DOGE/USDT", "PAXG/USDT"]
-WATCHLIST_CRYPTO = CRYPTO_PRINCIPALI + ALTRE_CRYPTO
+# Watchlist principale su Kraken in EUR
+WATCHLIST_CRYPTO = [
+    "BTC/EUR",   # Bitcoin
+    "ETH/EUR",   # Ethereum
+    "SOL/EUR",   # Solana
+    "XRP/EUR",   # Ripple
+]
+CRYPTO_PRINCIPALI = WATCHLIST_CRYPTO
 
-# Parametri operativi e gestione del rischio
+SIMBOLO = "BTC/EUR"
 TIMEFRAME = "15m"
-CAPITALE_OPERATIVO_USDT = 100.0
-STOP_EMERGENZA_USDT = 85.0
-SOGLIA_TESORIERE_USDT = 110.0
+VALUTA_QUOTE = "EUR"
 
-# Protezione quota gratuita Google AI Studio
-INTERVALLO_CONTROLLO_SEC = 300     # 1 ciclo ogni 5 minuti (max 288 cicli in 24 ore)
-MAX_CHIAMATE_AI_GIORNO = 240       # Tetto di sicurezza giornaliero (reset a mezzanotte)
+# Parametri calibrati sul capitale reale (~40,68 EUR)
+CAPITALE_OPERATIVO_EUR = 40.0
+STOP_EMERGENZA_EUR = 32.0         # Kill-Switch: ferma tutto se il capitale totale scende sotto 32 EUR
+SOGLIA_TESORIERE_EUR = 45.0       # Registra un profitto appena superi i 45 EUR liquidi
+QUOTA_PER_OPERAZIONE = 0.50       # Investe max il 50% (~20 EUR) per singola operazione
+INTERVALLO_CONTROLLO_SEC = 180    # 1 controllo ogni 3 minuti
+MAX_CHIAMATE_AI_GIORNO = 240
