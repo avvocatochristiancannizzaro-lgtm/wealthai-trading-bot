@@ -25,9 +25,12 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.wear.compose.foundation.lazy.ScalingLazyColumn
@@ -61,6 +64,7 @@ data class WatchSnapshot(
     val tickers: List<WatchTicker> = emptyList(),
     val holdings: List<HoldingItem> = emptyList(),
     val eurFree: Double = 0.0,
+    val cryptoEur: Double = 0.0,
     val totalEur: Double = 0.0,
     val pnlEur: Double = 0.0,
     val pnlPct: Double = 0.0,
@@ -97,66 +101,105 @@ private fun WealthAiWatchApp() {
         refresh()
     }
 
-    val bg = Color(0xFF090D16)
+    val bgBrush = Brush.verticalGradient(
+        colors = listOf(Color(0xFF101B33), Color(0xFF070B14))
+    )
     val cardBg = Color(0xFF0F172A)
-    val border = Color(0x3394A3B8)
+    val border = Color(0x3894A3B8)
     val accent = Color(0xFF2563EB)
 
     Box(
         modifier = Modifier
             .fillMaxSize()
-            .background(bg)
+            .background(bgBrush)
     ) {
         ScalingLazyColumn(
             state = listState,
             modifier = Modifier.fillMaxSize(),
-            contentPadding = PaddingValues(horizontal = 10.dp, vertical = 24.dp),
+            contentPadding = PaddingValues(horizontal = 14.dp, vertical = 34.dp),
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.spacedBy(8.dp)
         ) {
+            // --- CARD RIEPILOGO PATRIMONIO (NIENTE SOVRAPPOSIZIONI) ---
             item {
-                val pnlColor = if (state.pnlEur >= 0.0) Color(0xFF4ADE80) else Color(0xFFF87171)
-                Text(
-                    text = "WealthAI",
-                    color = Color(0xFF38BDF8),
-                    fontSize = 15.sp,
-                    fontWeight = FontWeight.Bold,
-                    textAlign = TextAlign.Center
-                )
-                Text(
-                    text = "Totale: ${String.format(Locale.ITALY, "€%.2f", state.totalEur)}",
-                    color = Color.White,
-                    fontSize = 14.sp,
-                    fontWeight = FontWeight.Bold,
-                    textAlign = TextAlign.Center
-                )
-                Text(
-                    text = "P&L: ${String.format(Locale.ITALY, "%+.2f€ (%+.1f%%)", state.pnlEur, state.pnlPct)}",
-                    color = pnlColor,
-                    fontSize = 11.sp,
-                    fontWeight = FontWeight.SemiBold,
-                    textAlign = TextAlign.Center
-                )
-                Text(
-                    text = "EUR liberi: ${String.format(Locale.ITALY, "€%.2f", state.eurFree)}",
-                    color = Color(0xFF94A3B8),
-                    fontSize = 10.sp,
-                    textAlign = TextAlign.Center
-                )
-                if (state.benchmarkBtcEur > 0.0) {
+                val pnlPositive = state.pnlEur >= 0.0
+                val pnlColor = if (pnlPositive) Color(0xFF4ADE80) else Color(0xFFF87171)
+                val pillBg = if (pnlPositive) Color(0x2E22C55E) else Color(0x2EEF4444)
+
+                Column(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .clip(RoundedCornerShape(18.dp))
+                        .background(
+                            Brush.linearGradient(
+                                colors = listOf(Color(0xFF172554), Color(0xFF0F172A))
+                            )
+                        )
+                        .border(1.dp, Color(0x5538BDF8), RoundedCornerShape(18.dp))
+                        .padding(horizontal = 12.dp, vertical = 10.dp),
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.spacedBy(3.dp)
+                ) {
                     Text(
-                        text = "BTC hold: ${String.format(Locale.ITALY, "€%.2f", state.benchmarkBtcEur)}",
-                        color = Color(0xFFF59E0B),
+                        text = "WEALTHAI",
+                        color = Color(0xFF38BDF8),
                         fontSize = 10.sp,
-                        textAlign = TextAlign.Center
+                        fontWeight = FontWeight.Bold,
+                        letterSpacing = 1.sp,
+                        maxLines = 1
+                    )
+                    Text(
+                        text = String.format(Locale.ITALY, "€%.2f", state.totalEur),
+                        color = Color.White,
+                        fontSize = 20.sp,
+                        fontWeight = FontWeight.ExtraBold,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
+                    )
+                    Box(
+                        modifier = Modifier
+                            .clip(RoundedCornerShape(999.dp))
+                            .background(pillBg)
+                            .padding(horizontal = 8.dp, vertical = 2.dp)
+                    ) {
+                        Text(
+                            text = String.format(Locale.ITALY, "P&L %+.2f€ (%+.1f%%)", state.pnlEur, state.pnlPct),
+                            color = pnlColor,
+                            fontSize = 10.sp,
+                            fontWeight = FontWeight.SemiBold,
+                            maxLines = 1
+                        )
+                    }
+                    Spacer(modifier = Modifier.height(2.dp))
+                    Text(
+                        text = String.format(
+                            Locale.ITALY,
+                            "EUR %.2f • Crypto %.2f",
+                            state.eurFree,
+                            state.cryptoEur
+                        ),
+                        color = Color(0xFFCBD5E1),
+                        fontSize = 9.sp,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
+                    )
+                    if (state.benchmarkBtcEur > 0.0) {
+                        Text(
+                            text = String.format(Locale.ITALY, "BTC hold: €%.2f", state.benchmarkBtcEur),
+                            color = Color(0xFFFBBF24),
+                            fontSize = 9.sp,
+                            maxLines = 1
+                        )
+                    }
+                    Text(
+                        text = "${state.lastCycle} • ${state.lastAction}",
+                        color = Color(0xFF94A3B8),
+                        fontSize = 9.sp,
+                        textAlign = TextAlign.Center,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
                     )
                 }
-                Text(
-                    text = "Ciclo: ${state.lastCycle} • ${state.lastAction}",
-                    color = Color(0xFFCBD5E1),
-                    fontSize = 10.sp,
-                    textAlign = TextAlign.Center
-                )
             }
 
             if (state.loading && state.tickers.isEmpty()) {
@@ -164,7 +207,7 @@ private fun WealthAiWatchApp() {
                     Text(
                         text = "Caricamento...",
                         color = Color(0xFFCBD5E1),
-                        fontSize = 12.sp
+                        fontSize = 11.sp
                     )
                 }
             }
@@ -174,12 +217,13 @@ private fun WealthAiWatchApp() {
                     Text(
                         text = err,
                         color = Color(0xFFF87171),
-                        fontSize = 11.sp,
+                        fontSize = 10.sp,
                         textAlign = TextAlign.Center
                     )
                 }
             }
 
+            // --- GRIGLIA 2x2 MERCATI ---
             val rows = state.tickers.chunked(2)
             items(rows) { pair ->
                 Row(
@@ -198,45 +242,53 @@ private fun WealthAiWatchApp() {
                         Column(
                             modifier = Modifier
                                 .weight(1f)
-                                .background(cardBg, RoundedCornerShape(12.dp))
-                                .border(1.dp, border, RoundedCornerShape(12.dp))
-                                .padding(8.dp)
+                                .clip(RoundedCornerShape(13.dp))
+                                .background(cardBg)
+                                .border(1.dp, border, RoundedCornerShape(13.dp))
+                                .padding(8.dp),
+                            verticalArrangement = Arrangement.spacedBy(2.dp)
                         ) {
                             Row(
                                 modifier = Modifier.fillMaxWidth(),
-                                horizontalArrangement = Arrangement.SpaceBetween
+                                horizontalArrangement = Arrangement.SpaceBetween,
+                                verticalAlignment = Alignment.CenterVertically
                             ) {
                                 Text(
                                     text = ticker.symbol,
                                     color = Color.White,
-                                    fontSize = 11.sp,
-                                    fontWeight = FontWeight.Bold
+                                    fontSize = 10.sp,
+                                    fontWeight = FontWeight.Bold,
+                                    maxLines = 1
                                 )
                                 Text(
                                     text = String.format(Locale.ITALY, "%+.1f%%", ticker.changePct),
                                     color = changeColor,
-                                    fontSize = 10.sp,
-                                    fontWeight = FontWeight.SemiBold
+                                    fontSize = 9.sp,
+                                    fontWeight = FontWeight.SemiBold,
+                                    maxLines = 1
                                 )
                             }
-                            Spacer(modifier = Modifier.height(2.dp))
                             Text(
                                 text = priceStr,
                                 color = Color(0xFFF8FAFC),
-                                fontSize = 12.sp,
-                                fontWeight = FontWeight.Bold
+                                fontSize = 11.sp,
+                                fontWeight = FontWeight.Bold,
+                                maxLines = 1,
+                                overflow = TextOverflow.Ellipsis
                             )
                         }
                     }
                 }
             }
 
+            // --- SEZIONE PORTAFOGLIO ---
             item {
                 Text(
-                    text = "Portafoglio",
+                    text = "Portafoglio (${state.holdings.size})",
                     color = Color(0xFF38BDF8),
-                    fontSize = 12.sp,
-                    fontWeight = FontWeight.Bold
+                    fontSize = 11.sp,
+                    fontWeight = FontWeight.Bold,
+                    maxLines = 1
                 )
             }
 
@@ -254,47 +306,55 @@ private fun WealthAiWatchApp() {
                     Row(
                         modifier = Modifier
                             .fillMaxWidth()
-                            .background(cardBg, RoundedCornerShape(10.dp))
-                            .border(1.dp, border, RoundedCornerShape(10.dp))
-                            .padding(horizontal = 10.dp, vertical = 6.dp),
+                            .clip(RoundedCornerShape(12.dp))
+                            .background(cardBg)
+                            .border(1.dp, border, RoundedCornerShape(12.dp))
+                            .padding(horizontal = 10.dp, vertical = 7.dp),
                         horizontalArrangement = Arrangement.SpaceBetween,
                         verticalAlignment = Alignment.CenterVertically
                     ) {
-                        Column {
+                        Column(modifier = Modifier.weight(1f)) {
                             Text(
                                 text = item.asset,
                                 color = Color.White,
                                 fontSize = 11.sp,
-                                fontWeight = FontWeight.Bold
+                                fontWeight = FontWeight.Bold,
+                                maxLines = 1
                             )
                             Text(
                                 text = String.format(Locale.ITALY, "%.6f", item.amount),
                                 color = Color(0xFF94A3B8),
-                                fontSize = 10.sp
+                                fontSize = 9.sp,
+                                maxLines = 1
                             )
                         }
                         Text(
                             text = String.format(Locale.ITALY, "€%.2f", item.valueEur),
                             color = Color(0xFF4ADE80),
                             fontSize = 11.sp,
-                            fontWeight = FontWeight.SemiBold
+                            fontWeight = FontWeight.Bold,
+                            maxLines = 1
                         )
                     }
                 }
             }
 
+            // --- PULSANTE AGGIORNA ---
             item {
+                Spacer(modifier = Modifier.height(2.dp))
                 Button(
                     onClick = { refresh() },
                     colors = ButtonDefaults.buttonColors(backgroundColor = accent),
                     modifier = Modifier
-                        .fillMaxWidth(0.75f)
-                        .height(34.dp)
+                        .fillMaxWidth(0.78f)
+                        .height(36.dp)
                 ) {
                     Text(
-                        text = if (state.loading) "..." else "Aggiorna",
+                        text = if (state.loading) "Aggiorno..." else "Aggiorna",
                         style = MaterialTheme.typography.caption2,
-                        color = Color.White
+                        fontWeight = FontWeight.SemiBold,
+                        color = Color.White,
+                        maxLines = 1
                     )
                 }
             }
@@ -389,10 +449,13 @@ private suspend fun loadWatchSnapshot(): WatchSnapshot = withContext(Dispatchers
         // Resta a 0 finché il JSON non è leggibile
     }
 
+    val cryptoEur = holdings.sumOf { it.valueEur }
+
     WatchSnapshot(
         tickers = tickers,
         holdings = holdings,
         eurFree = eurFree,
+        cryptoEur = cryptoEur,
         totalEur = totalEur,
         pnlEur = pnlEur,
         pnlPct = pnlPct,
