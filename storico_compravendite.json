@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "26/12 15:02:21",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7521,
+    "Sicurezza": "60%",
+    "Spiegazione": "Assenza di direzionalita chiara e oscillazioni minime all interno delle bande. Mantenimento prudente in portafoglio."
+  },
+  {
+    "Data/Ora": "26/12 15:02:21",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.12,
+    "Sicurezza": "60%",
+    "Spiegazione": "Asset in perfetto equilibrio con RSI a 49.6 e quotazione allineata alla media mobile. Si raccomanda di attendere sviluppi."
+  },
+  {
+    "Data/Ora": "26/12 15:02:21",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1471.93,
+    "Sicurezza": "65%",
+    "Spiegazione": "Movimento laterale con oscillatore RSI a 55 e volatilita ridotta. Nessun segnale chiaro di acquisto o vendita."
+  },
+  {
+    "Data/Ora": "26/12 15:02:21",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46071.0,
+    "Sicurezza": "65%",
+    "Spiegazione": "Prezzo stabile vicino alla media mobile con RSI neutro a 52. Conviene mantenere la posizione senza intervenire."
+  },
+  {
     "Data/Ora": "26/12 14:46:47",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46155.8,
     "Sicurezza": "65%",
     "Spiegazione": "Il prezzo tenta una lieve stabilizzazione sotto la banda inferiore ma l'RSI sopra 36 consiglia cautela prima di entrare."
-  },
-  {
-    "Data/Ora": "26/12 03:02:20",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7571,
-    "Sicurezza": "60%",
-    "Spiegazione": "Il prezzo si trova sotto la media mobile senza chiari segnali di inversione rialzista."
-  },
-  {
-    "Data/Ora": "26/12 03:02:20",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 56.61,
-    "Sicurezza": "70%",
-    "Spiegazione": "Già in portafoglio in zona di forte ipervenduto vicino alla banda inferiore. Non ci sono segnali di vendita: manteniamo la posizione."
-  },
-  {
-    "Data/Ora": "26/12 03:02:20",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1468.13,
-    "Sicurezza": "65%",
-    "Spiegazione": "RSI vicino all'ipervenduto ma senza una decisa reazione rialzista dai minimi. Meglio attendere."
-  },
-  {
-    "Data/Ora": "26/12 03:02:20",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46319.8,
-    "Sicurezza": "65%",
-    "Spiegazione": "Prezzo sotto la media mobile e segnali di rimbalzo non ancora consolidati. Conviene attendere conferme prima di entrare."
   }
 ]
