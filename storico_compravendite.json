@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "26/12 03:02:20",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7571,
+    "Sicurezza": "60%",
+    "Spiegazione": "Il prezzo si trova sotto la media mobile senza chiari segnali di inversione rialzista."
+  },
+  {
+    "Data/Ora": "26/12 03:02:20",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.61,
+    "Sicurezza": "70%",
+    "Spiegazione": "Già in portafoglio in zona di forte ipervenduto vicino alla banda inferiore. Non ci sono segnali di vendita: manteniamo la posizione."
+  },
+  {
+    "Data/Ora": "26/12 03:02:20",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1468.13,
+    "Sicurezza": "65%",
+    "Spiegazione": "RSI vicino all'ipervenduto ma senza una decisa reazione rialzista dai minimi. Meglio attendere."
+  },
+  {
+    "Data/Ora": "26/12 03:02:20",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46319.8,
+    "Sicurezza": "65%",
+    "Spiegazione": "Prezzo sotto la media mobile e segnali di rimbalzo non ancora consolidati. Conviene attendere conferme prima di entrare."
+  },
+  {
     "Data/Ora": "26/12 02:46:42",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46096.5,
     "Sicurezza": "75%",
     "Spiegazione": "Asset già in portafoglio. Con RSI a 35 vicino al supporto inferiore non sussistono condizioni di vendita; manteniamo la posizione in attesa del rimbalzo verso la media mobile."
-  },
-  {
-    "Data/Ora": "25/12 15:17:48",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7583,
-    "Sicurezza": "70%",
-    "Spiegazione": "L'indicatore RSI non e abbastanza basso e non ci sono segnali rialzisti sufficienti per entrare."
-  },
-  {
-    "Data/Ora": "25/12 15:17:48",
-    "Moneta": "SOL",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 56.98,
-    "Sicurezza": "80%",
-    "Spiegazione": "Prezzo a ridosso del minimo recente con RSI a 33, configurazione ideale per un ingresso in rimbalzo."
-  },
-  {
-    "Data/Ora": "25/12 15:17:48",
-    "Moneta": "ETH",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 1466.55,
-    "Sicurezza": "80%",
-    "Spiegazione": "Forte segnale di ipervenduto vicino alla banda inferiore di Bollinger con primi segnali di ripartenza."
-  },
-  {
-    "Data/Ora": "25/12 15:17:48",
-    "Moneta": "BTC",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 46109.9,
-    "Sicurezza": "78%",
-    "Spiegazione": "Il prezzo e vicino al supporto inferiore e l'indicatore RSI sotto 36 segnala un rimbalzo imminente."
   }
 ]
