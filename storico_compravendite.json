@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "26/12 00:02:34",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7644,
+    "Sicurezza": "70%",
+    "Spiegazione": "Movimento piatto a ridosso della media mobile con volatilita ridotta; mancano catalizzatori tecnici per aprire una posizione."
+  },
+  {
+    "Data/Ora": "26/12 00:02:34",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 57.26,
+    "Sicurezza": "80%",
+    "Spiegazione": "La moneta e gia in portafoglio, l RSI a 50 non mostra ipercomprato ne crolli imminenti; conviene mantenere la posizione."
+  },
+  {
+    "Data/Ora": "26/12 00:02:34",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1484.62,
+    "Sicurezza": "75%",
+    "Spiegazione": "Ethereum si trova a meta delle Bande di Bollinger con momento equilibrato; e opportuno attendere un ritracciamento o una rottura decisa."
+  },
+  {
+    "Data/Ora": "26/12 00:02:34",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46603.3,
+    "Sicurezza": "75%",
+    "Spiegazione": "Il prezzo staziona poco sopra la media a 20 periodi con RSI neutrale a 55; non ci sono gli estremi per un ingresso a basso rischio."
+  },
+  {
     "Data/Ora": "25/12 23:46:46",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46950.0,
     "Sicurezza": "60%",
     "Spiegazione": "Il prezzo si mantiene sopra la media mobile ma senza un segnale chiaro di ipervenduto o rottura. Conviene attendere un ritracciamento favorevole."
-  },
-  {
-    "Data/Ora": "25/12 12:02:16",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7776,
-    "Sicurezza": "65%",
-    "Spiegazione": "Prezzo molto vicino alla banda alta di Bollinger e RSI a 69.4; rischio di correzione elevato per nuovi ingressi."
-  },
-  {
-    "Data/Ora": "25/12 12:02:16",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 58.37,
-    "Sicurezza": "55%",
-    "Spiegazione": "Quotazione a contatto con la banda superiore e senza un chiaro setup di rimbalzo da ipervenduto."
-  },
-  {
-    "Data/Ora": "25/12 12:02:16",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1506.11,
-    "Sicurezza": "65%",
-    "Spiegazione": "L'RSI prossimo a 70 segnala una situazione di forte estensione; è preferibile aspettare uno scarico degli indicatori."
-  },
-  {
-    "Data/Ora": "25/12 12:02:16",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 47056.1,
-    "Sicurezza": "60%",
-    "Spiegazione": "Il prezzo si trova sopra la media ma l'RSI a 62.60 consiglia prudenza per evitare acquisti sui massimi locali."
   }
 ]
