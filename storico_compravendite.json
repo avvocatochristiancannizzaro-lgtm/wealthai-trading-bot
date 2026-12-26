@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "26/12 04:17:00",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7495,
+    "Sicurezza": "68%",
+    "Spiegazione": "Il prezzo tocca il limite inferiore di Bollinger senza motivi per chiudere la posizione attuale in perdita."
+  },
+  {
+    "Data/Ora": "26/12 04:17:00",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 55.78,
+    "Sicurezza": "72%",
+    "Spiegazione": "Posizione mantenuta in portafoglio: l'RSI estremamente basso (22) suggerisce di non vendere ai minimi ma attendere la ripresa."
+  },
+  {
+    "Data/Ora": "26/12 04:17:00",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1456.53,
+    "Sicurezza": "70%",
+    "Spiegazione": "Asset già in portafoglio e vicino al supporto inferiore; non ci sono segnali di vendita poiché il mercato è in ipervenduto."
+  },
+  {
+    "Data/Ora": "26/12 04:17:00",
+    "Moneta": "BTC",
+    "Azione": "COMPRA",
+    "Prezzo (€)": 45681.2,
+    "Sicurezza": "75%",
+    "Spiegazione": "Prezzo sceso sotto la banda inferiore di Bollinger con RSI a 27, configurando un'ottima occasione di rimbalzo tecnico a breve termine."
+  },
+  {
     "Data/Ora": "26/12 04:02:45",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46203.2,
     "Sicurezza": "65%",
     "Spiegazione": "Bitcoin resta al di sotto della media mobile a breve con RSI neutrale a 41.46. Non ci sono estremi per vendere la posizione né per incrementare."
-  },
-  {
-    "Data/Ora": "25/12 16:32:11",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7585,
-    "Sicurezza": "72%",
-    "Spiegazione": "L'asset non e in portafoglio e si muove al di sotto della media SMA 20 senza segnali di rimbalzo; opportuno attendere conferme rialziste."
-  },
-  {
-    "Data/Ora": "25/12 16:32:11",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 57.01,
-    "Sicurezza": "65%",
-    "Spiegazione": "L'indicatore RSI e vicino a 36 ma non abbastanza scarico per giustificare nuovi acquisti ne ci sono segnali per chiudere la posizione."
-  },
-  {
-    "Data/Ora": "25/12 16:32:11",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1474.34,
-    "Sicurezza": "68%",
-    "Spiegazione": "Quotazione stabile sotto la SMA 20 con RSI a 43.4; conviene mantenere la posizione in portafoglio in attesa di un trend definito."
-  },
-  {
-    "Data/Ora": "25/12 16:32:11",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46234.3,
-    "Sicurezza": "70%",
-    "Spiegazione": "Il prezzo si trova al di sotto della media a 20 periodi con RSI neutrale a 42.3; non ci sono segnali di inversione o ipercomprato per vendere."
   }
 ]
