@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "26/12 23:02:12",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7522,
+    "Sicurezza": "70%",
+    "Spiegazione": "Quotazione stabile sulla media di breve termine e RSI a 51.74; assenza di pattern di ipercomprato o rottura rialzista."
+  },
+  {
+    "Data/Ora": "26/12 23:02:12",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.07,
+    "Sicurezza": "70%",
+    "Spiegazione": "Solana oscilla all'interno delle bande di Bollinger con oscillatore RSI a 48.24; conviene mantenere la posizione senza intervenire."
+  },
+  {
+    "Data/Ora": "26/12 23:02:12",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1473.24,
+    "Sicurezza": "75%",
+    "Spiegazione": "Ethereum si trova perfettamente allineato alla media mobile con RSI a 51.86, indicando equilibrio temporaneo tra compratori e venditori."
+  },
+  {
+    "Data/Ora": "26/12 23:02:12",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46016.5,
+    "Sicurezza": "75%",
+    "Spiegazione": "Il prezzo si muove appena sotto la media a 20 periodi con RSI neutrale a 45.79; non ci sono segnali chiari di rimbalzo o debolezza estrema."
+  },
+  {
     "Data/Ora": "26/12 22:46:43",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46106.2,
     "Sicurezza": "75%",
     "Spiegazione": "Il prezzo si trova vicino alla banda superiore senza eccessi di ipercomprato (RSI a 58.11). Conviene mantenere la posizione senza intervenire."
-  },
-  {
-    "Data/Ora": "26/12 10:46:44",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7489,
-    "Sicurezza": "65%",
-    "Spiegazione": "Quotazione vicina al supporto inferiore ma con RSI ancora a 38, non sufficientemente scarico per un segnale d'acquisto certo."
-  },
-  {
-    "Data/Ora": "26/12 10:46:44",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 55.9,
-    "Sicurezza": "60%",
-    "Spiegazione": "Prezzo compresso all'interno delle bande di Bollinger con oscillatore RSI a 40. Manca un chiaro catalizzatore direzionale."
-  },
-  {
-    "Data/Ora": "26/12 10:46:44",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1465.03,
-    "Sicurezza": "65%",
-    "Spiegazione": "Movimento stabile poco sopra la media mobile con RSI a 52. Conviene mantenere la posizione senza forzare nuovi ingressi."
-  },
-  {
-    "Data/Ora": "26/12 10:46:44",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 45842.0,
-    "Sicurezza": "65%",
-    "Spiegazione": "Prezzo perfettamente allineato alla media mobile a 20 periodi e RSI neutrale a 47. Non ci sono eccessi ribassisti o rialzisti."
   }
 ]
