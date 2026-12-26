@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "26/12 16:32:10",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7515,
+    "Sicurezza": "70%",
+    "Spiegazione": "Stabilità generale con RSI poco sotto 50. Non sussistono motivi tecnici né per vendere né per incrementare."
+  },
+  {
+    "Data/Ora": "26/12 16:32:10",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.1,
+    "Sicurezza": "70%",
+    "Spiegazione": "Prezzo compresso all'interno delle bande e oscillatore a 49. Manteniamo il token in attesa di un trend definito."
+  },
+  {
+    "Data/Ora": "26/12 16:32:10",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1471.97,
+    "Sicurezza": "75%",
+    "Spiegazione": "Movimento laterale a ridosso della media a 20 periodi. Nessun eccesso di ipercomprato, conviene attendere sviluppi."
+  },
+  {
+    "Data/Ora": "26/12 16:32:10",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46087.9,
+    "Sicurezza": "75%",
+    "Spiegazione": "Prezzo allineato alla media mobile e RSI neutrale a 52. Manteniamo la posizione senza forzare nuove operazioni."
+  },
+  {
     "Data/Ora": "26/12 16:16:49",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45732.7,
     "Sicurezza": "72%",
     "Spiegazione": "L'indicatore RSI vicino a 30 e la reazione rialzista dalla banda inferiore suggeriscono un possibile rimbalzo a breve termine."
-  },
-  {
-    "Data/Ora": "26/12 04:32:42",
-    "Moneta": "XRP",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 0.7504,
-    "Sicurezza": "74%",
-    "Spiegazione": "Ripple difende la banda inferiore con RSI a 34.3 e segnali di ripartenza tecnica, ideale per un ingresso prudente con stop stretto."
-  },
-  {
-    "Data/Ora": "26/12 04:32:42",
-    "Moneta": "SOL",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 55.88,
-    "Sicurezza": "82%",
-    "Spiegazione": "Solana è in forte ipervenduto con RSI a 26.4 e sta rimbalzando dal minimo recente, offrendo un rapporto rischio/rendimento vantaggioso."
-  },
-  {
-    "Data/Ora": "26/12 04:32:42",
-    "Moneta": "ETH",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 1456.37,
-    "Sicurezza": "75%",
-    "Spiegazione": "Ethereum ha toccato il supporto inferiore mostrando un timido rimbalzo; l'oscillatore RSI a 32.7 favorisce un recupero verso la media."
-  },
-  {
-    "Data/Ora": "26/12 04:32:42",
-    "Moneta": "BTC",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 45740.4,
-    "Sicurezza": "78%",
-    "Spiegazione": "Bitcoin mostra un segnale di rimbalzo dalla banda inferiore con RSI a 30, indicando un ottimo punto di acquisto a sconto per una ripartenza veloce."
   }
 ]
