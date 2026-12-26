@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "26/12 10:02:44",
+    "Moneta": "XRP",
+    "Azione": "COMPRA",
+    "Prezzo (€)": 0.7481,
+    "Sicurezza": "72%",
+    "Spiegazione": "L'RSI sotto 36 a contatto con la banda inferiore di Bollinger indica forte ipervenduto favorevole a un rimbalzo tecnico nel breve termine."
+  },
+  {
+    "Data/Ora": "26/12 10:02:44",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 55.85,
+    "Sicurezza": "60%",
+    "Spiegazione": "La quotazione oscilla vicino alla banda inferiore senza segnali chiari di inversione. Si consiglia di attendere stabilità."
+  },
+  {
+    "Data/Ora": "26/12 10:02:44",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1457.64,
+    "Sicurezza": "60%",
+    "Spiegazione": "L'oscillatore RSI è neutrale e il trend è debole. Conviene attendere sviluppi mantenendo il capitale protetto."
+  },
+  {
+    "Data/Ora": "26/12 10:02:44",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 45666.3,
+    "Sicurezza": "65%",
+    "Spiegazione": "Il prezzo è sotto la media mobile e vicino al supporto; è consigliabile mantenere la posizione senza incrementare prima di una conferma di rimbalzo."
+  },
+  {
     "Data/Ora": "26/12 09:46:51",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46940.0,
     "Sicurezza": "80%",
     "Spiegazione": "Il prezzo è in forte ipercomprato sopra la banda superiore con RSI a 74. Acquistare ora comporterebbe un rischio elevato di ritracciamento."
-  },
-  {
-    "Data/Ora": "25/12 22:04:09",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7687,
-    "Sicurezza": "70%",
-    "Spiegazione": "Non fa parte del portafoglio attuale e il prezzo è già vicino alla banda alta; non ci sono le condizioni di sconto ideali per comprare."
-  },
-  {
-    "Data/Ora": "25/12 22:04:09",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 57.64,
-    "Sicurezza": "75%",
-    "Spiegazione": "La moneta in portafoglio cresce bene ma non è ancora in ipercomprato estremo (RSI a 65). Conviene mantenere e monitorare."
-  },
-  {
-    "Data/Ora": "25/12 22:04:09",
-    "Moneta": "ETH",
-    "Azione": "VENDI",
-    "Prezzo (€)": 1495.79,
-    "Sicurezza": "82%",
-    "Spiegazione": "Anche Ethereum ha superato quota 70 di RSI e la banda superiore di Bollinger. Si consiglia di prendere profitto sulla posizione esistente."
-  },
-  {
-    "Data/Ora": "25/12 22:04:09",
-    "Moneta": "BTC",
-    "Azione": "VENDI",
-    "Prezzo (€)": 46863.3,
-    "Sicurezza": "85%",
-    "Spiegazione": "L'indicatore RSI oltre 72 e il prezzo sopra la banda superiore indicano ipercomprato. Essendo in portafoglio, è saggio incassare i profitti."
   }
 ]
