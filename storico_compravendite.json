@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "26/12 02:46:42",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7616,
+    "Sicurezza": "60%",
+    "Spiegazione": "Volatilità ridotta e prezzo compresso vicino alla banda inferiore. Non ci sono ancora conferme di un rimbalzo."
+  },
+  {
+    "Data/Ora": "26/12 02:46:42",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.94,
+    "Sicurezza": "70%",
+    "Spiegazione": "Moneta già in portafoglio: l'RSI a circa 40 non evidenzia ipercomprato né gravi inversioni ribassiste. Conviene mantenere la posizione."
+  },
+  {
+    "Data/Ora": "26/12 02:46:42",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1479.07,
+    "Sicurezza": "65%",
+    "Spiegazione": "Ethereum mostra un trend laterale debole con RSI neutrale. Mancano le condizioni favorevoli per un ingresso a basso rischio."
+  },
+  {
+    "Data/Ora": "26/12 02:46:42",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46505.8,
+    "Sicurezza": "65%",
+    "Spiegazione": "Il prezzo si muove sotto la media a 20 periodi senza segnali chiari di inversione o ipervenduto. Meglio rimanere alla finestra."
+  },
+  {
     "Data/Ora": "26/12 02:32:05",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46109.9,
     "Sicurezza": "78%",
     "Spiegazione": "Il prezzo e vicino al supporto inferiore e l'indicatore RSI sotto 36 segnala un rimbalzo imminente."
-  },
-  {
-    "Data/Ora": "25/12 15:02:45",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.76,
-    "Sicurezza": "55%",
-    "Spiegazione": "Non ci sono ancora condizioni ottimali di ipervenduto né una rottura rialzista della media mobile a 20 periodi."
-  },
-  {
-    "Data/Ora": "25/12 15:02:45",
-    "Moneta": "SOL",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 57.09,
-    "Sicurezza": "72%",
-    "Spiegazione": "Forte ipervenduto con RSI a 33.5 e prezzo a contatto con il supporto inferiore di Bollinger, favorendo un recupero."
-  },
-  {
-    "Data/Ora": "25/12 15:02:45",
-    "Moneta": "ETH",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 1471.35,
-    "Sicurezza": "70%",
-    "Spiegazione": "L'indicatore RSI sotto quota 36 e la vicinanza alla banda inferiore indicano un probabile rimbalzo a breve termine."
-  },
-  {
-    "Data/Ora": "25/12 15:02:45",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46232.5,
-    "Sicurezza": "65%",
-    "Spiegazione": "Posizione da mantenere in portafoglio: il prezzo è vicino ai supporti e non mostra segnali di vendita o ipercomprato."
   }
 ]
