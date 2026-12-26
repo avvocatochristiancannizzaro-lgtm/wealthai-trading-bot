@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "26/12 10:16:59",
+    "Moneta": "XRP",
+    "Azione": "COMPRA",
+    "Prezzo (€)": 0.7484,
+    "Sicurezza": "75%",
+    "Spiegazione": "L'indicatore RSI è sceso sotto 36 a contatto con la banda inferiore di Bollinger, configurando un'opportunità di rimbalzo tecnico a breve termine."
+  },
+  {
+    "Data/Ora": "26/12 10:16:59",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 55.88,
+    "Sicurezza": "60%",
+    "Spiegazione": "Il prezzo si muove vicino alla banda inferiore ma senza segnali decisi di inversione. È opportuno restare in attesa."
+  },
+  {
+    "Data/Ora": "26/12 10:16:59",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1461.78,
+    "Sicurezza": "70%",
+    "Spiegazione": "Ethereum si trova in equilibrio attorno alla media a 20 periodi senza spinte decise. Si consiglia di attendere l'evoluzione del trend."
+  },
+  {
+    "Data/Ora": "26/12 10:16:59",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 45749.3,
+    "Sicurezza": "65%",
+    "Spiegazione": "Prezzo stabile sotto la media a 20 periodi con oscillatore neutrale. Conviene mantenere la posizione senza intervenire."
+  },
+  {
     "Data/Ora": "26/12 10:02:44",
     "Moneta": "XRP",
     "Azione": "COMPRA",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46679.7,
     "Sicurezza": "65%",
     "Spiegazione": "Il prezzo è a ridosso della banda superiore con RSI neutrale a 61, non ci sono condizioni convenienti per comprare ora."
-  },
-  {
-    "Data/Ora": "25/12 22:16:50",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7698,
-    "Sicurezza": "70%",
-    "Spiegazione": "Prezzo a contatto con la banda superiore e RSI a 64; mancano i presupposti per un acquisto a sconto o segnali di rimbalzo dalla media."
-  },
-  {
-    "Data/Ora": "25/12 22:16:50",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 57.79,
-    "Sicurezza": "75%",
-    "Spiegazione": "L'asset è in portafoglio e vicino all'ipercomprato ma mantiene forza rialzista. Manteniamo la posizione proteggendo i guadagni con lo stop loss."
-  },
-  {
-    "Data/Ora": "25/12 22:16:50",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1496.6,
-    "Sicurezza": "78%",
-    "Spiegazione": "RSI sopra 71 ed estensione oltre la banda superiore. Si consiglia prudenza e attesa di un consolidamento prima di considerare ingressi."
-  },
-  {
-    "Data/Ora": "25/12 22:16:50",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46940.0,
-    "Sicurezza": "80%",
-    "Spiegazione": "Il prezzo è in forte ipercomprato sopra la banda superiore con RSI a 74. Acquistare ora comporterebbe un rischio elevato di ritracciamento."
   }
 ]
