@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "26/12 17:46:53",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7502,
+    "Sicurezza": "70%",
+    "Spiegazione": "L'asset sfiora la banda inferiore ma l'RSI a 44.52 non indica un ipervenduto sufficiente per giustificare nuovi ingressi o uscite repentine."
+  },
+  {
+    "Data/Ora": "26/12 17:46:53",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.08,
+    "Sicurezza": "70%",
+    "Spiegazione": "Prezzo leggermente sotto la media mobile e RSI a 47.25. Mancano sia l'ipercomprato per vendere sia un supporto chiaro per comprare."
+  },
+  {
+    "Data/Ora": "26/12 17:46:53",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1474.34,
+    "Sicurezza": "75%",
+    "Spiegazione": "Quotazione stabile attorno alla media a 20 periodi e oscillatore neutrale. Nessun segnale di debolezza grave o di ripartenza esplosiva."
+  },
+  {
+    "Data/Ora": "26/12 17:46:53",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46149.3,
+    "Sicurezza": "75%",
+    "Spiegazione": "Il prezzo si muove vicino alla media mobile con RSI neutro a 56.28. Non ci sono segnali di rottura decisa, conviene mantenere la posizione."
+  },
+  {
     "Data/Ora": "26/12 17:32:09",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45799.2,
     "Sicurezza": "65%",
     "Spiegazione": "Il prezzo resta sotto la media a 20 periodi con RSI neutrale-basso. Conviene mantenere la posizione senza ulteriori acquisti."
-  },
-  {
-    "Data/Ora": "26/12 05:47:43",
-    "Moneta": "XRP",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 0.7491,
-    "Sicurezza": "72%",
-    "Spiegazione": "Quotazione vicina al supporto con RSI compresso a 32.6, ottimo punto di ingresso per puntare a un rimbalzo."
-  },
-  {
-    "Data/Ora": "26/12 05:47:43",
-    "Moneta": "SOL",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 55.96,
-    "Sicurezza": "78%",
-    "Spiegazione": "L'RSI a circa 32 evidenzia un eccesso di vendite a ridosso della banda inferiore, favorendo un acquisto a sconto."
-  },
-  {
-    "Data/Ora": "26/12 05:47:43",
-    "Moneta": "ETH",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 1457.25,
-    "Sicurezza": "74%",
-    "Spiegazione": "Forte ipervenduto vicino al supporto inferiore; ci sono buone probabilità di una risalita verso la media mobile."
-  },
-  {
-    "Data/Ora": "26/12 05:47:43",
-    "Moneta": "BTC",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 45786.8,
-    "Sicurezza": "75%",
-    "Spiegazione": "Il prezzo ha toccato la parte bassa delle bande con RSI sotto 36, creando i presupposti per un rimbalzo tecnico."
   }
 ]
