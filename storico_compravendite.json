@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "26/12 06:17:32",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7512,
+    "Sicurezza": "60%",
+    "Spiegazione": "L'RSI a 39.40 non indica un chiaro ipervenduto e il prezzo resta sotto la media a 20 periodi senza segnali decisi di inversione."
+  },
+  {
+    "Data/Ora": "26/12 06:17:32",
+    "Moneta": "SOL",
+    "Azione": "COMPRA",
+    "Prezzo (€)": 55.94,
+    "Sicurezza": "72%",
+    "Spiegazione": "L'RSI a 31.64 evidenzia un forte ipervenduto a ridosso della banda inferiore, segnalando un'opportunità di acquisto su potenziale rimbalzo."
+  },
+  {
+    "Data/Ora": "26/12 06:17:32",
+    "Moneta": "ETH",
+    "Azione": "COMPRA",
+    "Prezzo (€)": 1456.0,
+    "Sicurezza": "70%",
+    "Spiegazione": "Prezzo vicino al supporto inferiore con RSI a 34.57 in ipervenduto, favorevole a un recupero verso la media mobile."
+  },
+  {
+    "Data/Ora": "26/12 06:17:32",
+    "Moneta": "BTC",
+    "Azione": "COMPRA",
+    "Prezzo (€)": 45720.9,
+    "Sicurezza": "75%",
+    "Spiegazione": "L'RSI è a 33.57 vicino alla banda inferiore di Bollinger con un accenno di ripartenza, creando un buon punto d'ingresso per un rimbalzo."
+  },
+  {
     "Data/Ora": "26/12 06:02:45",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46280.1,
     "Sicurezza": "75%",
     "Spiegazione": "Bitcoin è stabile a ridosso della media a 20 periodi con RSI neutrale a 46.6. Manteniamo la posizione senza intervenire."
-  },
-  {
-    "Data/Ora": "25/12 18:16:48",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.759,
-    "Sicurezza": "80%",
-    "Spiegazione": "Non fa parte del portafoglio e non presenta condizioni di acquisto favorevoli (RSI sopra 36 e quotazione sotto la media). Restare alla finestra."
-  },
-  {
-    "Data/Ora": "25/12 18:16:48",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 57.03,
-    "Sicurezza": "70%",
-    "Spiegazione": "Prezzo compresso a ridosso della media mobile senza eccessi di ipervenduto o ipercomprato. Si consiglia di attendere sviluppi."
-  },
-  {
-    "Data/Ora": "25/12 18:16:48",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1471.37,
-    "Sicurezza": "75%",
-    "Spiegazione": "Ethereum mostra debolezza transitoria ma stabile sopra il supporto inferiore. Nessun segnale di vendita o incremento al momento."
-  },
-  {
-    "Data/Ora": "25/12 18:16:48",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46210.1,
-    "Sicurezza": "75%",
-    "Spiegazione": "Il prezzo si muove appena sotto la media a 20 periodi con RSI neutrale a 43. Conviene mantenere la posizione in portafoglio senza intervenire."
   }
 ]
