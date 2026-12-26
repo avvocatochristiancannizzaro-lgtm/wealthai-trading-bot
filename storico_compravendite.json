@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "26/12 02:16:56",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7631,
+    "Sicurezza": "65%",
+    "Spiegazione": "Prezzo stabile a ridosso della media mobile senza volumi né spunti rialzisti evidenti, suggerendo di rimanere a guardare."
+  },
+  {
+    "Data/Ora": "26/12 02:16:56",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 57.25,
+    "Sicurezza": "70%",
+    "Spiegazione": "L'asset è in portafoglio ma non mostra né ipercomprato (RSI < 50) né segnali di forte inversione, pertanto conviene mantenere la posizione."
+  },
+  {
+    "Data/Ora": "26/12 02:16:56",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1484.55,
+    "Sicurezza": "65%",
+    "Spiegazione": "Ethereum si trova perfettamente allineato alla propria media mobile con RSI a 52, indicando totale equilibrio tra compratori e venditori."
+  },
+  {
+    "Data/Ora": "26/12 02:16:56",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46730.4,
+    "Sicurezza": "60%",
+    "Spiegazione": "Il prezzo si trova poco sopra la media mobile con RSI a 58, in una fase neutra che non offre chiari segnali di ingresso rialzista."
+  },
+  {
     "Data/Ora": "26/12 02:02:29",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46456.6,
     "Sicurezza": "75%",
     "Spiegazione": "Posizione già in portafoglio da mantenere. L'RSI a 42.52 è neutrale e non segnala condizioni di ipercomprato né inversioni critiche."
-  },
-  {
-    "Data/Ora": "25/12 14:16:48",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7692,
-    "Sicurezza": "60%",
-    "Spiegazione": "XRP registra bassa direzionalità vicino alla media a 20 periodi, rendendo prudente attendere conferme rialziste."
-  },
-  {
-    "Data/Ora": "25/12 14:16:48",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 57.71,
-    "Sicurezza": "60%",
-    "Spiegazione": "Solana oscilla a metà canale Bollinger con RSI neutrale, attendiamo una rottura decisa prima di entrare."
-  },
-  {
-    "Data/Ora": "25/12 14:16:48",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1488.15,
-    "Sicurezza": "60%",
-    "Spiegazione": "Ethereum si muove stabilmente sotto la media mobile senza condizioni di ipervenduto favorevoli all'acquisto."
-  },
-  {
-    "Data/Ora": "25/12 14:16:48",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46578.5,
-    "Sicurezza": "65%",
-    "Spiegazione": "Bitcoin resta in portafoglio in equilibrio con RSI neutrale a 45, senza segnali di forte inversione o ipercomprato."
   }
 ]
