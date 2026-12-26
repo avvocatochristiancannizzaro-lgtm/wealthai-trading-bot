@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "26/12 03:32:18",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7561,
+    "Sicurezza": "65%",
+    "Spiegazione": "Posizione da mantenere: il prezzo è stabile sui minimi ma senza indicatori di inversione o ipercomprato tali da richiedere variazioni."
+  },
+  {
+    "Data/Ora": "26/12 03:32:18",
+    "Moneta": "SOL",
+    "Azione": "COMPRA",
+    "Prezzo (€)": 56.56,
+    "Sicurezza": "80%",
+    "Spiegazione": "L'RSI sotto quota 33 vicino alla banda inferiore segnala un forte ipervenduto favorevole per un rimbalzo a breve termine."
+  },
+  {
+    "Data/Ora": "26/12 03:32:18",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1468.82,
+    "Sicurezza": "70%",
+    "Spiegazione": "La moneta è in portafoglio e non presenta segnali di vendita né di ipercomprato; conviene mantenere la posizione."
+  },
+  {
+    "Data/Ora": "26/12 03:32:18",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46191.7,
+    "Sicurezza": "65%",
+    "Spiegazione": "Il prezzo è sotto la media mobile e l'RSI non è abbastanza basso da giustificare un acquisto immediato. Meglio aspettare."
+  },
+  {
     "Data/Ora": "26/12 03:17:09",
     "Moneta": "XRP",
     "Azione": "COMPRA",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46176.0,
     "Sicurezza": "70%",
     "Spiegazione": "Il prezzo si trova sotto la media mobile di breve periodo ma non in ipervenduto estremo. Conviene mantenere la posizione aperta e attendere un segnale di ripartenza."
-  },
-  {
-    "Data/Ora": "25/12 15:48:28",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7558,
-    "Sicurezza": "70%",
-    "Spiegazione": "L'RSI a 36.18 non scende sotto la soglia richiesta di 36 e il prezzo resta sotto la media mobile a 20 periodi."
-  },
-  {
-    "Data/Ora": "25/12 15:48:28",
-    "Moneta": "SOL",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 56.82,
-    "Sicurezza": "88%",
-    "Spiegazione": "Forte ipervenduto con RSI a 31.72 a ridosso della banda inferiore di Bollinger e prime candele di reazione positiva."
-  },
-  {
-    "Data/Ora": "25/12 15:48:28",
-    "Moneta": "ETH",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 1465.61,
-    "Sicurezza": "85%",
-    "Spiegazione": "RSI a 33.88 vicino al supporto della banda inferiore con accenno di recupero, configurando un segnale rialzista affidabile."
-  },
-  {
-    "Data/Ora": "25/12 15:48:28",
-    "Moneta": "BTC",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 46078.6,
-    "Sicurezza": "85%",
-    "Spiegazione": "Il prezzo sta rimbalzando sopra la banda inferiore con RSI a 35.25 in ripartenza, offrendo un ottimo punto di acquisto o accumulo."
   }
 ]
