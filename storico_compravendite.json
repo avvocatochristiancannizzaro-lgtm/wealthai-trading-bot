@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "26/12 05:17:44",
+    "Moneta": "XRP",
+    "Azione": "COMPRA",
+    "Prezzo (€)": 0.7481,
+    "Sicurezza": "75%",
+    "Spiegazione": "Prezzo a contatto con la banda inferiore e RSI a 30.27 favorevole a una rapida reazione dei compratori."
+  },
+  {
+    "Data/Ora": "26/12 05:17:44",
+    "Moneta": "SOL",
+    "Azione": "COMPRA",
+    "Prezzo (€)": 55.88,
+    "Sicurezza": "85%",
+    "Spiegazione": "RSI molto basso a 28.36 in chiaro ipervenduto e tenuta del supporto di Bollinger: segnale rialzista per rimbalzo."
+  },
+  {
+    "Data/Ora": "26/12 05:17:44",
+    "Moneta": "ETH",
+    "Azione": "COMPRA",
+    "Prezzo (€)": 1457.15,
+    "Sicurezza": "78%",
+    "Spiegazione": "Forte compressione vicino al supporto inferiore con RSI a 34.64: ci sono le condizioni per un pronto rimbalzo tecnico."
+  },
+  {
+    "Data/Ora": "26/12 05:17:44",
+    "Moneta": "BTC",
+    "Azione": "COMPRA",
+    "Prezzo (€)": 45756.1,
+    "Sicurezza": "80%",
+    "Spiegazione": "Il prezzo e vicino alla banda inferiore con RSI a 33.88 e primi segnali di rimbalzo, ottima occasione per accumulare."
+  },
+  {
     "Data/Ora": "26/12 05:02:48",
     "Moneta": "XRP",
     "Azione": "COMPRA",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46206.7,
     "Sicurezza": "70%",
     "Spiegazione": "Il prezzo si trova al di sotto della media a 20 periodi con un indicatore di forza neutrale (RSI 42.36), suggerendo di monitorare la tenuta del supporto senza vendere né incrementare."
-  },
-  {
-    "Data/Ora": "25/12 17:25:28",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7584,
-    "Sicurezza": "72%",
-    "Spiegazione": "Non presente in portafoglio, XRP viaggia a metà del canale senza una chiara rottura rialzista che giustifichi un ingresso."
-  },
-  {
-    "Data/Ora": "25/12 17:25:28",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 56.93,
-    "Sicurezza": "65%",
-    "Spiegazione": "L'oscillatore RSI è vicino alla zona di ipervenduto ma non abbastanza scarico da garantire un rimbalzo sicuro; meglio mantenere e monitorare."
-  },
-  {
-    "Data/Ora": "25/12 17:25:28",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1469.81,
-    "Sicurezza": "68%",
-    "Spiegazione": "Ethereum si mantiene stabile all'interno delle bande di oscillazione; non ci sono segnali sufficienti per vendere o incrementare."
-  },
-  {
-    "Data/Ora": "25/12 17:25:28",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46281.0,
-    "Sicurezza": "70%",
-    "Spiegazione": "Il prezzo si trova poco sotto la media a breve termine con RSI neutrale; si consiglia di mantenere la posizione senza ulteriori acquisti."
   }
 ]
