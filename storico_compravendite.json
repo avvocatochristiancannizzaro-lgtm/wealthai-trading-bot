@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "26/12 22:02:09",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7521,
+    "Sicurezza": "80%",
+    "Spiegazione": "Quotazione ferma sulla media mobile e totale assenza di segnali direzionali; la strategia migliore è attendere."
+  },
+  {
+    "Data/Ora": "26/12 22:02:09",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.03,
+    "Sicurezza": "70%",
+    "Spiegazione": "Sebbene vicino alla banda inferiore, l'RSI a 44 non indica ancora ipervenduto sufficiente per nuovi acquisti; si mantiene."
+  },
+  {
+    "Data/Ora": "26/12 22:02:09",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1473.06,
+    "Sicurezza": "75%",
+    "Spiegazione": "Prezzo allineato alla media a 20 periodi con RSI equilibrato a 50; conviene mantenere la posizione senza intervenire."
+  },
+  {
+    "Data/Ora": "26/12 22:02:09",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46091.6,
+    "Sicurezza": "75%",
+    "Spiegazione": "Il prezzo oscilla a metà delle bande di Bollinger con RSI neutrale a 48; non ci sono motivi per vendere né per incrementare."
+  },
+  {
     "Data/Ora": "26/12 21:46:40",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45749.3,
     "Sicurezza": "65%",
     "Spiegazione": "Prezzo stabile sotto la media a 20 periodi con oscillatore neutrale. Conviene mantenere la posizione senza intervenire."
-  },
-  {
-    "Data/Ora": "26/12 10:02:44",
-    "Moneta": "XRP",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 0.7481,
-    "Sicurezza": "72%",
-    "Spiegazione": "L'RSI sotto 36 a contatto con la banda inferiore di Bollinger indica forte ipervenduto favorevole a un rimbalzo tecnico nel breve termine."
-  },
-  {
-    "Data/Ora": "26/12 10:02:44",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 55.85,
-    "Sicurezza": "60%",
-    "Spiegazione": "La quotazione oscilla vicino alla banda inferiore senza segnali chiari di inversione. Si consiglia di attendere stabilità."
-  },
-  {
-    "Data/Ora": "26/12 10:02:44",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1457.64,
-    "Sicurezza": "60%",
-    "Spiegazione": "L'oscillatore RSI è neutrale e il trend è debole. Conviene attendere sviluppi mantenendo il capitale protetto."
-  },
-  {
-    "Data/Ora": "26/12 10:02:44",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 45666.3,
-    "Sicurezza": "65%",
-    "Spiegazione": "Il prezzo è sotto la media mobile e vicino al supporto; è consigliabile mantenere la posizione senza incrementare prima di una conferma di rimbalzo."
   }
 ]
