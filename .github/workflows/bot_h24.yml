@@ -37,6 +37,73 @@ jobs:
         run: |
           python -u ciclo_singolo.py
 
+      - name: Esporta riepilogo portafoglio pubblico per Watch
+        env:
+          KRAKEN_API_KEY: ${{ secrets.KRAKEN_API_KEY }}
+          KRAKEN_SECRET_KEY: ${{ secrets.KRAKEN_SECRET_KEY }}
+          USA_TESTNET: "False"
+        run: |
+          python - <<'EOF'
+          import json
+          import os
+          import config
+          import esecutore
+
+          ex = esecutore.connetti_exchange()
+          saldo = ex.fetch_balance()
+          eur_liberi = float((saldo.get("free") or {}).get("EUR", 0.0) or 0.0)
+          totale_map = saldo.get("total") or {}
+
+          watchlist = getattr(config, "WATCHLIST_CRYPTO", config.CRYPTO_PRINCIPALI)
+          assets = []
+          valore_crypto = 0.0
+
+          for coppia in watchlist:
+              base = coppia.split("/")[0]
+              qty = float(totale_map.get(base, 0.0) or 0.0)
+              if qty > 0.00001:
+                  prezzo = 0.0
+                  try:
+                      ticker = ex.fetch_ticker(coppia)
+                      prezzo = float(ticker.get("last") or 0.0)
+                  except Exception:
+                      prezzo = 0.0
+                  valore = round(qty * prezzo, 2)
+                  valore_crypto += valore
+                  assets.append({
+                      "asset": base,
+                      "quantita": round(qty, 6),
+                      "valore_eur": valore
+                  })
+
+          pnl_eur = 0.0
+          pnl_pct = 0.0
+          benchmark_btc_eur = 0.0
+          if os.path.exists("storico_patrimonio.json"):
+              try:
+                  with open("storico_patrimonio.json", "r", encoding="utf-8") as f:
+                      storico_p = json.load(f)
+                  if storico_p:
+                      ultimo_p = storico_p[-1]
+                      pnl_eur = float(ultimo_p.get("pnl_eur", 0.0) or 0.0)
+                      pnl_pct = float(ultimo_p.get("pnl_pct", 0.0) or 0.0)
+                      benchmark_btc_eur = float(ultimo_p.get("benchmark_btc_eur", 0.0) or 0.0)
+              except Exception:
+                  pass
+
+          payload = {
+              "eur_liberi": round(eur_liberi, 2),
+              "patrimonio_totale_eur": round(eur_liberi + valore_crypto, 2),
+              "pnl_eur": round(pnl_eur, 2),
+              "pnl_pct": round(pnl_pct, 2),
+              "benchmark_btc_eur": round(benchmark_btc_eur, 2),
+              "assets": assets
+          }
+
+          with open("portafoglio_pubblico.json", "w", encoding="utf-8") as f:
+              json.dump(payload, f, indent=2)
+          EOF
+
       - name: Salva i registri aggiornati nel repository
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
