@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "26/12 05:32:56",
+    "Moneta": "XRP",
+    "Azione": "COMPRA",
+    "Prezzo (€)": 0.7486,
+    "Sicurezza": "75%",
+    "Spiegazione": "L'indicatore RSI sotto quota 32 e il prezzo vicino al supporto inferiore suggeriscono l'esaurimento della spinta ribassista."
+  },
+  {
+    "Data/Ora": "26/12 05:32:56",
+    "Moneta": "SOL",
+    "Azione": "COMPRA",
+    "Prezzo (€)": 55.87,
+    "Sicurezza": "80%",
+    "Spiegazione": "Forte ipervenduto con RSI inferiore a 29 vicino alla banda inferiore di Bollinger, condizione favorevole per un recupero dei prezzi."
+  },
+  {
+    "Data/Ora": "26/12 05:32:56",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1457.91,
+    "Sicurezza": "60%",
+    "Spiegazione": "Il prezzo e sotto la media a 20 periodi e l'RSI e neutrale sopra quota 36, quindi e prudente attendere un segnale piu netto prima di intervenire."
+  },
+  {
+    "Data/Ora": "26/12 05:32:56",
+    "Moneta": "BTC",
+    "Azione": "COMPRA",
+    "Prezzo (€)": 45725.3,
+    "Sicurezza": "75%",
+    "Spiegazione": "L'RSI sotto 34 e la vicinanza alla banda inferiore segnalano ipervenduto con buone probabilita di un rimbalzo tecnico a breve."
+  },
+  {
     "Data/Ora": "26/12 05:17:44",
     "Moneta": "XRP",
     "Azione": "COMPRA",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46200.0,
     "Sicurezza": "65%",
     "Spiegazione": "Bitcoin scambia poco sotto la media a 20 periodi con RSI neutrale. Conviene mantenere la posizione senza ulteriori acquisti."
-  },
-  {
-    "Data/Ora": "25/12 17:32:05",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7578,
-    "Sicurezza": "65%",
-    "Spiegazione": "Il valore oscilla a metà delle bande di oscillazione senza una direzionalità definita; restiamo alla finestra in attesa di un trend rialzista chiaro."
-  },
-  {
-    "Data/Ora": "25/12 17:32:05",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 56.89,
-    "Sicurezza": "72%",
-    "Spiegazione": "La moneta si avvicina alla parte bassa del canale con RSI vicino a 36; non essendoci ancora un rimbalzo confermato, conviene attendere prima di intervenire."
-  },
-  {
-    "Data/Ora": "25/12 17:32:05",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1467.4,
-    "Sicurezza": "68%",
-    "Spiegazione": "Ethereum mostra un lieve indebolimento ma non ha ancora raggiunto la soglia di chiaro ipervenduto per giustificare acquisti; manteniamo la posizione in attesa di segnali chiari."
-  },
-  {
-    "Data/Ora": "25/12 17:32:05",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46206.7,
-    "Sicurezza": "70%",
-    "Spiegazione": "Il prezzo si trova al di sotto della media a 20 periodi con un indicatore di forza neutrale (RSI 42.36), suggerendo di monitorare la tenuta del supporto senza vendere né incrementare."
   }
 ]
