@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "26/12 01:02:04",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7642,
+    "Sicurezza": "60%",
+    "Spiegazione": "Volatilità compressa all'interno delle bande di Bollinger e assenza di momentum per giustificare nuove posizioni."
+  },
+  {
+    "Data/Ora": "26/12 01:02:04",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 57.24,
+    "Sicurezza": "70%",
+    "Spiegazione": "Già in portafoglio; l'RSI bilanciato a 49.6 esclude condizioni di ipercomprato, giustificando il mantenimento della posizione."
+  },
+  {
+    "Data/Ora": "26/12 01:02:04",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1483.83,
+    "Sicurezza": "60%",
+    "Spiegazione": "Ethereum si muove a ridosso della media mobile a 20 periodi senza una spinta direzionale definita."
+  },
+  {
+    "Data/Ora": "26/12 01:02:04",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46631.2,
+    "Sicurezza": "65%",
+    "Spiegazione": "Il prezzo è stabile sopra la media mobile ma l'RSI neutrale a 55 non offre conferme per un ingresso rialzista affidabile."
+  },
+  {
     "Data/Ora": "26/12 00:46:42",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46320.2,
     "Sicurezza": "74%",
     "Spiegazione": "L'indicatore RSI è sceso sotto 36 e il prezzo ha perforato al ribasso la banda inferiore, creando i presupposti per un pronto rimbalzo tecnico."
-  },
-  {
-    "Data/Ora": "25/12 13:02:21",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7683,
-    "Sicurezza": "75%",
-    "Spiegazione": "Prezzo leggermente inferiore alla media mobile con indicatori neutrali. Nessun segnale rialzista affidabile al momento."
-  },
-  {
-    "Data/Ora": "25/12 13:02:21",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 57.77,
-    "Sicurezza": "70%",
-    "Spiegazione": "Solana si avvicina alla banda inferiore ma l'RSI a 43.7 non segnala ancora ipervenduto. Meglio attendere una conferma di tenuta del supporto."
-  },
-  {
-    "Data/Ora": "25/12 13:02:21",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1491.8,
-    "Sicurezza": "75%",
-    "Spiegazione": "Ethereum si muove a metà banda con RSI vicino a 50. Mancano spunti direzionali chiari per giustificare un acquisto."
-  },
-  {
-    "Data/Ora": "25/12 13:02:21",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46653.4,
-    "Sicurezza": "75%",
-    "Spiegazione": "Bitcoin è in calo sotto la media mobile a 20 periodi. L'RSI a 44 è neutrale e non ci sono ancora segnali evidenti di rimbalzo."
   }
 ]
