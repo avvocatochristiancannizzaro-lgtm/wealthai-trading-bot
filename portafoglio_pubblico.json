@@ -1,29 +1,29 @@
 {
   "eur_liberi": 0.01,
-  "patrimonio_totale_eur": 67.55,
-  "pnl_eur": -0.63,
-  "pnl_pct": -0.92,
-  "benchmark_btc_eur": 43.43,
+  "patrimonio_totale_eur": 67.42,
+  "pnl_eur": -0.76,
+  "pnl_pct": -1.11,
+  "benchmark_btc_eur": 43.33,
   "assets": [
     {
       "asset": "BTC",
       "quantita": 0.000165,
-      "valore_eur": 7.64
+      "valore_eur": 7.62
     },
     {
       "asset": "ETH",
       "quantita": 0.013648,
-      "valore_eur": 20.17
+      "valore_eur": 20.11
     },
     {
       "asset": "SOL",
       "quantita": 0.350335,
-      "valore_eur": 19.74
+      "valore_eur": 19.71
     },
     {
       "asset": "XRP",
       "quantita": 26.497085,
-      "valore_eur": 19.99
+      "valore_eur": 19.97
     }
   ]
 }
