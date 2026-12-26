@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "26/12 03:17:09",
+    "Moneta": "XRP",
+    "Azione": "COMPRA",
+    "Prezzo (€)": 0.7548,
+    "Sicurezza": "72%",
+    "Spiegazione": "Il prezzo si e' fermato sulla banda inferiore con RSI a 34.96, offrendo un buon rapporto rischio/rendimento per un rimbalzo."
+  },
+  {
+    "Data/Ora": "26/12 03:17:09",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.47,
+    "Sicurezza": "70%",
+    "Spiegazione": "Gia presente in portafoglio, l'RSI e' a 30 (forte ipervenduto); non sussistono motivi di vendita, si mantiene la posizione."
+  },
+  {
+    "Data/Ora": "26/12 03:17:09",
+    "Moneta": "ETH",
+    "Azione": "COMPRA",
+    "Prezzo (€)": 1465.45,
+    "Sicurezza": "75%",
+    "Spiegazione": "L'indicatore RSI e' sceso a 34.27 sotto la banda di Bollinger, configurando una tipica situazione di ipervenduto pronta al rimbalzo."
+  },
+  {
+    "Data/Ora": "26/12 03:17:09",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46155.8,
+    "Sicurezza": "65%",
+    "Spiegazione": "Il prezzo tenta una lieve stabilizzazione sotto la banda inferiore ma l'RSI sopra 36 consiglia cautela prima di entrare."
+  },
+  {
     "Data/Ora": "26/12 03:02:20",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46078.6,
     "Sicurezza": "85%",
     "Spiegazione": "Il prezzo sta rimbalzando sopra la banda inferiore con RSI a 35.25 in ripartenza, offrendo un ottimo punto di acquisto o accumulo."
-  },
-  {
-    "Data/Ora": "25/12 15:33:19",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7569,
-    "Sicurezza": "70%",
-    "Spiegazione": "Non è in portafoglio e l'RSI a 36.92 non soddisfa ancora il criterio di rimbalzo sotto quota 36. Restiamo alla finestra in attesa di un segnale d'acquisto confermato."
-  },
-  {
-    "Data/Ora": "25/12 15:33:19",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 57.01,
-    "Sicurezza": "75%",
-    "Spiegazione": "Già presente in portafoglio. Il prezzo è a contatto con la banda inferiore in ipervenduto; manteniamo la posizione per cogliere l'imminente reazione tecnica rialzista."
-  },
-  {
-    "Data/Ora": "25/12 15:33:19",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1467.11,
-    "Sicurezza": "75%",
-    "Spiegazione": "Moneta già detenuta in portafoglio. L'RSI a 34.79 indica ipervenduto: non si vende sui minimi, ma si attende il recupero verso quota 1490 EUR."
-  },
-  {
-    "Data/Ora": "25/12 15:33:19",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46096.5,
-    "Sicurezza": "75%",
-    "Spiegazione": "Asset già in portafoglio. Con RSI a 35 vicino al supporto inferiore non sussistono condizioni di vendita; manteniamo la posizione in attesa del rimbalzo verso la media mobile."
   }
 ]
