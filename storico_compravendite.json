@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "26/12 04:47:12",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.749,
+    "Sicurezza": "60%",
+    "Spiegazione": "Quotazione statica sui minimi senza chiari volumi di acquisto; manteniamo la posizione in attesa di maggiore direzionalità."
+  },
+  {
+    "Data/Ora": "26/12 04:47:12",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 55.8,
+    "Sicurezza": "65%",
+    "Spiegazione": "Nonostante il forte ipervenduto (RSI a 23.9), la discesa è ancora attiva; conviene attendere un segnale confermato di rimbalzo."
+  },
+  {
+    "Data/Ora": "26/12 04:47:12",
+    "Moneta": "ETH",
+    "Azione": "COMPRA",
+    "Prezzo (€)": 1454.87,
+    "Sicurezza": "70%",
+    "Spiegazione": "Prezzo a contatto con il supporto della banda inferiore e RSI in ipervenduto con primi segnali di ripartenza."
+  },
+  {
+    "Data/Ora": "26/12 04:47:12",
+    "Moneta": "BTC",
+    "Azione": "COMPRA",
+    "Prezzo (€)": 45732.7,
+    "Sicurezza": "72%",
+    "Spiegazione": "L'indicatore RSI vicino a 30 e la reazione rialzista dalla banda inferiore suggeriscono un possibile rimbalzo a breve termine."
+  },
+  {
     "Data/Ora": "26/12 04:32:42",
     "Moneta": "XRP",
     "Azione": "COMPRA",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46236.4,
     "Sicurezza": "65%",
     "Spiegazione": "Bitcoin e in leggero calo sotto la media a 20 periodi con RSI neutrale a 43. Conviene mantenere la posizione senza nuovi ingressi."
-  },
-  {
-    "Data/Ora": "25/12 17:02:23",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7609,
-    "Sicurezza": "80%",
-    "Spiegazione": "XRP è sotto la media mobile senza configurazioni rialziste evidenti; è opportuno attendere prima di entrare a mercato."
-  },
-  {
-    "Data/Ora": "25/12 17:02:23",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 57.08,
-    "Sicurezza": "70%",
-    "Spiegazione": "Solana è debole ma l'RSI a 40 non è ancora in ipervenduto; manteniamo la posizione senza forzare vendite affrettate."
-  },
-  {
-    "Data/Ora": "25/12 17:02:23",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1475.74,
-    "Sicurezza": "75%",
-    "Spiegazione": "Ethereum si muove a metà del canale delle bande di Bollinger, consigliando il mantenimento in attesa di direzionalità."
-  },
-  {
-    "Data/Ora": "25/12 17:02:23",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46325.0,
-    "Sicurezza": "75%",
-    "Spiegazione": "Bitcoin mostra un trend neutro con RSI equilibrato; non ci sono motivi per vendere la posizione né per incrementarla."
   }
 ]
