@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "26/12 01:32:02",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7664,
+    "Sicurezza": "55%",
+    "Spiegazione": "Quotazione compressa all'interno delle bande con RSI neutrale a 55; assenza di minimi sfruttabili per l'acquisto."
+  },
+  {
+    "Data/Ora": "26/12 01:32:02",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 57.51,
+    "Sicurezza": "65%",
+    "Spiegazione": "L'asset è in portafoglio e non mostra segnali di ipercomprato (RSI a 57.5); si consiglia di mantenere la posizione."
+  },
+  {
+    "Data/Ora": "26/12 01:32:02",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1488.18,
+    "Sicurezza": "55%",
+    "Spiegazione": "Movimento stabile a ridosso della media mobile senza spunti direzionali chiari: conviene attendere un segnale più definito."
+  },
+  {
+    "Data/Ora": "26/12 01:32:02",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46764.2,
+    "Sicurezza": "60%",
+    "Spiegazione": "Il prezzo si trova sopra la media a 20 periodi con RSI neutrale a 60; non ci sono segnali d'ingresso ottimali a sconto."
+  },
+  {
     "Data/Ora": "26/12 01:16:48",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46450.0,
     "Sicurezza": "65%",
     "Spiegazione": "Bitcoin e gia in portafoglio; non ci sono segnali di ipercomprato per vendere ne rimbalzi chiari per incrementare. Si consiglia di mantenere la posizione."
-  },
-  {
-    "Data/Ora": "25/12 13:31:56",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7634,
-    "Sicurezza": "70%",
-    "Spiegazione": "Il prezzo si muove senza una direzione decisa all'interno del canale, suggerendo di rimanere alla finestra."
-  },
-  {
-    "Data/Ora": "25/12 13:31:56",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 57.41,
-    "Sicurezza": "68%",
-    "Spiegazione": "Il valore è prossimo alla banda inferiore ma l'RSI non evidenzia ancora un ipervenduto sufficiente per giustificare un rimbalzo affidabile."
-  },
-  {
-    "Data/Ora": "25/12 13:31:56",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1483.41,
-    "Sicurezza": "70%",
-    "Spiegazione": "Ethereum si trova in fase laterale al di sotto della media a 20 periodi; conviene attendere un segnale chiaro di recupero prima di entrare."
-  },
-  {
-    "Data/Ora": "25/12 13:31:56",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46365.1,
-    "Sicurezza": "75%",
-    "Spiegazione": "La posizione in portafoglio viene mantenuta: il prezzo si trova vicino al supporto inferiore ma senza segnali di ipercomprato che giustifichino la vendita."
   }
 ]
