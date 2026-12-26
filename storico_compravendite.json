@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "26/12 20:16:38",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7521,
+    "Sicurezza": "70%",
+    "Spiegazione": "Movimento piatto con oscillazioni minime e indicatori privi di eccessi. Si consiglia di rimanere in attesa."
+  },
+  {
+    "Data/Ora": "26/12 20:16:38",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.19,
+    "Sicurezza": "70%",
+    "Spiegazione": "Volatilità ridotta e oscillatore neutrale a 48.90 a ridosso della SMA 20. Attendere un segnale direzionale chiaro."
+  },
+  {
+    "Data/Ora": "26/12 20:16:38",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1472.2,
+    "Sicurezza": "75%",
+    "Spiegazione": "Quotazione bilanciata all'interno delle bande di Bollinger e RSI a 46.70. Conviene mantenere la posizione senza intervenire."
+  },
+  {
+    "Data/Ora": "26/12 20:16:38",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46111.4,
+    "Sicurezza": "75%",
+    "Spiegazione": "Prezzo stabile vicino alla media mobile con RSI neutrale a 46.57. Non ci sono estremi per comprare o vendere."
+  },
+  {
     "Data/Ora": "26/12 20:02:18",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45902.6,
     "Sicurezza": "65%",
     "Spiegazione": "Il prezzo e stabile sopra la media a breve termine con RSI neutro a 45.80. Conviene mantenere la posizione senza forzare nuovi ingressi."
-  },
-  {
-    "Data/Ora": "26/12 08:32:06",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7517,
-    "Sicurezza": "65%",
-    "Spiegazione": "Prezzo compresso all'interno delle bande di Bollinger con oscillatore RSI stabile al 44%. Non ci sono presupposti per intervenire."
-  },
-  {
-    "Data/Ora": "26/12 08:32:06",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 55.91,
-    "Sicurezza": "60%",
-    "Spiegazione": "Solana sfiora la fascia di ipervenduto ma rimane ancorata alla media mobile. Mancano segnali decisi di inversione rialzista o ribassista."
-  },
-  {
-    "Data/Ora": "26/12 08:32:06",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1465.03,
-    "Sicurezza": "60%",
-    "Spiegazione": "Ethereum scambia sopra la media a 20 periodi ma vicino alla banda superiore senza volumi di rottura decisi. Meglio attendere sviluppi."
-  },
-  {
-    "Data/Ora": "26/12 08:32:06",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 45921.1,
-    "Sicurezza": "65%",
-    "Spiegazione": "Bitcoin si trova in fase neutrale vicino alla media mobile senza eccessi di ipervenduto o ipercomprato. Si consiglia di mantenere la posizione."
   }
 ]
