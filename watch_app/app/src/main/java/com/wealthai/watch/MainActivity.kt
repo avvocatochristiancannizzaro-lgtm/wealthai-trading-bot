@@ -51,8 +51,20 @@ data class WatchTicker(
     val changePct: Double
 )
 
+data class HoldingItem(
+    val asset: String,
+    val amount: Double,
+    val valueEur: Double
+)
+
 data class WatchSnapshot(
     val tickers: List<WatchTicker> = emptyList(),
+    val holdings: List<HoldingItem> = emptyList(),
+    val eurFree: Double = 0.0,
+    val totalEur: Double = 0.0,
+    val pnlEur: Double = 0.0,
+    val pnlPct: Double = 0.0,
+    val benchmarkBtcEur: Double = 0.0,
     val lastCycle: String = "In attesa",
     val lastAction: String = "Standby",
     val loading: Boolean = true,
@@ -103,6 +115,7 @@ private fun WealthAiWatchApp() {
             verticalArrangement = Arrangement.spacedBy(8.dp)
         ) {
             item {
+                val pnlColor = if (state.pnlEur >= 0.0) Color(0xFF4ADE80) else Color(0xFFF87171)
                 Text(
                     text = "WealthAI",
                     color = Color(0xFF38BDF8),
@@ -111,15 +124,37 @@ private fun WealthAiWatchApp() {
                     textAlign = TextAlign.Center
                 )
                 Text(
-                    text = "Ciclo: ${state.lastCycle}",
+                    text = "Totale: ${String.format(Locale.ITALY, "€%.2f", state.totalEur)}",
+                    color = Color.White,
+                    fontSize = 14.sp,
+                    fontWeight = FontWeight.Bold,
+                    textAlign = TextAlign.Center
+                )
+                Text(
+                    text = "P&L: ${String.format(Locale.ITALY, "%+.2f€ (%+.1f%%)", state.pnlEur, state.pnlPct)}",
+                    color = pnlColor,
+                    fontSize = 11.sp,
+                    fontWeight = FontWeight.SemiBold,
+                    textAlign = TextAlign.Center
+                )
+                Text(
+                    text = "EUR liberi: ${String.format(Locale.ITALY, "€%.2f", state.eurFree)}",
                     color = Color(0xFF94A3B8),
                     fontSize = 10.sp,
                     textAlign = TextAlign.Center
                 )
+                if (state.benchmarkBtcEur > 0.0) {
+                    Text(
+                        text = "BTC hold: ${String.format(Locale.ITALY, "€%.2f", state.benchmarkBtcEur)}",
+                        color = Color(0xFFF59E0B),
+                        fontSize = 10.sp,
+                        textAlign = TextAlign.Center
+                    )
+                }
                 Text(
-                    text = state.lastAction,
-                    color = Color(0xFFE2E8F0),
-                    fontSize = 11.sp,
+                    text = "Ciclo: ${state.lastCycle} • ${state.lastAction}",
+                    color = Color(0xFFCBD5E1),
+                    fontSize = 10.sp,
                     textAlign = TextAlign.Center
                 )
             }
@@ -197,6 +232,58 @@ private fun WealthAiWatchApp() {
             }
 
             item {
+                Text(
+                    text = "Portafoglio",
+                    color = Color(0xFF38BDF8),
+                    fontSize = 12.sp,
+                    fontWeight = FontWeight.Bold
+                )
+            }
+
+            if (state.holdings.isEmpty()) {
+                item {
+                    Text(
+                        text = "Nessun asset in portafoglio",
+                        color = Color(0xFF94A3B8),
+                        fontSize = 10.sp,
+                        textAlign = TextAlign.Center
+                    )
+                }
+            } else {
+                items(state.holdings) { item ->
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .background(cardBg, RoundedCornerShape(10.dp))
+                            .border(1.dp, border, RoundedCornerShape(10.dp))
+                            .padding(horizontal = 10.dp, vertical = 6.dp),
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Column {
+                            Text(
+                                text = item.asset,
+                                color = Color.White,
+                                fontSize = 11.sp,
+                                fontWeight = FontWeight.Bold
+                            )
+                            Text(
+                                text = String.format(Locale.ITALY, "%.6f", item.amount),
+                                color = Color(0xFF94A3B8),
+                                fontSize = 10.sp
+                            )
+                        }
+                        Text(
+                            text = String.format(Locale.ITALY, "€%.2f", item.valueEur),
+                            color = Color(0xFF4ADE80),
+                            fontSize = 11.sp,
+                            fontWeight = FontWeight.SemiBold
+                        )
+                    }
+                }
+            }
+
+            item {
                 Button(
                     onClick = { refresh() },
                     colors = ButtonDefaults.buttonColors(backgroundColor = accent),
@@ -223,6 +310,7 @@ private suspend fun loadWatchSnapshot(): WatchSnapshot = withContext(Dispatchers
         "XRP" to "XXRPZEUR"
     )
     val tickers = mutableListOf<WatchTicker>()
+    val priceMap = mutableMapOf<String, Double>()
     var errorMsg: String? = null
 
     try {
@@ -245,10 +333,11 @@ private suspend fun loadWatchSnapshot(): WatchSnapshot = withContext(Dispatchers
                     val open = obj.optJSONArray("o")?.optString(0)?.toDoubleOrNull() ?: last
                     val pct = if (open > 0.0) ((last - open) / open) * 100.0 else 0.0
                     tickers.add(WatchTicker(label, last, pct))
+                    priceMap[label] = last
                 }
             }
         }
-    } catch (e: Exception) {
+    } catch (_: Exception) {
         errorMsg = "Errore prezzi Kraken"
     }
 
@@ -267,8 +356,47 @@ private suspend fun loadWatchSnapshot(): WatchSnapshot = withContext(Dispatchers
         // Mantiene i valori di default se lo storico non è ancora leggibile
     }
 
+    var eurFree = 0.0
+    var totalEur = 0.0
+    var pnlEur = 0.0
+    var pnlPct = 0.0
+    var benchmarkBtcEur = 0.0
+    val holdings = mutableListOf<HoldingItem>()
+    try {
+        val portfolioUrl =
+            "https://raw.githubusercontent.com/avvocatochristiancannizzaro-lgtm/wealthai-trading-bot/main/portafoglio_pubblico.json"
+        val pRoot = JSONObject(URL(portfolioUrl).readText())
+        eurFree = pRoot.optDouble("eur_liberi", 0.0)
+        totalEur = pRoot.optDouble("patrimonio_totale_eur", 0.0)
+        pnlEur = pRoot.optDouble("pnl_eur", 0.0)
+        pnlPct = pRoot.optDouble("pnl_pct", 0.0)
+        benchmarkBtcEur = pRoot.optDouble("benchmark_btc_eur", 0.0)
+        val arr = pRoot.optJSONArray("assets") ?: JSONArray()
+        for (i in 0 until arr.length()) {
+            val obj = arr.optJSONObject(i) ?: continue
+            val asset = obj.optString("asset", "")
+            val amount = obj.optDouble("quantita", 0.0)
+            val fallbackPrice = priceMap[asset] ?: 0.0
+            val valueEur = obj.optDouble("valore_eur", amount * fallbackPrice)
+            if (asset.isNotBlank() && amount > 0.0) {
+                holdings.add(HoldingItem(asset, amount, valueEur))
+            }
+        }
+        if (totalEur == 0.0) {
+            totalEur = eurFree + holdings.sumOf { it.valueEur }
+        }
+    } catch (_: Exception) {
+        // Resta a 0 finché il JSON non è leggibile
+    }
+
     WatchSnapshot(
         tickers = tickers,
+        holdings = holdings,
+        eurFree = eurFree,
+        totalEur = totalEur,
+        pnlEur = pnlEur,
+        pnlPct = pnlPct,
+        benchmarkBtcEur = benchmarkBtcEur,
         lastCycle = lastCycle,
         lastAction = lastAction,
         loading = false,
