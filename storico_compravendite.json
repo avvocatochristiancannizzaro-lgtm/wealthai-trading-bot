@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "26/12 19:02:10",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7542,
+    "Sicurezza": "68%",
+    "Spiegazione": "XRP registra una modesta forza rimanendo sopra la media a breve termine. Nessun segnale di vendita scattato, si raccomanda attesa."
+  },
+  {
+    "Data/Ora": "26/12 19:02:10",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.35,
+    "Sicurezza": "68%",
+    "Spiegazione": "Solana è vicina alla banda superiore ma senza segnali di ipercomprato estremo. È consigliabile mantenere il gettone in portafoglio."
+  },
+  {
+    "Data/Ora": "26/12 19:02:10",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1477.64,
+    "Sicurezza": "70%",
+    "Spiegazione": "Ethereum consolida sopra la SMA a 20 periodi con oscillatore neutrale. La situazione è stabile e suggerisce di attendere."
+  },
+  {
+    "Data/Ora": "26/12 19:02:10",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46303.1,
+    "Sicurezza": "70%",
+    "Spiegazione": "Il prezzo si mantiene sopra la media mobile con RSI neutrale a 61. Conviene mantenere la posizione aperta senza comprare sui massimi locali."
+  },
+  {
     "Data/Ora": "26/12 18:46:47",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45767.8,
     "Sicurezza": "65%",
     "Spiegazione": "Bitcoin si trova poco sotto la media mobile con RSI neutrale. Conviene mantenere la posizione in attesa di una direzione chiara."
-  },
-  {
-    "Data/Ora": "26/12 07:03:08",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7499,
-    "Sicurezza": "65%",
-    "Spiegazione": "Quotazione compressa sotto la SMA a 20 periodi senza chiari catalizzatori di inversione immediata; conviene attendere."
-  },
-  {
-    "Data/Ora": "26/12 07:03:08",
-    "Moneta": "SOL",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 55.92,
-    "Sicurezza": "78%",
-    "Spiegazione": "Netto ipervenduto con RSI a 32.50 sulla banda inferiore di Bollinger; condizioni favorevoli per un rimbalzo rialzista."
-  },
-  {
-    "Data/Ora": "26/12 07:03:08",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1456.61,
-    "Sicurezza": "65%",
-    "Spiegazione": "Prezzo ancora debole sotto la media mobile e RSI sopra quota 36; prudente mantenere la posizione attuale senza incrementare."
-  },
-  {
-    "Data/Ora": "26/12 07:03:08",
-    "Moneta": "BTC",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 45757.6,
-    "Sicurezza": "72%",
-    "Spiegazione": "L'RSI sceso a 35.66 a ridosso del supporto della banda inferiore offre un buon punto di ingresso per un rimbalzo."
   }
 ]
