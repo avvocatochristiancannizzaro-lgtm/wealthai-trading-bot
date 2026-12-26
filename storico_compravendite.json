@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "26/12 17:02:22",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7511,
+    "Sicurezza": "72%",
+    "Spiegazione": "XRP scambia appena sotto la propria media a breve termine con RSI a 46.90 in piena zona neutrale, senza segnali operativi evidenti."
+  },
+  {
+    "Data/Ora": "26/12 17:02:22",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.18,
+    "Sicurezza": "75%",
+    "Spiegazione": "Solana è perfettamente bilanciata sulla media mobile a 20 periodi; la volatilità compressa consiglia di attendere una direzione chiara."
+  },
+  {
+    "Data/Ora": "26/12 17:02:22",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1474.46,
+    "Sicurezza": "70%",
+    "Spiegazione": "Ethereum si trova vicino alla banda superiore ma l'RSI a 58.41 non indica ipercomprato sufficiente a giustificare una vendita immediata."
+  },
+  {
+    "Data/Ora": "26/12 17:02:22",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46134.2,
+    "Sicurezza": "75%",
+    "Spiegazione": "Bitcoin oscilla attorno alla media mobile con RSI neutro a 55.84; non ci sono segnali chiari di inversione o rottura rialzista."
+  },
+  {
     "Data/Ora": "26/12 16:46:50",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45756.1,
     "Sicurezza": "80%",
     "Spiegazione": "Il prezzo e vicino alla banda inferiore con RSI a 33.88 e primi segnali di rimbalzo, ottima occasione per accumulare."
-  },
-  {
-    "Data/Ora": "26/12 05:02:48",
-    "Moneta": "XRP",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 0.7494,
-    "Sicurezza": "74%",
-    "Spiegazione": "L'indicatore RSI a 31.91 vicino al supporto inferiore suggerisce un potenziale recupero dei prezzi a breve termine."
-  },
-  {
-    "Data/Ora": "26/12 05:02:48",
-    "Moneta": "SOL",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 55.95,
-    "Sicurezza": "78%",
-    "Spiegazione": "L'RSI sotto quota 30 e la vicinanza alla banda inferiore indicano forte ipervenduto con buone probabilita di rimbalzo rialzista."
-  },
-  {
-    "Data/Ora": "26/12 05:02:48",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1458.92,
-    "Sicurezza": "60%",
-    "Spiegazione": "L'RSI sopra 36 e il prezzo sotto la media a 20 periodi indicano consolidamento. Conviene attendere sviluppi prima di incrementare."
-  },
-  {
-    "Data/Ora": "26/12 05:02:48",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 45870.6,
-    "Sicurezza": "60%",
-    "Spiegazione": "Il prezzo e sotto la media mobile e l'RSI a 36.44 non offre ancora un chiaro segnale di ingresso; e prudente mantenere la posizione."
   }
 ]
