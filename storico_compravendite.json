@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "26/12 21:46:40",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7495,
+    "Sicurezza": "72%",
+    "Spiegazione": "Prezzo in lieve flessione ma con oscillatori neutrali. Non ci sono motivi per vendere né per incrementare al momento."
+  },
+  {
+    "Data/Ora": "26/12 21:46:40",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 55.91,
+    "Sicurezza": "70%",
+    "Spiegazione": "Il valore oscilla a ridosso della banda inferiore senza chiari impulsi rialzisti. È consigliabile conservare la posizione senza intervenire."
+  },
+  {
+    "Data/Ora": "26/12 21:46:40",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1468.14,
+    "Sicurezza": "70%",
+    "Spiegazione": "Ethereum si trova sotto la media a 20 periodi ma senza eccesso di vendita o acquisto. Manteniamo la posizione in attesa di segnali più chiari."
+  },
+  {
+    "Data/Ora": "26/12 21:46:40",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 45939.2,
+    "Sicurezza": "75%",
+    "Spiegazione": "Il prezzo è vicino al supporto inferiore con RSI a 36.40; non c'è ancora un rimbalzo confermato, quindi conviene attendere prima di muoversi."
+  },
+  {
     "Data/Ora": "26/12 21:32:42",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45666.3,
     "Sicurezza": "65%",
     "Spiegazione": "Il prezzo è sotto la media mobile e vicino al supporto; è consigliabile mantenere la posizione senza incrementare prima di una conferma di rimbalzo."
-  },
-  {
-    "Data/Ora": "26/12 09:46:51",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7511,
-    "Sicurezza": "75%",
-    "Spiegazione": "Prezzo perfettamente allineato alla media mobile e volatilita ridotta. Mancano i presupposti tecnici per intervenire al momento."
-  },
-  {
-    "Data/Ora": "26/12 09:46:51",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 56.01,
-    "Sicurezza": "70%",
-    "Spiegazione": "Solana e ferma attorno alla media a 20 periodi con RSI a 42.36. Nessun segnale estremo che giustifichi acquisti o vendite."
-  },
-  {
-    "Data/Ora": "26/12 09:46:51",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1462.69,
-    "Sicurezza": "70%",
-    "Spiegazione": "Ethereum si muove poco sopra la media a 20 periodi ma senza slancio rialzista convincente. Conviene mantenere la posizione."
-  },
-  {
-    "Data/Ora": "26/12 09:46:51",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 45785.8,
-    "Sicurezza": "75%",
-    "Spiegazione": "Bitcoin e leggermente sotto la media mobile con RSI neutro a 40.62. Non ci sono segnali di rimbalzo imminente ne di vendita urgente."
   }
 ]
