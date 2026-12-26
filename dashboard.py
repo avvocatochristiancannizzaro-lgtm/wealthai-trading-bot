@@ -6,9 +6,11 @@ import pandas as pd
 
 import analista
 import esecutore
+import tesoriere
 import config
 
 FILE_STORICO_ORDINI = "storico_compravendite.json"
+FILE_STORICO_PATRIMONIO = "storico_patrimonio.json"
 
 st.set_page_config(
     page_title="WealthAI • Dashboard Kraken",
@@ -30,7 +32,6 @@ st.markdown("""
         display: none !important;
     }
 
-    /* Riduce i margini per sembrare un'app nativa */
     .block-container {
         padding-top: 0.9rem !important;
         padding-bottom: 2.2rem !important;
@@ -39,20 +40,17 @@ st.markdown("""
         max-width: 100% !important;
     }
 
-    /* Sfondo scuro uniforme control room */
     .stApp {
         background: radial-gradient(circle at top, #131c31 0%, #090d16 62%);
         color: #f8fafc;
     }
 
-    /* Titolo più compatto su mobile */
     h1 {
         font-size: 1.55rem !important;
         line-height: 1.15 !important;
         margin-bottom: 0.35rem !important;
     }
 
-    /* Bottone Aggiorna ben leggibile */
     .stButton > button {
         background: linear-gradient(135deg, #2563eb, #1d4ed8) !important;
         color: #ffffff !important;
@@ -63,7 +61,6 @@ st.markdown("""
         width: 100%;
     }
 
-    /* Card KPI compatte */
     .kpi-card,
     div[data-testid="stMetric"] {
         background: rgba(15, 23, 42, 0.88);
@@ -93,7 +90,6 @@ st.markdown("""
         color: #38bdf8;
     }
 
-    /* Card crypto per griglia 2x2 su mobile */
     .crypto-card {
         background: rgba(15, 23, 42, 0.9);
         border: 1px solid rgba(148, 163, 184, 0.18);
@@ -141,7 +137,6 @@ st.markdown("""
         font-weight: 600;
     }
 
-    /* Tabella coerente col tema scuro */
     [data-testid="stDataFrame"] > div {
         background: rgba(15, 23, 42, 0.92) !important;
         border: 1px solid rgba(148, 163, 184, 0.2) !important;
@@ -151,10 +146,10 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 
-def carica_storico():
-    if os.path.exists(FILE_STORICO_ORDINI):
+def carica_json(percorso):
+    if os.path.exists(percorso):
         try:
-            with open(FILE_STORICO_ORDINI, "r", encoding="utf-8") as f:
+            with open(percorso, "r", encoding="utf-8") as f:
                 return json.load(f)
         except Exception:
             return []
@@ -164,7 +159,6 @@ def carica_storico():
 st.title("💎 WealthAI • Monitor Cloud Kraken")
 st.caption("Il bot gira automaticamente su GitHub Actions ogni 15 minuti (a PC spento).")
 
-# Bottone di aggiornamento rapido
 if st.button("🔄 Aggiorna Dati Ora"):
     st.rerun()
 
@@ -233,10 +227,10 @@ for m in monete_possedute:
     valore_crypto_eur += m["Valore (€)"]
 
 patrimonio_totale = eur_liquidi + valore_crypto_eur
-storico = carica_storico()
+storico = carica_json(FILE_STORICO_ORDINI)
 ultimo_controllo = storico[0].get("Data/Ora", "In attesa") if storico else "In attesa"
 
-# --- KPI ---
+# --- KPI PRINCIPALI ---
 k1, k2, k3 = st.columns(3)
 with k1:
     st.markdown(f"""
@@ -266,7 +260,70 @@ with k3:
 st.write("")
 
 # --- SCHEDE ---
-tab_pf, tab_graf, tab_log = st.tabs(["💼 Portafoglio", "📈 Grafici Live", "📜 Diario Decisioni AI"])
+tab_pnl, tab_pf, tab_graf, tab_log = st.tabs([
+    "📊 P&L Reale",
+    "💼 Portafoglio",
+    "📈 Grafici Live",
+    "📜 Diario Decisioni AI"
+])
+
+with tab_pnl:
+    st.markdown("### 📊 Rendimento Netto vs Buy & Hold BTC")
+    snap = carica_json(FILE_STORICO_PATRIMONIO)
+
+    if not snap:
+        st.info("In attesa del primo snapshot in `storico_patrimonio.json` (verrà creato automaticamente al prossimo ciclo di GitHub Actions).")
+    else:
+        df_p = pd.DataFrame(snap)
+        df_p["dt"] = pd.to_datetime(df_p["timestamp"])
+        ultimo = df_p.iloc[-1]
+
+        p_tot = float(ultimo.get("patrimonio_totale", patrimonio_totale))
+        p_pnl = float(ultimo.get("pnl_eur", 0.0))
+        p_pct = float(ultimo.get("pnl_pct", 0.0))
+        p_eur = float(ultimo.get("eur_liquidi", eur_liquidi))
+        p_btc = float(ultimo.get("benchmark_btc_eur", 0.0))
+        delta_bh = round(p_tot - p_btc, 2) if p_btc > 0 else 0.0
+
+        c1, c2, c3 = st.columns(3)
+        c1.metric("Patrimonio Totale", f"€{p_tot:,.2f}", f"{p_pnl:+.2f} € ({p_pct:+.2f}%)")
+        c2.metric("EUR Liquidi", f"€{p_eur:,.2f}")
+        c3.metric("vs Buy & Hold BTC", f"€{p_btc:,.2f}" if p_btc > 0 else "N/D", f"{delta_bh:+.2f} €" if p_btc > 0 else None)
+
+        fig_pnl = go.Figure()
+        fig_pnl.add_trace(go.Scatter(
+            x=df_p["dt"],
+            y=df_p["patrimonio_totale"],
+            name="Bot (Totale €)",
+            mode="lines+markers",
+            line=dict(color="#38bdf8", width=3, shape="spline")
+        ))
+        if "benchmark_btc_eur" in df_p.columns and df_p["benchmark_btc_eur"].max() > 0:
+            fig_pnl.add_trace(go.Scatter(
+                x=df_p["dt"],
+                y=df_p["benchmark_btc_eur"],
+                name="Benchmark BTC (€)",
+                mode="lines",
+                line=dict(color="#f59e0b", width=2, dash="dash")
+            ))
+        fig_pnl.add_hline(
+            y=tesoriere.CAPITALE_RIFERIMENTO_EUR,
+            line_dash="dot",
+            line_color="#94a3b8",
+            annotation_text=f"Partenza: €{tesoriere.CAPITALE_RIFERIMENTO_EUR:.2f}",
+            annotation_position="top left"
+        )
+        fig_pnl.update_layout(
+            template="plotly_dark",
+            height=320,
+            margin=dict(l=0, r=0, t=20, b=0),
+            paper_bgcolor="rgba(0,0,0,0)",
+            plot_bgcolor="rgba(0,0,0,0)",
+            legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="right", x=1)
+        )
+        st.plotly_chart(fig_pnl, use_container_width=True)
+
+        st.caption(f"Riferimento capitale iniziale: €{tesoriere.CAPITALE_RIFERIMENTO_EUR:.2f} • Confronto BTC su {tesoriere.BTC_BENCHMARK_QTY} BTC.")
 
 with tab_pf:
     if monete_possedute:
