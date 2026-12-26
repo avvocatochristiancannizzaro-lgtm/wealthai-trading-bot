@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "26/12 17:32:09",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7514,
+    "Sicurezza": "65%",
+    "Spiegazione": "Il prezzo oscilla a ridosso della media mobile senza direzione decisa. Meglio restare alla finestra mantenendo le quote."
+  },
+  {
+    "Data/Ora": "26/12 17:32:09",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.23,
+    "Sicurezza": "68%",
+    "Spiegazione": "Fase di equilibrio all'interno delle bande di prezzo con oscillatori bilanciati. È prudente attendere un trend più chiaro."
+  },
+  {
+    "Data/Ora": "26/12 17:32:09",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1474.75,
+    "Sicurezza": "70%",
+    "Spiegazione": "La quotazione viaggia vicino alla parte alta del canale ma senza eccessi di euforia. Conviene mantenere la posizione in portafoglio."
+  },
+  {
+    "Data/Ora": "26/12 17:32:09",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46161.0,
+    "Sicurezza": "72%",
+    "Spiegazione": "Il prezzo è stabile sopra la media e l'indicatore di forza è neutro. Non ci sono segnali di pericolo o di acquisto immediato."
+  },
+  {
     "Data/Ora": "26/12 17:16:42",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45786.8,
     "Sicurezza": "75%",
     "Spiegazione": "Il prezzo ha toccato la parte bassa delle bande con RSI sotto 36, creando i presupposti per un rimbalzo tecnico."
-  },
-  {
-    "Data/Ora": "26/12 05:32:56",
-    "Moneta": "XRP",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 0.7486,
-    "Sicurezza": "75%",
-    "Spiegazione": "L'indicatore RSI sotto quota 32 e il prezzo vicino al supporto inferiore suggeriscono l'esaurimento della spinta ribassista."
-  },
-  {
-    "Data/Ora": "26/12 05:32:56",
-    "Moneta": "SOL",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 55.87,
-    "Sicurezza": "80%",
-    "Spiegazione": "Forte ipervenduto con RSI inferiore a 29 vicino alla banda inferiore di Bollinger, condizione favorevole per un recupero dei prezzi."
-  },
-  {
-    "Data/Ora": "26/12 05:32:56",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1457.91,
-    "Sicurezza": "60%",
-    "Spiegazione": "Il prezzo e sotto la media a 20 periodi e l'RSI e neutrale sopra quota 36, quindi e prudente attendere un segnale piu netto prima di intervenire."
-  },
-  {
-    "Data/Ora": "26/12 05:32:56",
-    "Moneta": "BTC",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 45725.3,
-    "Sicurezza": "75%",
-    "Spiegazione": "L'RSI sotto 34 e la vicinanza alla banda inferiore segnalano ipervenduto con buone probabilita di un rimbalzo tecnico a breve."
   }
 ]
