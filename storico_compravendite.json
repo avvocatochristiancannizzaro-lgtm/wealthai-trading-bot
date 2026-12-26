@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "26/12 16:02:11",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7522,
+    "Sicurezza": "70%",
+    "Spiegazione": "Prezzo perfettamente allineato alla media mobile con RSI a 49.5. Fase di assoluto equilibrio che suggerisce prudenza e attesa."
+  },
+  {
+    "Data/Ora": "26/12 16:02:11",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.07,
+    "Sicurezza": "70%",
+    "Spiegazione": "Solana mostra bassa volatilità e rimane compressa tra le bande di Bollinger. Nessun segnale estremo che giustifichi una vendita o un nuovo acquisto."
+  },
+  {
+    "Data/Ora": "26/12 16:02:11",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1471.22,
+    "Sicurezza": "75%",
+    "Spiegazione": "Ethereum oscilla esattamente sulla sua media mobile senza una chiara direzione. Con RSI a 52 è opportuno mantenere la posizione e monitorare."
+  },
+  {
+    "Data/Ora": "26/12 16:02:11",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46104.0,
+    "Sicurezza": "75%",
+    "Spiegazione": "Bitcoin si muove poco sopra la media mobile a 20 periodi con RSI neutrale a 53. Non ci sono segnali di inversione o accelerazione, ideale attendere."
+  },
+  {
     "Data/Ora": "26/12 15:46:48",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45681.2,
     "Sicurezza": "75%",
     "Spiegazione": "Prezzo sceso sotto la banda inferiore di Bollinger con RSI a 27, configurando un'ottima occasione di rimbalzo tecnico a breve termine."
-  },
-  {
-    "Data/Ora": "26/12 04:02:45",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7498,
-    "Sicurezza": "68%",
-    "Spiegazione": "Asset gia detenuto: il prezzo e a ridosso dei supporti con RSI vicino a 31, situazione da monitorare senza liquidare in perdita."
-  },
-  {
-    "Data/Ora": "26/12 04:02:45",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 55.84,
-    "Sicurezza": "72%",
-    "Spiegazione": "Moneta in portafoglio con RSI profondamente depresso a 22.7; non ci sono segnali di ipercomprato, conviene attendere il rimbalzo."
-  },
-  {
-    "Data/Ora": "26/12 04:02:45",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1454.11,
-    "Sicurezza": "70%",
-    "Spiegazione": "Gia presente in portafoglio: l'indicatore RSI e basso (29.9) ed e opportuno mantenere la posizione evitando vendite sui minimi locali."
-  },
-  {
-    "Data/Ora": "26/12 04:02:45",
-    "Moneta": "BTC",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 45741.0,
-    "Sicurezza": "75%",
-    "Spiegazione": "Il prezzo e sceso sotto la banda inferiore con RSI a 28.5, configurando un forte segnale di ipervenduto favorevole per un rimbalzo tecnico."
   }
 ]
