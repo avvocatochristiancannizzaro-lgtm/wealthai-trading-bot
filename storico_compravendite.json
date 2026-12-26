@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "26/12 01:16:48",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7654,
+    "Sicurezza": "60%",
+    "Spiegazione": "Movimento privo di volatilità direzionale e compresso attorno alla media a 20 periodi; mancano presupposti operativi validi."
+  },
+  {
+    "Data/Ora": "26/12 01:16:48",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 57.31,
+    "Sicurezza": "70%",
+    "Spiegazione": "La posizione in portafoglio non mostra segnali di esaurimento o ipercomprato (RSI 51.86). Conviene mantenere e monitorare i livelli."
+  },
+  {
+    "Data/Ora": "26/12 01:16:48",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1485.11,
+    "Sicurezza": "65%",
+    "Spiegazione": "L'RSI neutro a 54 e la vicinanza alla media mobile indicano indecisione: non sussistono le condizioni per un ingresso rialzista."
+  },
+  {
+    "Data/Ora": "26/12 01:16:48",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46688.7,
+    "Sicurezza": "65%",
+    "Spiegazione": "Prezzo stabile sopra la media a 20 periodi ma senza segnali forti di acquisto. Conviene attendere un chiaro breakout o un ritracciamento."
+  },
+  {
     "Data/Ora": "26/12 01:02:04",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46365.1,
     "Sicurezza": "75%",
     "Spiegazione": "La posizione in portafoglio viene mantenuta: il prezzo si trova vicino al supporto inferiore ma senza segnali di ipercomprato che giustifichino la vendita."
-  },
-  {
-    "Data/Ora": "25/12 13:17:06",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7631,
-    "Sicurezza": "50%",
-    "Spiegazione": "Il movimento laterale-ribassista non presenta conferme rialziste sufficienti; è prudente attendere un segnale di inversione più marcato."
-  },
-  {
-    "Data/Ora": "25/12 13:17:06",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 57.46,
-    "Sicurezza": "55%",
-    "Spiegazione": "La pressione ribassista persiste sotto la media mobile e l'oscillatore non ha ancora toccato livelli ottimali di ipervenduto per acquistare con sicurezza."
-  },
-  {
-    "Data/Ora": "25/12 13:17:06",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1481.84,
-    "Sicurezza": "55%",
-    "Spiegazione": "Il prezzo si trova vicino al supporto ma l'RSI sopra 41 non evidenzia ancora un chiaro segnale di esaurimento della discesa."
-  },
-  {
-    "Data/Ora": "25/12 13:17:06",
-    "Moneta": "BTC",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 46320.2,
-    "Sicurezza": "74%",
-    "Spiegazione": "L'indicatore RSI è sceso sotto 36 e il prezzo ha perforato al ribasso la banda inferiore, creando i presupposti per un pronto rimbalzo tecnico."
   }
 ]
