@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "26/12 22:16:48",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7507,
+    "Sicurezza": "65%",
+    "Spiegazione": "Quotazione compressa attorno alla media mobile a 20 periodi e volatilità ridotta. La strategia ottimale al momento è attendere sviluppi."
+  },
+  {
+    "Data/Ora": "26/12 22:16:48",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.05,
+    "Sicurezza": "65%",
+    "Spiegazione": "Fase di quiete tecnica con indicatori bilanciati. Mancano segnali di rimbalzo deciso o di debolezza critica per intervenire."
+  },
+  {
+    "Data/Ora": "26/12 22:16:48",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1471.47,
+    "Sicurezza": "68%",
+    "Spiegazione": "Ethereum si muove all'interno delle bande di Bollinger senza forza direzionale chiara. È consigliabile mantenere la posizione in portafoglio."
+  },
+  {
+    "Data/Ora": "26/12 22:16:48",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46060.5,
+    "Sicurezza": "70%",
+    "Spiegazione": "Prezzo stabile vicino alla media mobile con RSI neutrale a 46. Non ci sono estremi di mercato che giustifichino acquisti o vendite repentine."
+  },
+  {
     "Data/Ora": "26/12 22:02:09",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45707.9,
     "Sicurezza": "65%",
     "Spiegazione": "Il prezzo e poco sotto la media a 20 periodi con RSI neutrale a 39. Conviene attendere una chiara reazione sui supporti prima di nuove mosse."
-  },
-  {
-    "Data/Ora": "26/12 10:16:59",
-    "Moneta": "XRP",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 0.7484,
-    "Sicurezza": "75%",
-    "Spiegazione": "L'indicatore RSI è sceso sotto 36 a contatto con la banda inferiore di Bollinger, configurando un'opportunità di rimbalzo tecnico a breve termine."
-  },
-  {
-    "Data/Ora": "26/12 10:16:59",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 55.88,
-    "Sicurezza": "60%",
-    "Spiegazione": "Il prezzo si muove vicino alla banda inferiore ma senza segnali decisi di inversione. È opportuno restare in attesa."
-  },
-  {
-    "Data/Ora": "26/12 10:16:59",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1461.78,
-    "Sicurezza": "70%",
-    "Spiegazione": "Ethereum si trova in equilibrio attorno alla media a 20 periodi senza spinte decise. Si consiglia di attendere l'evoluzione del trend."
-  },
-  {
-    "Data/Ora": "26/12 10:16:59",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 45749.3,
-    "Sicurezza": "65%",
-    "Spiegazione": "Prezzo stabile sotto la media a 20 periodi con oscillatore neutrale. Conviene mantenere la posizione senza intervenire."
   }
 ]
