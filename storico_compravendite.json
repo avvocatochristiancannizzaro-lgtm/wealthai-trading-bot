@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "26/12 15:31:41",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7544,
+    "Sicurezza": "70%",
+    "Spiegazione": "XRP registra stabilita a ridosso della resistenza superiore delle bande senza superare la soglia di rischio ipercomprato. E opportuno mantenere la posizione."
+  },
+  {
+    "Data/Ora": "26/12 15:31:41",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.19,
+    "Sicurezza": "75%",
+    "Spiegazione": "Solana e in perfetta parita tecnica attorno alla propria media mobile con oscillatore neutro. Non vi sono segnali di inversione ne di acquisto urgente."
+  },
+  {
+    "Data/Ora": "26/12 15:31:41",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1474.0,
+    "Sicurezza": "68%",
+    "Spiegazione": "Ethereum e vicino alla banda superiore ma l'RSI a 58 indica che c'e ancora spazio prima dell'ipercomprato. E consigliabile monitorare senza vendere frettolosamente."
+  },
+  {
+    "Data/Ora": "26/12 15:31:41",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46174.2,
+    "Sicurezza": "70%",
+    "Spiegazione": "Bitcoin mostra una lieve spinta positiva sopra la media mobile ma senza eccessi di ipercomprato. Conviene mantenere la posizione aperta e attendere segnali piu decisi."
+  },
+  {
     "Data/Ora": "26/12 15:16:35",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46258.1,
     "Sicurezza": "60%",
     "Spiegazione": "Bitcoin scambia sotto la media mobile senza mostrare ipervenduto estremo ne segnali chiari di inversione. Conviene attendere."
-  },
-  {
-    "Data/Ora": "26/12 03:32:18",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7561,
-    "Sicurezza": "65%",
-    "Spiegazione": "Posizione da mantenere: il prezzo è stabile sui minimi ma senza indicatori di inversione o ipercomprato tali da richiedere variazioni."
-  },
-  {
-    "Data/Ora": "26/12 03:32:18",
-    "Moneta": "SOL",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 56.56,
-    "Sicurezza": "80%",
-    "Spiegazione": "L'RSI sotto quota 33 vicino alla banda inferiore segnala un forte ipervenduto favorevole per un rimbalzo a breve termine."
-  },
-  {
-    "Data/Ora": "26/12 03:32:18",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1468.82,
-    "Sicurezza": "70%",
-    "Spiegazione": "La moneta è in portafoglio e non presenta segnali di vendita né di ipercomprato; conviene mantenere la posizione."
-  },
-  {
-    "Data/Ora": "26/12 03:32:18",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46191.7,
-    "Sicurezza": "65%",
-    "Spiegazione": "Il prezzo è sotto la media mobile e l'RSI non è abbastanza basso da giustificare un acquisto immediato. Meglio aspettare."
   }
 ]
