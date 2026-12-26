@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "26/12 18:02:08",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7509,
+    "Sicurezza": "70%",
+    "Spiegazione": "L'asset oscilla poco sotto la media mobile senza volumi né segnali di inversione chiari; manteniamo la posizione con prudenza."
+  },
+  {
+    "Data/Ora": "26/12 18:02:08",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.14,
+    "Sicurezza": "75%",
+    "Spiegazione": "Prezzo allineato alla media mobile e forza relativa a quota 50 indicano perfetto equilibrio. Nessuna manovra richiesta."
+  },
+  {
+    "Data/Ora": "26/12 18:02:08",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1475.79,
+    "Sicurezza": "65%",
+    "Spiegazione": "La quotazione sfiora la banda superiore di Bollinger ma l'RSI sotto 60 non segnala eccesso; restiamo in attesa di conferme."
+  },
+  {
+    "Data/Ora": "26/12 18:02:08",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46151.9,
+    "Sicurezza": "70%",
+    "Spiegazione": "Il prezzo si trova sopra la media a 20 periodi ma l'oscillatore è neutrale senza spinta sufficiente. Conviene mantenere la posizione."
+  },
+  {
     "Data/Ora": "26/12 17:46:53",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45720.9,
     "Sicurezza": "75%",
     "Spiegazione": "L'RSI è a 33.57 vicino alla banda inferiore di Bollinger con un accenno di ripartenza, creando un buon punto d'ingresso per un rimbalzo."
-  },
-  {
-    "Data/Ora": "26/12 06:02:45",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7509,
-    "Sicurezza": "60%",
-    "Spiegazione": "Il valore e stabile ma sotto la media mobile. Non ci sono estremi di ipervenduto o ipercomprato per giustificare operazioni immediate."
-  },
-  {
-    "Data/Ora": "26/12 06:02:45",
-    "Moneta": "SOL",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 55.99,
-    "Sicurezza": "75%",
-    "Spiegazione": "L'indicatore RSI e inferiore a 36 e il prezzo si trova vicino alla banda inferiore di Bollinger, segnalando un potenziale rimbalzo tecnico."
-  },
-  {
-    "Data/Ora": "26/12 06:02:45",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1458.63,
-    "Sicurezza": "65%",
-    "Spiegazione": "Ethereum si muove a metà del canale di oscillazione senza forza direzionale chiara. Si consiglia di attendere sviluppi."
-  },
-  {
-    "Data/Ora": "26/12 06:02:45",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 45799.2,
-    "Sicurezza": "65%",
-    "Spiegazione": "Il prezzo resta sotto la media a 20 periodi con RSI neutrale-basso. Conviene mantenere la posizione senza ulteriori acquisti."
   }
 ]
