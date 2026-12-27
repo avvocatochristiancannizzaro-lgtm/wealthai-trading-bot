@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "27/12 12:16:57",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7549,
+    "Sicurezza": "75%",
+    "Spiegazione": "Posizione in portafoglio neutrale e poco volatile sopra la media mobile; non ci sono motivi per vendere al momento."
+  },
+  {
+    "Data/Ora": "27/12 12:16:57",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.5,
+    "Sicurezza": "75%",
+    "Spiegazione": "Asset in portafoglio stabile sopra la media a 20 periodi; l'RSI a 58 indica continuazione senza segnali di inversione o ipercomprato."
+  },
+  {
+    "Data/Ora": "27/12 12:16:57",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1492.58,
+    "Sicurezza": "70%",
+    "Spiegazione": "Quotazione a ridosso della resistenza delle Bande di Bollinger con RSI a 62.8; meglio attendere un migliore punto di ingresso."
+  },
+  {
+    "Data/Ora": "27/12 12:16:57",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46604.7,
+    "Sicurezza": "70%",
+    "Spiegazione": "Il prezzo e' vicino alla banda superiore e l'RSI sopra 61 sconsiglia nuovi ingressi senza un ritracciamento."
+  },
+  {
     "Data/Ora": "27/12 12:02:16",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46151.4,
     "Sicurezza": "65%",
     "Spiegazione": "Il prezzo si muove vicino alla media mobile con RSI neutrale a 55; non ci sono segnali di inversione né di forte spinta direzionale."
-  },
-  {
-    "Data/Ora": "27/12 00:16:44",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7513,
-    "Sicurezza": "70%",
-    "Spiegazione": "XRP è perfettamente allineato alla media a 20 periodi con RSI a circa 50. Fase di calma piatta in cui è prudente mantenere la posizione."
-  },
-  {
-    "Data/Ora": "27/12 00:16:44",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 56.04,
-    "Sicurezza": "65%",
-    "Spiegazione": "Solana oscilla a ridosso della media mobile con oscillatore neutro a 47. Conviene attendere una chiara direzionalità."
-  },
-  {
-    "Data/Ora": "27/12 00:16:44",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1476.63,
-    "Sicurezza": "60%",
-    "Spiegazione": "Ethereum si muove vicino alla banda superiore di Bollinger ma con RSI a 57, lontano da un ipercomprato che giustifichi la vendita."
-  },
-  {
-    "Data/Ora": "27/12 00:16:44",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46152.9,
-    "Sicurezza": "65%",
-    "Spiegazione": "Bitcoin viaggia poco sopra la media mobile a 20 periodi con RSI neutrale a 55. Non ci sono eccessi per vendere né nuovi trigger per comprare."
   }
 ]
