@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "27/12 21:16:50",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7475,
+    "Sicurezza": "68%",
+    "Spiegazione": "In portafoglio con movimento compresso tra le bande. L'assenza di segnali di debolezza estrema o ipercomprato consiglia di mantenere."
+  },
+  {
+    "Data/Ora": "27/12 21:16:50",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.47,
+    "Sicurezza": "70%",
+    "Spiegazione": "Asset in portafoglio in lieve fase laterale con RSI a 40. Manteniamo la posizione senza forzare chiusure affrettate."
+  },
+  {
+    "Data/Ora": "27/12 21:16:50",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1483.99,
+    "Sicurezza": "70%",
+    "Spiegazione": "La moneta è in portafoglio e si trova vicino al supporto della banda inferiore con RSI a 36. Non vi sono motivi di vendita anticipata."
+  },
+  {
+    "Data/Ora": "27/12 21:16:50",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46562.1,
+    "Sicurezza": "75%",
+    "Spiegazione": "Il prezzo si trova sotto la media mobile e l'RSI a 44 indica neutralità. Non ci sono estremi tecnici favorevoli per aprire una posizione."
+  },
+  {
     "Data/Ora": "27/12 21:02:22",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46551.6,
     "Sicurezza": "80%",
     "Spiegazione": "L'indicatore RSI sopra 73 segnala un forte ipercomprato vicino alla banda superiore. Non è prudente acquistare a questi livelli."
-  },
-  {
-    "Data/Ora": "27/12 09:16:37",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7541,
-    "Sicurezza": "68%",
-    "Spiegazione": "Asset in portafoglio stabile e sopra la SMA 20 con indicatori neutri; non vi sono motivi tecnici per liquidare o incrementare."
-  },
-  {
-    "Data/Ora": "27/12 09:16:37",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 56.48,
-    "Sicurezza": "70%",
-    "Spiegazione": "Moneta in portafoglio con trend positivo sopra la media mobile e RSI sotto 70; conviene mantenere la posizione senza vendere."
-  },
-  {
-    "Data/Ora": "27/12 09:16:37",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1492.75,
-    "Sicurezza": "70%",
-    "Spiegazione": "Anche Ethereum è in forte ipercomprato vicino ai massimi di breve periodo; è prudente attendere una correzione prima di comprare."
-  },
-  {
-    "Data/Ora": "27/12 09:16:37",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46552.5,
-    "Sicurezza": "75%",
-    "Spiegazione": "L'RSI sopra 73 indica ipercomprato a ridosso della banda superiore; non essendo in portafoglio, si attende un ritracciamento."
   }
 ]
