@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "27/12 00:16:44",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7513,
+    "Sicurezza": "70%",
+    "Spiegazione": "XRP è perfettamente allineato alla media a 20 periodi con RSI a circa 50. Fase di calma piatta in cui è prudente mantenere la posizione."
+  },
+  {
+    "Data/Ora": "27/12 00:16:44",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.04,
+    "Sicurezza": "65%",
+    "Spiegazione": "Solana oscilla a ridosso della media mobile con oscillatore neutro a 47. Conviene attendere una chiara direzionalità."
+  },
+  {
+    "Data/Ora": "27/12 00:16:44",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1476.63,
+    "Sicurezza": "60%",
+    "Spiegazione": "Ethereum si muove vicino alla banda superiore di Bollinger ma con RSI a 57, lontano da un ipercomprato che giustifichi la vendita."
+  },
+  {
+    "Data/Ora": "27/12 00:16:44",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46152.9,
+    "Sicurezza": "65%",
+    "Spiegazione": "Bitcoin viaggia poco sopra la media mobile a 20 periodi con RSI neutrale a 55. Non ci sono eccessi per vendere né nuovi trigger per comprare."
+  },
+  {
     "Data/Ora": "27/12 00:02:26",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45979.7,
     "Sicurezza": "65%",
     "Spiegazione": "Bitcoin scambia in un intervallo neutro sopra la media mobile a 20 periodi con RSI a 51. Non ci sono estremi di ipercomprato, conviene mantenere la posizione."
-  },
-  {
-    "Data/Ora": "26/12 12:16:44",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.75,
-    "Sicurezza": "65%",
-    "Spiegazione": "XRP registra movimenti contenuti all'interno delle bande di Bollinger. In assenza di forti spinte rialziste o ribassiste e prudente attendere."
-  },
-  {
-    "Data/Ora": "26/12 12:16:44",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 55.95,
-    "Sicurezza": "65%",
-    "Spiegazione": "Solana e ferma attorno alla media a 20 periodi con RSI neutrale a 44. Conviene monitorare la tenuta del supporto senza intervenire."
-  },
-  {
-    "Data/Ora": "26/12 12:16:44",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1469.04,
-    "Sicurezza": "68%",
-    "Spiegazione": "Ethereum mostra stabilita sopra la media mobile a 20 periodi senza segnali di ipercomprato. Si consiglia di attendere sviluppi direzionali."
-  },
-  {
-    "Data/Ora": "26/12 12:16:44",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 45970.1,
-    "Sicurezza": "70%",
-    "Spiegazione": "Bitcoin scambia poco sopra la media mobile con RSI a 51. Non ci sono eccessi ne segnali di inversione, conviene mantenere la posizione."
   }
 ]
