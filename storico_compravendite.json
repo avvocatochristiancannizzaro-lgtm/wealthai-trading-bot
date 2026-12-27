@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "27/12 19:31:57",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7549,
+    "Sicurezza": "72%",
+    "Spiegazione": "Il prezzo si trova sopra la media mobile a 20 periodi con oscillatore neutrale-positivo; manteniamo senza variazioni."
+  },
+  {
+    "Data/Ora": "27/12 19:31:57",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 57.23,
+    "Sicurezza": "68%",
+    "Spiegazione": "L'asset sfiora la banda superiore e l'RSI è a 68.5; la tendenza resta rialzista per ora, manteniamo la posizione."
+  },
+  {
+    "Data/Ora": "27/12 19:31:57",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1504.55,
+    "Sicurezza": "70%",
+    "Spiegazione": "La posizione in portafoglio è in guadagno ma l'RSI a 67 non è ancora in pieno ipercomprato; conviene mantenere e monitorare."
+  },
+  {
+    "Data/Ora": "27/12 19:31:57",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46929.2,
+    "Sicurezza": "75%",
+    "Spiegazione": "Il prezzo è vicino alla resistenza superiore con RSI moderatamente alto; conviene attendere un ritracciamento prima di acquistare."
+  },
+  {
     "Data/Ora": "27/12 19:16:47",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46249.7,
     "Sicurezza": "75%",
     "Spiegazione": "Il prezzo è vicino alla resistenza della banda superiore ma l'RSI a 65.9 non è ancora in pieno ipercomprato. Conviene mantenere la posizione senza nuovi ingressi."
-  },
-  {
-    "Data/Ora": "27/12 07:16:49",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7527,
-    "Sicurezza": "76%",
-    "Spiegazione": "Movimento laterale poco sopra la media mobile con RSI neutrale a quota 60. Si consiglia di conservare la posizione senza intervenire."
-  },
-  {
-    "Data/Ora": "27/12 07:16:49",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 56.26,
-    "Sicurezza": "75%",
-    "Spiegazione": "L'asset è in fase di consolidamento positivo ma privo di segnali chiari di ipercomprato o di nuovo rimbalzo. La mossa ottimale è attendere."
-  },
-  {
-    "Data/Ora": "27/12 07:16:49",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1482.15,
-    "Sicurezza": "78%",
-    "Spiegazione": "Quotazione stabile sopra la media mobile e vicino alla resistenza della banda superiore. Conviene mantenere la posizione senza forzare nuovi ingressi."
-  },
-  {
-    "Data/Ora": "27/12 07:16:49",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46258.1,
-    "Sicurezza": "80%",
-    "Spiegazione": "Il prezzo si trova sopra la media a 20 periodi ma vicino alla banda superiore. Con un RSI a circa 67 non ci sono gli estremi per comprare né per vendere."
   }
 ]
