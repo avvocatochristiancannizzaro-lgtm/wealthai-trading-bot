@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "27/12 05:32:13",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7493,
+    "Sicurezza": "60%",
+    "Spiegazione": "Prezzo immobile e perfettamente allineato alla media a 20 periodi con RSI neutrale. Nessun segnale di vendita o acquisto attivo."
+  },
+  {
+    "Data/Ora": "27/12 05:32:13",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 55.98,
+    "Sicurezza": "55%",
+    "Spiegazione": "Il trend di brevissimo termine e piatto e i valori tecnici indicano equilibrio tra compratori e venditori. Si consiglia di restare in attesa."
+  },
+  {
+    "Data/Ora": "27/12 05:32:13",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1475.27,
+    "Sicurezza": "58%",
+    "Spiegazione": "Quotazione stabile all'interno delle bande di Bollinger con RSI a 53. Non ci sono eccessi di mercato, quindi e consigliato attendere."
+  },
+  {
+    "Data/Ora": "27/12 05:32:13",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46008.4,
+    "Sicurezza": "60%",
+    "Spiegazione": "Il prezzo si muove vicino alla media mobile con oscillatore RSI neutrale (48.9). Conviene mantenere la posizione e attendere una direzione piu chiara."
+  },
+  {
     "Data/Ora": "27/12 05:16:54",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46151.9,
     "Sicurezza": "70%",
     "Spiegazione": "Il prezzo si trova sopra la media a 20 periodi ma l'oscillatore è neutrale senza spinta sufficiente. Conviene mantenere la posizione."
-  },
-  {
-    "Data/Ora": "26/12 17:46:53",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7502,
-    "Sicurezza": "70%",
-    "Spiegazione": "L'asset sfiora la banda inferiore ma l'RSI a 44.52 non indica un ipervenduto sufficiente per giustificare nuovi ingressi o uscite repentine."
-  },
-  {
-    "Data/Ora": "26/12 17:46:53",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 56.08,
-    "Sicurezza": "70%",
-    "Spiegazione": "Prezzo leggermente sotto la media mobile e RSI a 47.25. Mancano sia l'ipercomprato per vendere sia un supporto chiaro per comprare."
-  },
-  {
-    "Data/Ora": "26/12 17:46:53",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1474.34,
-    "Sicurezza": "75%",
-    "Spiegazione": "Quotazione stabile attorno alla media a 20 periodi e oscillatore neutrale. Nessun segnale di debolezza grave o di ripartenza esplosiva."
-  },
-  {
-    "Data/Ora": "26/12 17:46:53",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46149.3,
-    "Sicurezza": "75%",
-    "Spiegazione": "Il prezzo si muove vicino alla media mobile con RSI neutro a 56.28. Non ci sono segnali di rottura decisa, conviene mantenere la posizione."
   }
 ]
