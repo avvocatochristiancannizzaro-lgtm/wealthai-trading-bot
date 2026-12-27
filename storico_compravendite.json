@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "27/12 20:57:24",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7456,
+    "Sicurezza": "70%",
+    "Spiegazione": "Asset in portafoglio con RSI vicino a 35; si attende il possibile rimbalzo dal supporto senza liquidare in anticipo."
+  },
+  {
+    "Data/Ora": "27/12 20:57:24",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.44,
+    "Sicurezza": "65%",
+    "Spiegazione": "La moneta e in portafoglio e si muove vicino alla banda inferiore. Non ci sono motivi per vendere ne condizioni per incrementare."
+  },
+  {
+    "Data/Ora": "27/12 20:57:24",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1484.7,
+    "Sicurezza": "65%",
+    "Spiegazione": "Gia presente in portafoglio; si trova vicino all'ipervenduto senza segnali di crollo imminente o ipercomprato, conviene mantenere la posizione."
+  },
+  {
+    "Data/Ora": "27/12 20:57:24",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46468.4,
+    "Sicurezza": "60%",
+    "Spiegazione": "Il prezzo e sotto la media mobile e tocca la banda inferiore, ma l'RSI a 40 non offre ancora un chiaro segnale di rimbalzo per comprare."
+  },
+  {
     "Data/Ora": "27/12 20:46:45",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46497.0,
     "Sicurezza": "80%",
     "Spiegazione": "L'indicatore RSI sopra 73 segnala un mercato surriscaldato: comprare adesso comporta un rischio elevato di ritracciamento."
-  },
-  {
-    "Data/Ora": "27/12 08:47:00",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7558,
-    "Sicurezza": "70%",
-    "Spiegazione": "XRP rimane sopra la media mobile a 20 periodi senza segnali di inversione né ipercomprato estremo. Si consiglia di attendere."
-  },
-  {
-    "Data/Ora": "27/12 08:47:00",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 56.54,
-    "Sicurezza": "70%",
-    "Spiegazione": "Solana è vicina alla resistenza superiore ma l'RSI non supera 70. Manteniamo la posizione aperta monitorando i prezzi."
-  },
-  {
-    "Data/Ora": "27/12 08:47:00",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1492.0,
-    "Sicurezza": "80%",
-    "Spiegazione": "Ethereum è in forte ipercomprato e non è in portafoglio. Il rischio di correzione è alto, quindi non è il momento di comprare."
-  },
-  {
-    "Data/Ora": "27/12 08:47:00",
-    "Moneta": "BTC",
-    "Azione": "VENDI",
-    "Prezzo (€)": 46530.0,
-    "Sicurezza": "85%",
-    "Spiegazione": "Bitcoin mostra un chiaro eccesso di acquisti con RSI a 76 ed è vicino alla banda superiore. È saggio monetizzare i guadagni."
   }
 ]
