@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "27/12 22:16:56",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7504,
+    "Sicurezza": "72%",
+    "Spiegazione": "Ultima candela positiva a ridosso della media mobile SMA 20. La fase è di attesa per confermare il superamento della resistenza a breve."
+  },
+  {
+    "Data/Ora": "27/12 22:16:56",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.61,
+    "Sicurezza": "67%",
+    "Spiegazione": "Movimento piatto a metà delle bande di Bollinger con oscillatore equilibrato. Manteniamo il token senza forzare uscite premature."
+  },
+  {
+    "Data/Ora": "27/12 22:16:56",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1490.9,
+    "Sicurezza": "68%",
+    "Spiegazione": "Prezzo stabile poco sotto la media a 20 periodi ma in lieve recupero. Non ci sono eccessi ribassisti o rialzisti: si mantiene."
+  },
+  {
+    "Data/Ora": "27/12 22:16:56",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46641.2,
+    "Sicurezza": "70%",
+    "Spiegazione": "Asset già in portafoglio con andamento laterale e RSI neutro a 50. Conviene mantenere la posizione attendendo un breakout sopra la media mobile."
+  },
+  {
     "Data/Ora": "27/12 22:02:33",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46536.2,
     "Sicurezza": "65%",
     "Spiegazione": "Il prezzo è solido sopra la media ma l'RSI a 66 è vicino alla parte alta; meglio attendere un ritracciamento prima di entrare."
-  },
-  {
-    "Data/Ora": "27/12 10:02:20",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7533,
-    "Sicurezza": "65%",
-    "Spiegazione": "La posizione in portafoglio resta valida: l'RSI a 54 e neutrale e non ci sono segnali di inversione ribassista imminente."
-  },
-  {
-    "Data/Ora": "27/12 10:02:20",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 56.4,
-    "Sicurezza": "65%",
-    "Spiegazione": "L'asset e in portafoglio e mostra un andamento regolare sopra la media senza eccessi di ipercomprato; conviene mantenere la posizione."
-  },
-  {
-    "Data/Ora": "27/12 10:02:20",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1489.6,
-    "Sicurezza": "60%",
-    "Spiegazione": "Andamento stabile sopra la media a 20 periodi senza segnali di ipervenduto; prudente attendere un eventuale ritracciamento."
-  },
-  {
-    "Data/Ora": "27/12 10:02:20",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46451.1,
-    "Sicurezza": "60%",
-    "Spiegazione": "Il prezzo e sopra la media mobile ma l'RSI a 62 non offre un punto d'ingresso favorevole con un buon rapporto rischio/rendimento."
   }
 ]
