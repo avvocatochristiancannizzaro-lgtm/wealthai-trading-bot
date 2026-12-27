@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "27/12 16:16:52",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.751,
+    "Sicurezza": "60%",
+    "Spiegazione": "Asset in portafoglio in fase di compressione attorno alla media mobile; conviene attendere una chiara direzionalità prima di modificare la posizione."
+  },
+  {
+    "Data/Ora": "27/12 16:16:52",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.87,
+    "Sicurezza": "68%",
+    "Spiegazione": "Già in portafoglio e vicino alla banda superiore, ma l'RSI a 64.4 non ha ancora superato la soglia critica di 70 per richiedere la vendita."
+  },
+  {
+    "Data/Ora": "27/12 16:16:52",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1494.01,
+    "Sicurezza": "70%",
+    "Spiegazione": "Posizione in portafoglio da mantenere: il trend rimane solido sopra la SMA20 e l'RSI a 57.7 non mostra ancora segnali di ipercomprato."
+  },
+  {
+    "Data/Ora": "27/12 16:16:52",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46680.7,
+    "Sicurezza": "65%",
+    "Spiegazione": "Prezzo sopra la media ma RSI neutrale a 57; non ci sono segnali sufficientemente forti per giustificare un nuovo acquisto."
+  },
+  {
     "Data/Ora": "27/12 16:02:16",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46088.7,
     "Sicurezza": "70%",
     "Spiegazione": "Il prezzo si trova in una fascia neutrale vicino alla media mobile, senza chiari segnali di inversione o breakout. Conviene mantenere la posizione."
-  },
-  {
-    "Data/Ora": "27/12 04:02:13",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7499,
-    "Sicurezza": "60%",
-    "Spiegazione": "Prezzo piatto allineato alla media mobile a 20 periodi e volatilità contenuta. La scelta migliore è attendere una direzione chiara."
-  },
-  {
-    "Data/Ora": "27/12 04:02:13",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 55.93,
-    "Sicurezza": "60%",
-    "Spiegazione": "RSI a 51.5 riflette un perfetto equilibrio tra compratori e venditori. Non ci sono estremi che giustifichino vendite o nuovi ingressi."
-  },
-  {
-    "Data/Ora": "27/12 04:02:13",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1476.32,
-    "Sicurezza": "65%",
-    "Spiegazione": "Trend laterale vicino alla banda superiore ma senza segnali di eccesso rialzista o debolezza marcata. Mantenere l'asset in portafoglio."
-  },
-  {
-    "Data/Ora": "27/12 04:02:13",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46082.0,
-    "Sicurezza": "65%",
-    "Spiegazione": "Il prezzo si trova in una fase neutrale sopra la media mobile a 20 periodi con RSI a 54. Conviene mantenere la posizione senza ulteriori acquisti o vendite."
   }
 ]
