@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "27/12 23:48:00",
+    "Moneta": "XRP",
+    "Azione": "VENDI",
+    "Prezzo (€)": 0.7364,
+    "Sicurezza": "80%",
+    "Spiegazione": "La pressione ribassista ha spinto il prezzo nettamente sotto la SMA 20; è opportuno liquidare per limitare le perdite."
+  },
+  {
+    "Data/Ora": "27/12 23:48:00",
+    "Moneta": "SOL",
+    "Azione": "VENDI",
+    "Prezzo (€)": 55.71,
+    "Sicurezza": "75%",
+    "Spiegazione": "Sebbene l'ultima candela sia debolmente positiva, il prezzo resta sotto la SMA 20 indicando continuazione del trend debole."
+  },
+  {
+    "Data/Ora": "27/12 23:48:00",
+    "Moneta": "ETH",
+    "Azione": "COMPRA",
+    "Prezzo (€)": 1469.1,
+    "Sicurezza": "83%",
+    "Spiegazione": "Non presente in portafoglio e a forte sconto con RSI a 33 vicino alla banda inferiore, ottimo setup per un rimbalzo veloce."
+  },
+  {
+    "Data/Ora": "27/12 23:48:00",
+    "Moneta": "BTC",
+    "Azione": "VENDI",
+    "Prezzo (€)": 45909.1,
+    "Sicurezza": "78%",
+    "Spiegazione": "Il prezzo ha perso la SMA 20 confermando l'inversione ribassista; conviene chiudere la posizione per salvaguardare il capitale."
+  },
+  {
     "Data/Ora": "27/12 23:32:46",
     "Moneta": "XRP",
     "Azione": "COMPRA",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46587.8,
     "Sicurezza": "70%",
     "Spiegazione": "Il prezzo si avvicina alla banda superiore con un RSI elevato; non ci sono gli estremi per un ingresso a basso rischio."
-  },
-  {
-    "Data/Ora": "27/12 11:32:06",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7527,
-    "Sicurezza": "70%",
-    "Spiegazione": "Già in portafoglio; volatilità molto ridotta e prezzo allineato alla media. Si mantiene la posizione in attesa di direzionalità."
-  },
-  {
-    "Data/Ora": "27/12 11:32:06",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 56.32,
-    "Sicurezza": "70%",
-    "Spiegazione": "Già in portafoglio; la situazione tecnica è stabile e neutrale, non ci sono motivi per vendere né per incrementare."
-  },
-  {
-    "Data/Ora": "27/12 11:32:06",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1487.44,
-    "Sicurezza": "60%",
-    "Spiegazione": "Prezzo bloccato attorno alla media mobile a 20 periodi e indicatori a metà strada. Non ci sono estremi per entrare."
-  },
-  {
-    "Data/Ora": "27/12 11:32:06",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46509.3,
-    "Sicurezza": "65%",
-    "Spiegazione": "Bitcoin mostra una lieve spinta sopra la media mobile ma con RSI neutro. Meglio attendere un segnale rialzista più convincente."
   }
 ]
