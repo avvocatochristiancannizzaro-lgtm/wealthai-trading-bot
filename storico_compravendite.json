@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "27/12 03:02:44",
+    "Moneta": "XRP",
+    "Azione": "COMPRA",
+    "Prezzo (€)": 0.7455,
+    "Sicurezza": "70%",
+    "Spiegazione": "Prezzo appoggiato sul supporto della banda inferiore con RSI a 35.8, favorevole a un ingresso per sfruttare la ripartenza."
+  },
+  {
+    "Data/Ora": "27/12 03:02:44",
+    "Moneta": "SOL",
+    "Azione": "COMPRA",
+    "Prezzo (€)": 55.56,
+    "Sicurezza": "75%",
+    "Spiegazione": "RSI sceso sotto 36 a contatto con la banda inferiore di Bollinger: buon segnale per un potenziale rimbalzo tecnico rapido."
+  },
+  {
+    "Data/Ora": "27/12 03:02:44",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1471.69,
+    "Sicurezza": "65%",
+    "Spiegazione": "Movimento stabile al centro delle bande di Bollinger con oscillatore equilibrato; si attende una direzione più chiara."
+  },
+  {
+    "Data/Ora": "27/12 03:02:44",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 45930.3,
+    "Sicurezza": "60%",
+    "Spiegazione": "Prezzo sotto la media a 20 periodi con RSI neutrale a 41. Conviene mantenere la posizione senza incrementare."
+  },
+  {
     "Data/Ora": "27/12 02:46:48",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46174.2,
     "Sicurezza": "70%",
     "Spiegazione": "Bitcoin mostra una lieve spinta positiva sopra la media mobile ma senza eccessi di ipercomprato. Conviene mantenere la posizione aperta e attendere segnali piu decisi."
-  },
-  {
-    "Data/Ora": "26/12 15:16:35",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.754,
-    "Sicurezza": "65%",
-    "Spiegazione": "Movimento laterale a ridosso della banda superiore senza spunti rialzisti netti ne segnali di inversione. Strategia di attesa consigliata."
-  },
-  {
-    "Data/Ora": "26/12 15:16:35",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 56.23,
-    "Sicurezza": "70%",
-    "Spiegazione": "Il prezzo oscilla a meta del canale delle Bande di Bollinger con forza relativa neutra. Mantenere la posizione in portafoglio."
-  },
-  {
-    "Data/Ora": "26/12 15:16:35",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1475.44,
-    "Sicurezza": "68%",
-    "Spiegazione": "Quotazione vicina alla banda superiore ma senza segnali di ipercomprato eccessivo (RSI a 61). Si raccomanda di attendere sviluppi."
-  },
-  {
-    "Data/Ora": "26/12 15:16:35",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46123.5,
-    "Sicurezza": "70%",
-    "Spiegazione": "Prezzo stabile sopra la media mobile a 20 periodi con RSI neutrale a 55.57. Si consiglia di mantenere la posizione senza aprire nuovi ordini."
   }
 ]
