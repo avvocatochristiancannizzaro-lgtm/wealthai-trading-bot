@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "27/12 13:02:24",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7524,
+    "Sicurezza": "70%",
+    "Spiegazione": "Moneta presente in portafoglio con oscillatori bilanciati e nessuna pressione ribassista evidente. Si consiglia di mantenere la posizione."
+  },
+  {
+    "Data/Ora": "27/12 13:02:24",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.53,
+    "Sicurezza": "70%",
+    "Spiegazione": "L'asset è in portafoglio e mantiene una traiettoria positiva sopra la media mobile, senza eccessi di ipercomprato. Si consiglia di mantenere."
+  },
+  {
+    "Data/Ora": "27/12 13:02:24",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1488.53,
+    "Sicurezza": "65%",
+    "Spiegazione": "Il prezzo si trova appena sotto la media a 20 periodi con RSI in equilibrio. Conviene attendere una direzione più chiara."
+  },
+  {
+    "Data/Ora": "27/12 13:02:24",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46545.7,
+    "Sicurezza": "65%",
+    "Spiegazione": "Prezzo stabile vicino alla media mobile con RSI neutrale. Mancano segnali decisi di rimbalzo per giustificare un acquisto."
+  },
+  {
     "Data/Ora": "27/12 12:46:42",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45945.0,
     "Sicurezza": "65%",
     "Spiegazione": "Il prezzo si muove sotto la media a 20 periodi con RSI neutrale a 41. Non ci sono estremi per vendere o comprare."
-  },
-  {
-    "Data/Ora": "27/12 01:02:23",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7477,
-    "Sicurezza": "70%",
-    "Spiegazione": "Movimento compresso vicino al supporto inferiore con momentum debole. Restiamo alla finestra in attesa di direzione."
-  },
-  {
-    "Data/Ora": "27/12 01:02:23",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 55.77,
-    "Sicurezza": "70%",
-    "Spiegazione": "Il prezzo tocca la banda inferiore ma l'RSI sopra 36 non conferma ancora un rimbalzo solido. Manteniamo senza vendere."
-  },
-  {
-    "Data/Ora": "27/12 01:02:23",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1473.46,
-    "Sicurezza": "80%",
-    "Spiegazione": "Quotazione stabile e perfettamente allineata alla media mobile con RSI bilanciato a 50. La strategia corretta è attendere."
-  },
-  {
-    "Data/Ora": "27/12 01:02:23",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 45972.7,
-    "Sicurezza": "75%",
-    "Spiegazione": "Prezzo poco sotto la media mobile con RSI neutro a 42. Non ci sono estremi tecnici, conviene mantenere la posizione."
   }
 ]
