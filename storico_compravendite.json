@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "27/12 09:02:19",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7536,
+    "Sicurezza": "70%",
+    "Spiegazione": "Il prezzo si muove stabilmente sopra la media a 20 periodi con indicatori bilanciati: manteniamo il token senza intervenire."
+  },
+  {
+    "Data/Ora": "27/12 09:02:19",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.53,
+    "Sicurezza": "75%",
+    "Spiegazione": "L'asset è in portafoglio con trend solido sopra la media mobile. L'RSI non è ancora in ipercomprato estremo, manteniamo la posizione."
+  },
+  {
+    "Data/Ora": "27/12 09:02:19",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1493.75,
+    "Sicurezza": "82%",
+    "Spiegazione": "Con un RSI a oltre 75 e il prezzo a ridosso della banda superiore, è preferibile attendere un consolidamento o calo dei prezzi."
+  },
+  {
+    "Data/Ora": "27/12 09:02:19",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46497.0,
+    "Sicurezza": "80%",
+    "Spiegazione": "L'indicatore RSI sopra 73 segnala un mercato surriscaldato: comprare adesso comporta un rischio elevato di ritracciamento."
+  },
+  {
     "Data/Ora": "27/12 08:47:00",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46131.9,
     "Sicurezza": "75%",
     "Spiegazione": "Bitcoin mostra un trend neutrale con RSI bilanciato a 47.6. Non ci sono estremi di ipervenduto o ipercomprato, conviene mantenere la posizione."
-  },
-  {
-    "Data/Ora": "26/12 21:02:15",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7529,
-    "Sicurezza": "70%",
-    "Spiegazione": "Fase di calma piatta con RSI a 50.21 perfettamente centrato. Non vi sono motivi per liquidare la posizione in portafoglio."
-  },
-  {
-    "Data/Ora": "26/12 21:02:15",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 56.29,
-    "Sicurezza": "68%",
-    "Spiegazione": "Il valore scambia appena sopra la media a 20 periodi senza segnali di debolezza né di ipercomprato. Si consiglia di restare in attesa."
-  },
-  {
-    "Data/Ora": "26/12 21:02:15",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1473.7,
-    "Sicurezza": "70%",
-    "Spiegazione": "Movimento laterale a metà delle bande di Bollinger con oscillatore stabile. Nessun eccesso di acquisti o vendite rilevato."
-  },
-  {
-    "Data/Ora": "26/12 21:02:15",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46131.5,
-    "Sicurezza": "70%",
-    "Spiegazione": "Prezzo in equilibrio vicino alla media mobile con RSI neutro a 47.67. Conviene mantenere la posizione aperta e attendere una direzione chiara."
   }
 ]
