@@ -1,15 +1,10 @@
 {
-  "eur_liberi": 20.15,
-  "patrimonio_totale_eur": 67.63,
-  "pnl_eur": -0.56,
-  "pnl_pct": -0.82,
-  "benchmark_btc_eur": 43.55,
+  "eur_liberi": 27.76,
+  "patrimonio_totale_eur": 67.58,
+  "pnl_eur": -0.58,
+  "pnl_pct": -0.85,
+  "benchmark_btc_eur": 43.64,
   "assets": [
-    {
-      "asset": "BTC",
-      "quantita": 0.000165,
-      "valore_eur": 7.66
-    },
     {
       "asset": "SOL",
       "quantita": 0.350335,
