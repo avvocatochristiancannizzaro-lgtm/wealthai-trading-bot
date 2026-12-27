@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "27/12 20:16:52",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7515,
+    "Sicurezza": "65%",
+    "Spiegazione": "Il trend è piatto e compresso nelle bande; conviene mantenere l asset in portafoglio monitorando la tenuta del supporto."
+  },
+  {
+    "Data/Ora": "27/12 20:16:52",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.89,
+    "Sicurezza": "70%",
+    "Spiegazione": "Quotazione allineata alla media e RSI in perfetto equilibrio; si consiglia di mantenere la posizione senza modifiche."
+  },
+  {
+    "Data/Ora": "27/12 20:16:52",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1499.57,
+    "Sicurezza": "70%",
+    "Spiegazione": "La posizione in portafoglio è stabile sopra la media a 20 periodi e non mostra segnali di inversione ribassista o eccesso."
+  },
+  {
+    "Data/Ora": "27/12 20:16:52",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46816.4,
+    "Sicurezza": "65%",
+    "Spiegazione": "Il prezzo si muove vicino alla media mobile con oscillatore neutro; mancano conferme per un ingresso a basso rischio."
+  },
+  {
     "Data/Ora": "27/12 20:02:08",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46376.6,
     "Sicurezza": "70%",
     "Spiegazione": "L'RSI a 69.63 indica un livello vicino all'ipercomprato senza ancora un chiaro segnale di inversione; conviene mantenere la posizione senza nuovi ingressi."
-  },
-  {
-    "Data/Ora": "27/12 08:02:24",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.753,
-    "Sicurezza": "65%",
-    "Spiegazione": "Prezzo stabile a ridosso della banda superiore con momentum moderato. Non ci sono estremi tecnici per giustificare modifiche al portafoglio."
-  },
-  {
-    "Data/Ora": "27/12 08:02:24",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 56.25,
-    "Sicurezza": "65%",
-    "Spiegazione": "Fase neutro-positiva con oscillatore equilibrato a 58. Si consiglia di attendere sviluppi mantenendo il gettone in portafoglio."
-  },
-  {
-    "Data/Ora": "27/12 08:02:24",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1484.57,
-    "Sicurezza": "68%",
-    "Spiegazione": "Quotazione vicina alla banda superiore ma con RSI sotto 70. Il trend resta positivo e non ci sono motivi per vendere o comprare adesso."
-  },
-  {
-    "Data/Ora": "27/12 08:02:24",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46315.3,
-    "Sicurezza": "70%",
-    "Spiegazione": "Il prezzo si mantiene solido sopra la media mobile a 20 periodi. Con l'RSI a 66 non siamo ancora in zona di ipercomprato, conviene mantenere la posizione."
   }
 ]
