@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "27/12 06:32:06",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7494,
+    "Sicurezza": "60%",
+    "Spiegazione": "Movimento piatto e volatilità compressa attorno a 0.749 EUR. È opportuno attendere un breakout prima di modificare la posizione."
+  },
+  {
+    "Data/Ora": "27/12 06:32:06",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 55.94,
+    "Sicurezza": "60%",
+    "Spiegazione": "Prezzo fermo a metà delle bande di Bollinger con oscillatore a 49.6. Situazione di attesa in assenza di spinta rialzista o ribassista."
+  },
+  {
+    "Data/Ora": "27/12 06:32:06",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1474.22,
+    "Sicurezza": "60%",
+    "Spiegazione": "Ethereum si muove in perfetto equilibrio attorno alla media a 20 periodi. Non ci sono eccessi di ipervenduto o ipercomprato."
+  },
+  {
+    "Data/Ora": "27/12 06:32:06",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46030.6,
+    "Sicurezza": "65%",
+    "Spiegazione": "Prezzo stabile vicino alla media mobile con RSI neutro a 51.5. Nessun segnale operativo chiaro, conviene mantenere e attendere."
+  },
+  {
     "Data/Ora": "27/12 06:16:43",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46303.1,
     "Sicurezza": "70%",
     "Spiegazione": "Il prezzo si mantiene sopra la media mobile con RSI neutrale a 61. Conviene mantenere la posizione aperta senza comprare sui massimi locali."
-  },
-  {
-    "Data/Ora": "26/12 18:46:47",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7551,
-    "Sicurezza": "70%",
-    "Spiegazione": "Movimento moderatamente rialzista con oscillatori in equilibrio; nessun motivo immediato per vendere o incrementare."
-  },
-  {
-    "Data/Ora": "26/12 18:46:47",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 56.43,
-    "Sicurezza": "70%",
-    "Spiegazione": "Prezzo a contatto con la banda superiore ma senza segnali di inversione ribassista; ideale restare in attesa."
-  },
-  {
-    "Data/Ora": "26/12 18:46:47",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1479.8,
-    "Sicurezza": "75%",
-    "Spiegazione": "Trend positivo ma non ancora in ipercomprato. Conviene tenere la posizione proteggendo i profitti."
-  },
-  {
-    "Data/Ora": "26/12 18:46:47",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46360.5,
-    "Sicurezza": "75%",
-    "Spiegazione": "Prezzo solido sopra la media e vicino alla banda superiore. Manteniamo la posizione in attesa di segnali più netti."
   }
 ]
