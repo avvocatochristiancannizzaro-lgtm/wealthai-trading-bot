@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "27/12 11:02:17",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7533,
+    "Sicurezza": "70%",
+    "Spiegazione": "L'indicatore RSI è bilanciato a 53.5 e la tendenza è stabile; si mantiene la posizione in portafoglio."
+  },
+  {
+    "Data/Ora": "27/12 11:02:17",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.39,
+    "Sicurezza": "70%",
+    "Spiegazione": "Asset in portafoglio stabile e senza segnali di inversione ribassista; conviene mantenere la posizione."
+  },
+  {
+    "Data/Ora": "27/12 11:02:17",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1488.54,
+    "Sicurezza": "60%",
+    "Spiegazione": "Quotazione ferma sulla media mobile e indicatori neutrali; mancano segnali chiari di acquisto."
+  },
+  {
+    "Data/Ora": "27/12 11:02:17",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46540.5,
+    "Sicurezza": "65%",
+    "Spiegazione": "Il prezzo è vicino alla banda superiore con RSI a 65, non conveniente per comprare ora."
+  },
+  {
     "Data/Ora": "27/12 10:46:46",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46029.8,
     "Sicurezza": "65%",
     "Spiegazione": "Bitcoin si muove a ridosso della media mobile con oscillatore neutrale a 47; conviene mantenere la posizione senza forzare entrate o uscite."
-  },
-  {
-    "Data/Ora": "26/12 23:05:55",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7513,
-    "Sicurezza": "65%",
-    "Spiegazione": "XRP registra bassa volatilità e un RSI vicino a 50. La posizione in portafoglio va conservata in attesa di un segnale direzionale più deciso."
-  },
-  {
-    "Data/Ora": "26/12 23:05:55",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 56.07,
-    "Sicurezza": "60%",
-    "Spiegazione": "Solana mostra stabilità appena sotto la media a 20 periodi con oscillatore neutrale. Nessun segnale di inversione o ipercomprato, conviene attendere."
-  },
-  {
-    "Data/Ora": "26/12 23:05:55",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1472.63,
-    "Sicurezza": "65%",
-    "Spiegazione": "Ethereum si trova in perfetto equilibrio a metà delle bande di Bollinger con RSI a 50.8. È consigliabile mantenere la posizione attuale senza intervenire."
-  },
-  {
-    "Data/Ora": "26/12 23:05:55",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46037.6,
-    "Sicurezza": "65%",
-    "Spiegazione": "Il prezzo oscilla a ridosso della media mobile a 20 periodi con RSI neutrale a 47. Non ci sono estremi tecnici né per vendere né per incrementare."
   }
 ]
