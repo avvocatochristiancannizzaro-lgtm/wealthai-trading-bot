@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "27/12 20:32:11",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7536,
+    "Sicurezza": "68%",
+    "Spiegazione": "Fase laterale e indicatori neutri con RSI a 54; conviene mantenere la posizione in portafoglio senza intervenire."
+  },
+  {
+    "Data/Ora": "27/12 20:32:11",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 57.03,
+    "Sicurezza": "70%",
+    "Spiegazione": "Posizione in portafoglio da mantenere: oscillatori stabili e nessun segnale di esaurimento del trend o inversione."
+  },
+  {
+    "Data/Ora": "27/12 20:32:11",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1503.0,
+    "Sicurezza": "70%",
+    "Spiegazione": "Gia in portafoglio; la struttura rialzista tiene bene sopra la media mobile e l'RSI non e ancora in ipercomprato."
+  },
+  {
+    "Data/Ora": "27/12 20:32:11",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46967.8,
+    "Sicurezza": "65%",
+    "Spiegazione": "Il prezzo e sopra la media a 20 periodi ma l'RSI a 62 non offre un punto d'ingresso favorevole a basso rischio."
+  },
+  {
     "Data/Ora": "27/12 20:16:52",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46427.0,
     "Sicurezza": "70%",
     "Spiegazione": "Il prezzo e sopra la media ma vicino alla banda superiore. Manteniamo la posizione senza vendere ne incrementare."
-  },
-  {
-    "Data/Ora": "27/12 08:16:56",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7533,
-    "Sicurezza": "65%",
-    "Spiegazione": "L'asset si muove stabilmente sopra la media a 20 periodi con RSI equilibrato a 58.87; si suggerisce di mantenere la posizione in portafoglio."
-  },
-  {
-    "Data/Ora": "27/12 08:16:56",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 56.31,
-    "Sicurezza": "68%",
-    "Spiegazione": "Il prezzo si trova in una zona neutra-positiva con RSI a 61.54; non sussistono le condizioni né per vendere né per incrementare."
-  },
-  {
-    "Data/Ora": "27/12 08:16:56",
-    "Moneta": "ETH",
-    "Azione": "VENDI",
-    "Prezzo (€)": 1488.4,
-    "Sicurezza": "82%",
-    "Spiegazione": "L'indicatore RSI è a 72.02, confermando una condizione di chiaro ipercomprato vicino alla banda superiore; è il momento ideale per monetizzare i profitti."
-  },
-  {
-    "Data/Ora": "27/12 08:16:56",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46376.6,
-    "Sicurezza": "70%",
-    "Spiegazione": "L'RSI a 69.63 indica un livello vicino all'ipercomprato senza ancora un chiaro segnale di inversione; conviene mantenere la posizione senza nuovi ingressi."
   }
 ]
