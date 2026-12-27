@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "27/12 14:46:49",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7517,
+    "Sicurezza": "70%",
+    "Spiegazione": "Prezzo in equilibrio perfetto attorno alla media a 20 periodi e RSI bilanciato. Non vi sono motivi validi né per vendere né per incrementare."
+  },
+  {
+    "Data/Ora": "27/12 14:46:49",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.62,
+    "Sicurezza": "72%",
+    "Spiegazione": "In portafoglio e vicino alla banda superiore ma senza segnali di inversione ribassista o RSI estremo. Conviene tenere la posizione."
+  },
+  {
+    "Data/Ora": "27/12 14:46:49",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1492.1,
+    "Sicurezza": "75%",
+    "Spiegazione": "L'asset in portafoglio galleggia sopra la media mobile senza mostrare segnali di esaurimento o ipercomprato. Si consiglia di mantenere la posizione."
+  },
+  {
+    "Data/Ora": "27/12 14:46:49",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46639.6,
+    "Sicurezza": "70%",
+    "Spiegazione": "Il prezzo è stabile a metà canale con RSI neutrale. Mancano le condizioni di rimbalzo da ipervenduto per un acquisto prudente."
+  },
+  {
     "Data/Ora": "27/12 14:32:05",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45977.5,
     "Sicurezza": "70%",
     "Spiegazione": "Prezzo stabile vicino alla media a 20 periodi con RSI neutrale a 44.87: la posizione resta solida e conviene mantenere senza vendere."
-  },
-  {
-    "Data/Ora": "27/12 02:35:21",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7457,
-    "Sicurezza": "55%",
-    "Spiegazione": "Nonostante il prezzo sia vicino al supporto inferiore, l'RSI sopra 36 consiglia prudenza in attesa di una conferma di ripartenza."
-  },
-  {
-    "Data/Ora": "27/12 02:35:21",
-    "Moneta": "SOL",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 55.59,
-    "Sicurezza": "75%",
-    "Spiegazione": "L'RSI sceso a 33.65 sotto la banda inferiore di Bollinger suggerisce un'eccellente opportunita di rimbalzo statistico a breve termine."
-  },
-  {
-    "Data/Ora": "27/12 02:35:21",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1472.77,
-    "Sicurezza": "65%",
-    "Spiegazione": "Ethereum si muove in perfetto equilibrio attorno alla media a 20 periodi e con RSI bilanciato, indicando assenza di direzionalita chiara."
-  },
-  {
-    "Data/Ora": "27/12 02:35:21",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 45915.0,
-    "Sicurezza": "60%",
-    "Spiegazione": "Il prezzo si trova poco sotto la media mobile con RSI neutrale a 40; al momento non ci sono estremi per comprare o vendere."
   }
 ]
