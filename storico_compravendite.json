@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "27/12 15:32:02",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7524,
+    "Sicurezza": "65%",
+    "Spiegazione": "Asset stabile attorno alla media mobile con RSI bilanciato a 52. Non ci sono segnali di inversione ribassista al momento."
+  },
+  {
+    "Data/Ora": "27/12 15:32:02",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.72,
+    "Sicurezza": "68%",
+    "Spiegazione": "Il prezzo si avvicina alla banda superiore ma l'RSI a 60.42 non mostra ancora ipercomprato sufficiente per giustificare la vendita."
+  },
+  {
+    "Data/Ora": "27/12 15:32:02",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1492.29,
+    "Sicurezza": "70%",
+    "Spiegazione": "Posizione in portafoglio in equilibrio sopra la SMA a 20 periodi. RSI a 56.30 non segnala eccessi, si mantiene la posizione."
+  },
+  {
+    "Data/Ora": "27/12 15:32:02",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46690.0,
+    "Sicurezza": "65%",
+    "Spiegazione": "Prezzo sopra la media a 20 periodi ma RSI neutrale a 58.77. Mancano i requisiti di ipervenduto per un ingresso prudente."
+  },
+  {
     "Data/Ora": "27/12 15:16:46",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46007.9,
     "Sicurezza": "70%",
     "Spiegazione": "Bitcoin oscilla stabilmente intorno alla media a 20 periodi con RSI neutrale a 47.7; non ci sono motivi per vendere o incrementare la posizione."
-  },
-  {
-    "Data/Ora": "27/12 03:16:52",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7479,
-    "Sicurezza": "68%",
-    "Spiegazione": "Prezzo compresso attorno alla media a 20 periodi e nessun eccesso ribassista o rialzista; la strategia ottimale resta l'attesa."
-  },
-  {
-    "Data/Ora": "27/12 03:16:52",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 55.77,
-    "Sicurezza": "68%",
-    "Spiegazione": "Solana scambia all'interno delle bande di Bollinger con forza relativa neutra. È prudente attendere un breakout prima di agire."
-  },
-  {
-    "Data/Ora": "27/12 03:16:52",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1473.15,
-    "Sicurezza": "70%",
-    "Spiegazione": "Ethereum mostra una volatilità minima e indicatore RSI equilibrato a 48, suggerendo di mantenere la posizione senza ulteriori interventi."
-  },
-  {
-    "Data/Ora": "27/12 03:16:52",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46004.2,
-    "Sicurezza": "70%",
-    "Spiegazione": "Il prezzo si muove lateralmente vicino alla media mobile con RSI neutro a 47. Non ci sono segnali operativi decisi al momento."
   }
 ]
