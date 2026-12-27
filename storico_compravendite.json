@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "27/12 09:32:07",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.754,
+    "Sicurezza": "80%",
+    "Spiegazione": "Presente in portafoglio, mostra andamento stabile e moderato senza evidenze ribassiste né eccessi. Posizione da conservare."
+  },
+  {
+    "Data/Ora": "27/12 09:32:07",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.53,
+    "Sicurezza": "75%",
+    "Spiegazione": "Asset già in portafoglio che mantiene il supporto sopra la media mobile. Non è ancora in ipercomprato estremo, perciò conviene mantenerlo."
+  },
+  {
+    "Data/Ora": "27/12 09:32:07",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1491.97,
+    "Sicurezza": "75%",
+    "Spiegazione": "Quotazione vicina ai massimi locali con oscillatore RSI elevato. Non ci sono presupposti favorevoli per entrare ora."
+  },
+  {
+    "Data/Ora": "27/12 09:32:07",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46519.3,
+    "Sicurezza": "80%",
+    "Spiegazione": "Il prezzo si trova vicino alla banda superiore con RSI prossimo a 70. Meglio attendere un ritracciamento prima di valutare nuovi acquisti."
+  },
+  {
     "Data/Ora": "27/12 09:29:04",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46091.6,
     "Sicurezza": "75%",
     "Spiegazione": "Il prezzo oscilla a metà delle bande di Bollinger con RSI neutrale a 48; non ci sono motivi per vendere né per incrementare."
-  },
-  {
-    "Data/Ora": "26/12 21:46:40",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7495,
-    "Sicurezza": "72%",
-    "Spiegazione": "Prezzo in lieve flessione ma con oscillatori neutrali. Non ci sono motivi per vendere né per incrementare al momento."
-  },
-  {
-    "Data/Ora": "26/12 21:46:40",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 55.91,
-    "Sicurezza": "70%",
-    "Spiegazione": "Il valore oscilla a ridosso della banda inferiore senza chiari impulsi rialzisti. È consigliabile conservare la posizione senza intervenire."
-  },
-  {
-    "Data/Ora": "26/12 21:46:40",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1468.14,
-    "Sicurezza": "70%",
-    "Spiegazione": "Ethereum si trova sotto la media a 20 periodi ma senza eccesso di vendita o acquisto. Manteniamo la posizione in attesa di segnali più chiari."
-  },
-  {
-    "Data/Ora": "26/12 21:46:40",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 45939.2,
-    "Sicurezza": "75%",
-    "Spiegazione": "Il prezzo è vicino al supporto inferiore con RSI a 36.40; non c'è ancora un rimbalzo confermato, quindi conviene attendere prima di muoversi."
   }
 ]
