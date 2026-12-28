@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "28/12 04:32:42",
+    "Moneta": "XRP",
+    "Azione": "COMPRA",
+    "Prezzo (€)": 0.7294,
+    "Sicurezza": "76%",
+    "Spiegazione": "Reazione positiva nell'ultima candela vicino al limite inferiore del canale, con RSI basso pronto alla risalita."
+  },
+  {
+    "Data/Ora": "28/12 04:32:42",
+    "Moneta": "SOL",
+    "Azione": "COMPRA",
+    "Prezzo (€)": 55.31,
+    "Sicurezza": "75%",
+    "Spiegazione": "Buon livello di sconto con supporto a 55.18 EUR che mostra reazione rialzista di breve termine."
+  },
+  {
+    "Data/Ora": "28/12 04:32:42",
+    "Moneta": "ETH",
+    "Azione": "COMPRA",
+    "Prezzo (€)": 1458.5,
+    "Sicurezza": "78%",
+    "Spiegazione": "Prezzo vicino al supporto della banda inferiore con RSI a 35 e candela verde in formazione."
+  },
+  {
+    "Data/Ora": "28/12 04:32:42",
+    "Moneta": "BTC",
+    "Azione": "COMPRA",
+    "Prezzo (€)": 45253.9,
+    "Sicurezza": "82%",
+    "Spiegazione": "RSI in forte ipervenduto sotto 30 con tenuta della banda inferiore; ottima occasione di rimbalzo rapido."
+  },
+  {
     "Data/Ora": "28/12 04:17:31",
     "Moneta": "XRP",
     "Azione": "VENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46629.4,
     "Sicurezza": "75%",
     "Spiegazione": "Il prezzo oscilla a metà delle bande con RSI neutro a 54. Non ci sono segnali netti di rimbalzo o acquisto."
-  },
-  {
-    "Data/Ora": "27/12 16:30:51",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7492,
-    "Sicurezza": "55%",
-    "Spiegazione": "Leggera pressione ribassista sotto la media mobile ma lontana dai livelli di allarme o ipercomprato; si consiglia di attendere."
-  },
-  {
-    "Data/Ora": "27/12 16:30:51",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 56.6,
-    "Sicurezza": "65%",
-    "Spiegazione": "La moneta oscilla a metà canale di Bollinger senza eccessi tecnici, giustificando il mantenimento della posizione in portafoglio."
-  },
-  {
-    "Data/Ora": "27/12 16:30:51",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1490.34,
-    "Sicurezza": "65%",
-    "Spiegazione": "Asset già in portafoglio senza segnali di ipercomprato o debolezza critica; conviene mantenere la posizione."
-  },
-  {
-    "Data/Ora": "27/12 16:30:51",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46598.0,
-    "Sicurezza": "60%",
-    "Spiegazione": "Prezzo stabile vicino alla media mobile con RSI neutrale a 53; mancano conferme direzionali per aprire una nuova posizione."
   }
 ]
