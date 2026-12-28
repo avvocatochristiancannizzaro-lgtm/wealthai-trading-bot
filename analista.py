@@ -43,8 +43,8 @@ class OperazioneSingola(BaseModel):
     simbolo: str = Field(description="Coppia esatta es. 'BTC/EUR'")
     azione: str = Field(description="Esattamente 'COMPRA', 'VENDI' o 'ATTENDI'")
     prezzo_attuale: float = Field(description="Prezzo attuale di riferimento in EUR")
-    stop_loss: float = Field(description="Prezzo di uscita di sicurezza (1.2%-1.5% sotto il prezzo)")
-    take_profit: float = Field(description="Prezzo obiettivo di guadagno (1.5%-2.2% sopra il prezzo)")
+    stop_loss: float = Field(description="Prezzo di uscita di sicurezza (2.0%-2.5% sotto il prezzo)")
+    take_profit: float = Field(description="Prezzo obiettivo di guadagno (3.5%-4.5% sopra il prezzo)")
     fiducia: int = Field(description="Livello di sicurezza da 1 a 100")
     spiegazione_semplice: str = Field(description="Spiegazione chiara in italiano semplice (max 2 righe)")
 
@@ -93,14 +93,14 @@ def scansiona_tutto_il_mercato(lista_simboli: list[str], timeframe: str = None) 
             rsi = float(ultimo['RSI_14']) if pd.notna(ultimo['RSI_14']) else 50.0
             sma = float(ultimo['SMA_20']) if pd.notna(ultimo['SMA_20']) else prezzo
 
-            if rsi < 42:
-                situazione = "🟢 Prezzo scontato (Opportunità)"
-            elif rsi > 68:
-                situazione = "🔴 Prezzo alto (Ipercomprato)"
+            if rsi < 32:
+                situazione = "🟢 Ipervenduto (Possibile rimbalzo)"
+            elif rsi > 72:
+                situazione = "🔴 Ipercomprato (Possibile uscita)"
             elif prezzo > sma:
-                situazione = "📈 Trend positivo"
+                situazione = "📈 Sopra media (Trend positivo)"
             else:
-                situazione = "⏸️ Fase laterale"
+                situazione = "⏸️ Fase laterale / debole"
 
             nome = simbolo.replace("/EUR", "")
             righe.append({
@@ -136,11 +136,14 @@ def analizza_tutto_e_decidi(
             bbl, bbu = _estrai_bollinger(df, ultimo)
             rsi = float(ultimo['RSI_14']) if pd.notna(ultimo['RSI_14']) else 50.0
             sma = float(ultimo['SMA_20']) if pd.notna(ultimo['SMA_20']) else float(ultimo['close'])
-            var_candela = ((float(ultimo['close']) - float(precedente['close'])) / float(precedente['close'])) * 100
+            prezzo = float(ultimo['close'])
+            var_candela = ((prezzo - float(precedente['close'])) / float(precedente['close'])) * 100
+            dist_sma = ((prezzo - sma) / sma) * 100
 
             dettagli_mercato.append(
-                f"Asset: {simbolo} | Prezzo: {ultimo['close']:.4f} EUR (Var ultima candela: {var_candela:+.2f}%) | "
-                f"RSI(14): {rsi:.2f} | SMA(20): {sma:.4f} | BB_Inf: {bbl:.4f} | BB_Sup: {bbu:.4f}"
+                f"Asset: {simbolo} | Prezzo: {prezzo:.4f} EUR (Var candela: {var_candela:+.2f}%) | "
+                f"RSI(14): {rsi:.2f} | SMA(20): {sma:.4f} (Dist: {dist_sma:+.2f}%) | "
+                f"BB_Inf: {bbl:.4f} | BB_Sup: {bbu:.4f}"
             )
         except Exception as e:
             dettagli_mercato.append(f"Asset: {simbolo} | Errore dati: {e}")
@@ -148,21 +151,21 @@ def analizza_tutto_e_decidi(
     controlla_e_registra_quota_ai()
 
     prompt = f"""
-    Sei un trader quantitativo attivo e dinamico (Timeframe {tf}, quotate in EUR su Kraken).
-    Il tuo obiettivo è cogliere le buone opportunità di breve periodo mantenendo sempre la protezione
-    tramite Stop-Loss e Take-Profit.
+    Sei un gestore quantitativo estremamente disciplinato (Timeframe {tf}, mercato spot EUR su Kraken).
+    La tua PRIORITÀ ASSOLUTA è PROTEGGERE IL CAPITALE ed evitare perdite dovute a commissioni,
+    spread e falsi segnali. Fare poche operazioni di alta qualità è molto meglio che operare spesso.
 
     Portafoglio attuale: {json.dumps(portafoglio_attuale, ensure_ascii=False)}
 
-    Regole operative bilanciate:
-    1. Scegli 'COMPRA' quando una moneta NON è già in portafoglio e presenta una di queste due condizioni:
-       - Ritracciamento/Prezzo scontato: RSI < 44 oppure prezzo vicino/sotto la banda inferiore BB_Inf con accenno di tenuta.
-       - Slancio rialzista sano: prezzo sopra SMA_20 (o in risalita dall'ultima candela) con RSI compreso tra 45 e 62.
-       Non essere eccessivamente passivo: se ci sono segnali tecnici validi su 1 o 2 monete, cogli l'opportunità.
-    2. Scegli 'VENDI' se la moneta è già in portafoglio e mostra ipercomprato (RSI > 68) oppure chiara inversione ribassista sotto SMA_20.
-    3. Scegli 'ATTENDI' solo se la moneta è in ipercomprato (RSI > 64 senza averla in portafoglio) oppure completamente piatta senza direzione.
-    4. Imposta sempre stop_loss tra 1.2% e 1.5% sotto il prezzo attuale, e take_profit tra 1.5% e 2.2% sopra il prezzo attuale (target rapidi adatti al timeframe {tf}).
-    5. Scrivi spiegazioni chiare in italiano semplice, comprensibili anche a chi non è esperto.
+    Regole operative rigorose:
+    1. L'azione di DEFAULT è 'ATTENDI'. Se il mercato è laterale o ambiguo, NON operare.
+    2. Scegli 'COMPRA' SOLO se la moneta NON è già in portafoglio E rispetta una di queste condizioni forti:
+       - Ipervenduto con tenuta: RSI < 32, prezzo vicino o sotto BB_Inf, ma la candela attuale NON è in crollo (variazione >= 0%).
+       - Rottura confermata: prezzo sopra SMA_20 con RSI tra 50 e 60 e candela positiva chiara (variazione > +0.3%).
+       Non assegnare 'COMPRA' se la tua fiducia è inferiore a 75.
+    3. Scegli 'VENDI' se la moneta è già in portafoglio E mostra chiaro ipercomprato (RSI > 72) oppure forte inversione ribassista sotto BB_Inf/SMA_20 (non vendere per piccole oscillazioni).
+    4. Imposta sempre stop_loss tra 2.0% e 2.5% sotto il prezzo attuale (per evitare falsi stop dovuti al rumore) e take_profit tra 3.5% e 4.5% sopra il prezzo attuale (per coprire abbondantemente le commissioni Kraken).
+    5. Scrivi spiegazioni chiare in italiano semplice (massimo 2 righe).
 
     Dati tecnici rilevati:
     {chr(10).join(dettagli_mercato)}
