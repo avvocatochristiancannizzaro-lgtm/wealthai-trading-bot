@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "28/12 03:17:38",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7295,
+    "Sicurezza": "70%",
+    "Spiegazione": "Già in portafoglio, mostra una candela stabile vicino a BB inferiore e RSI a 30.8. Si resta in attesa del rimbalzo verso quota 0.74 EUR."
+  },
+  {
+    "Data/Ora": "28/12 03:17:38",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 55.29,
+    "Sicurezza": "68%",
+    "Spiegazione": "Asset già in portafoglio che comprime a ridosso del supporto inferiore con RSI a 32.8. Si attende una spinta dei compratori."
+  },
+  {
+    "Data/Ora": "28/12 03:17:38",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1458.99,
+    "Sicurezza": "72%",
+    "Spiegazione": "Già presente in portafoglio, il prezzo si è stabilizzato sul supporto con RSI a 30. Conviene mantenere e attendere la ripresa verso la media."
+  },
+  {
+    "Data/Ora": "28/12 03:17:38",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 45379.9,
+    "Sicurezza": "70%",
+    "Spiegazione": "Moneta già in portafoglio in forte ipervenduto sui minimi della banda inferiore. Si attende il rimbalzo tecnico proteggendo la posizione."
+  },
+  {
     "Data/Ora": "28/12 03:02:51",
     "Moneta": "XRP",
     "Azione": "COMPRA",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46690.0,
     "Sicurezza": "65%",
     "Spiegazione": "Prezzo sopra la media a 20 periodi ma RSI neutrale a 58.77. Mancano i requisiti di ipervenduto per un ingresso prudente."
-  },
-  {
-    "Data/Ora": "27/12 15:16:46",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7499,
-    "Sicurezza": "68%",
-    "Spiegazione": "Prezzo stabile vicino alla banda inferiore ma senza inversione netta né segnali di vendita urgenti."
-  },
-  {
-    "Data/Ora": "27/12 15:16:46",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 56.54,
-    "Sicurezza": "70%",
-    "Spiegazione": "L'asset è in portafoglio e scambia a metà delle bande senza eccessi. Conviene mantenere la posizione."
-  },
-  {
-    "Data/Ora": "27/12 15:16:46",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1489.66,
-    "Sicurezza": "70%",
-    "Spiegazione": "Posizione da mantenere in portafoglio: la situazione tecnica è stabile senza segnali di ipercomprato o debolezza."
-  },
-  {
-    "Data/Ora": "27/12 15:16:46",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46561.1,
-    "Sicurezza": "65%",
-    "Spiegazione": "Prezzo in equilibrio sopra la media a 20 periodi con RSI neutrale. Mancano segnali di ingresso rialzisti evidenti."
   }
 ]
