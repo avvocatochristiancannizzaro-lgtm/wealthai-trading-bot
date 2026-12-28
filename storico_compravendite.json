@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "28/12 06:02:30",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7302,
+    "Sicurezza": "67%",
+    "Spiegazione": "Già in portafoglio. Il prezzo difende il supporto inferiore senza segnali di crollo immediato, manteniamo in attesa del rialzo."
+  },
+  {
+    "Data/Ora": "28/12 06:02:30",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 55.39,
+    "Sicurezza": "72%",
+    "Spiegazione": "Già in portafoglio. Si osserva un buon accenno di recupero verso SMA 20 con RSI in ripresa, teniamo la posizione per raggiungere il target."
+  },
+  {
+    "Data/Ora": "28/12 06:02:30",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1458.04,
+    "Sicurezza": "68%",
+    "Spiegazione": "Già in portafoglio. La candela recente mostra stabilità sopra la banda inferiore, conviene attendere la continuazione della salita."
+  },
+  {
+    "Data/Ora": "28/12 06:02:30",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 45322.4,
+    "Sicurezza": "70%",
+    "Spiegazione": "Già in portafoglio. Il prezzo è in fase di recupero dal supporto con RSI basso, manteniamo la posizione in attesa del rimbalzo verso la media mobile."
+  },
+  {
     "Data/Ora": "28/12 05:47:16",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46915.2,
     "Sicurezza": "75%",
     "Spiegazione": "Il prezzo è a contatto con la banda superiore e l'RSI a 65 non offre un punto di ingresso a basso rischio. Meglio attendere un ritracciamento."
-  },
-  {
-    "Data/Ora": "27/12 18:02:22",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7528,
-    "Sicurezza": "75%",
-    "Spiegazione": "Gia presente in portafoglio con RSI neutrale a 55. La struttura e stabile sopra la media a 20 periodi."
-  },
-  {
-    "Data/Ora": "27/12 18:02:22",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 56.97,
-    "Sicurezza": "70%",
-    "Spiegazione": "Asset in portafoglio in consolidamento vicino alla resistenza. Non ci sono ancora segnali di vendita netta ne di accumulo."
-  },
-  {
-    "Data/Ora": "27/12 18:02:22",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1504.33,
-    "Sicurezza": "70%",
-    "Spiegazione": "Gia in portafoglio con trend positivo sopra la media. L'RSI sfiora 69 ma non supera 70, quindi conviene mantenere la posizione."
-  },
-  {
-    "Data/Ora": "27/12 18:02:22",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46877.9,
-    "Sicurezza": "65%",
-    "Spiegazione": "Il prezzo e vicino alla banda superiore e l'RSI a 64 non offre un punto di ingresso conveniente a basso rischio."
   }
 ]
