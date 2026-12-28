@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "28/12 06:17:04",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7291,
+    "Sicurezza": "71%",
+    "Spiegazione": "Fase laterale a supporto con RSI basso; posizione mantenuta in attesa dell'estensione rialzista verso le resistenze."
+  },
+  {
+    "Data/Ora": "28/12 06:17:04",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 55.29,
+    "Sicurezza": "74%",
+    "Spiegazione": "Mostra un primo accenno di recupero sulla banda inferiore; già in portafoglio, si attende il target di profitto."
+  },
+  {
+    "Data/Ora": "28/12 06:17:04",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1454.89,
+    "Sicurezza": "70%",
+    "Spiegazione": "Prezzo a ridosso della banda inferiore con RSI scarico a 33.7; si attende la risalita verso la media mobile senza liquidare in perdita."
+  },
+  {
+    "Data/Ora": "28/12 06:17:04",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 45298.7,
+    "Sicurezza": "72%",
+    "Spiegazione": "Asset già in portafoglio in fase di ipervenduto con RSI a 35.9; conviene mantenere e attendere la reazione dal supporto inferiore."
+  },
+  {
     "Data/Ora": "28/12 06:02:30",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46832.8,
     "Sicurezza": "65%",
     "Spiegazione": "Prezzo sopra la media ma vicino alla banda superiore senza eccessi di ipervenduto. Meglio attendere un ritracciamento prima di entrare."
-  },
-  {
-    "Data/Ora": "27/12 18:16:58",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7556,
-    "Sicurezza": "68%",
-    "Spiegazione": "Posizione in guadagno sopra la media a 20 periodi. Gli indicatori sono positivi e non mostrano inversioni al ribasso imminenti."
-  },
-  {
-    "Data/Ora": "27/12 18:16:58",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 57.15,
-    "Sicurezza": "70%",
-    "Spiegazione": "Asset in portafoglio vicino all'ipercomprato (RSI 69). Si consiglia di mantenere la posizione monitorando attentamente un eventuale segnale di vendita a quota 70."
-  },
-  {
-    "Data/Ora": "27/12 18:16:58",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1503.02,
-    "Sicurezza": "70%",
-    "Spiegazione": "La moneta è in portafoglio e il trend resta solido sopra la media mobile. L'RSI non ha ancora superato quota 70 per giustificare una vendita."
-  },
-  {
-    "Data/Ora": "27/12 18:16:58",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46915.2,
-    "Sicurezza": "75%",
-    "Spiegazione": "Il prezzo è a contatto con la banda superiore e l'RSI a 65 non offre un punto di ingresso a basso rischio. Meglio attendere un ritracciamento."
   }
 ]
