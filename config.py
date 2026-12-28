@@ -18,7 +18,7 @@ WATCHLIST_CRYPTO = [
 CRYPTO_PRINCIPALI = WATCHLIST_CRYPTO
 
 SIMBOLO = "BTC/EUR"
-TIMEFRAME = "15m"
+TIMEFRAME = "1h"
 VALUTA_QUOTE = "EUR"
 
 # Parametri calibrati sul capitale reale (~40,68 EUR)
