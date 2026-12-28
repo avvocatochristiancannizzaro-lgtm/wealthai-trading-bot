@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "28/12 02:03:48",
+    "Moneta": "XRP",
+    "Azione": "VENDI",
+    "Prezzo (€)": 0.7343,
+    "Sicurezza": "74%",
+    "Spiegazione": "Quotazione stabilmente sotto la SMA 20 con momentum ribassista. Si procede alla vendita prudenziale a tutela del saldo."
+  },
+  {
+    "Data/Ora": "28/12 02:03:48",
+    "Moneta": "SOL",
+    "Azione": "VENDI",
+    "Prezzo (€)": 55.63,
+    "Sicurezza": "73%",
+    "Spiegazione": "Il trend di breve termine rimane debole sotto la media a 20 periodi. Meglio uscire dalla posizione per contenere il rischio."
+  },
+  {
+    "Data/Ora": "28/12 02:03:48",
+    "Moneta": "ETH",
+    "Azione": "VENDI",
+    "Prezzo (€)": 1464.55,
+    "Sicurezza": "76%",
+    "Spiegazione": "La permanenza sotto la SMA 20 conferma la tendenza ribassista a breve termine. È opportuno liquidare l'asset già in portafoglio."
+  },
+  {
+    "Data/Ora": "28/12 02:03:48",
+    "Moneta": "BTC",
+    "Azione": "VENDI",
+    "Prezzo (€)": 45652.3,
+    "Sicurezza": "78%",
+    "Spiegazione": "Il prezzo si trova sotto la media mobile a 20 periodi con RSI debole a 33. Conviene vendere per proteggere il capitale da ulteriori ribassi."
+  },
+  {
     "Data/Ora": "28/12 01:47:13",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46553.3,
     "Sicurezza": "65%",
     "Spiegazione": "Il prezzo è stabile attorno alla media mobile con RSI neutro a 54.60. Non ci sono estremi di ipervenduto per comprare con sicurezza."
-  },
-  {
-    "Data/Ora": "27/12 14:02:19",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7479,
-    "Sicurezza": "70%",
-    "Spiegazione": "Il prezzo tocca il supporto inferiore senza evidenziare vendite di panico; manteniamo la posizione in attesa di rimbalzo verso la media."
-  },
-  {
-    "Data/Ora": "27/12 14:02:19",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 56.26,
-    "Sicurezza": "75%",
-    "Spiegazione": "Moneta in portafoglio con andamento stabile tra le bande di Bollinger; si attende uno sviluppo direzionale senza vendere."
-  },
-  {
-    "Data/Ora": "27/12 14:02:19",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1483.59,
-    "Sicurezza": "75%",
-    "Spiegazione": "L'asset è in portafoglio in fase di consolidamento; l'RSI a 46.86 non mostra ipercomprato né inversioni critiche, manteniamo la posizione."
-  },
-  {
-    "Data/Ora": "27/12 14:02:19",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46380.4,
-    "Sicurezza": "70%",
-    "Spiegazione": "Il prezzo scambia sotto la media mobile con RSI neutrale a 47.76; non vi sono segnali sufficienti per entrare."
   }
 ]
