@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "28/12 17:02:20",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7133,
+    "Sicurezza": "70%",
+    "Spiegazione": "Asset gia in portafoglio con RSI in ipervenduto e candela verde sopra la banda inferiore. Non ci sono motivi per liquidare in perdita."
+  },
+  {
+    "Data/Ora": "28/12 17:02:20",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 55.4,
+    "Sicurezza": "75%",
+    "Spiegazione": "Movimento laterale con prezzo sopra la SMA 20 e RSI bilanciato. Posizione protetta da mantenere in attesa di direzionalita."
+  },
+  {
+    "Data/Ora": "28/12 17:02:20",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1448.2,
+    "Sicurezza": "70%",
+    "Spiegazione": "Oscillazione limitata attorno alla media mobile con oscillatore neutrale. Nessun segnale di vendita o rottura critica."
+  },
+  {
+    "Data/Ora": "28/12 17:02:20",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 45532.1,
+    "Sicurezza": "75%",
+    "Spiegazione": "Prezzo stabile sopra la media mobile a 20 periodi con RSI neutrale a 47.31. Si mantiene la posizione senza intervenire."
+  },
+  {
     "Data/Ora": "28/12 16:02:35",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46345.2,
     "Sicurezza": "75%",
     "Spiegazione": "Il prezzo si è posizionato sotto la media SMA 20 indicando debolezza di breve periodo. Meglio chiudere per difendere il capitale."
-  },
-  {
-    "Data/Ora": "27/12 22:16:56",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7504,
-    "Sicurezza": "72%",
-    "Spiegazione": "Ultima candela positiva a ridosso della media mobile SMA 20. La fase è di attesa per confermare il superamento della resistenza a breve."
-  },
-  {
-    "Data/Ora": "27/12 22:16:56",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 56.61,
-    "Sicurezza": "67%",
-    "Spiegazione": "Movimento piatto a metà delle bande di Bollinger con oscillatore equilibrato. Manteniamo il token senza forzare uscite premature."
-  },
-  {
-    "Data/Ora": "27/12 22:16:56",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1490.9,
-    "Sicurezza": "68%",
-    "Spiegazione": "Prezzo stabile poco sotto la media a 20 periodi ma in lieve recupero. Non ci sono eccessi ribassisti o rialzisti: si mantiene."
-  },
-  {
-    "Data/Ora": "27/12 22:16:56",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46641.2,
-    "Sicurezza": "70%",
-    "Spiegazione": "Asset già in portafoglio con andamento laterale e RSI neutro a 50. Conviene mantenere la posizione attendendo un breakout sopra la media mobile."
   }
 ]
