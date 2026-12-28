@@ -2,7 +2,7 @@ name: WealthAI Trading Bot H24 (Kraken)
 
 on:
   schedule:
-    - cron: '*/15 * * * *'
+    - cron: '0 * * * *'
   workflow_dispatch:
 
 permissions:
