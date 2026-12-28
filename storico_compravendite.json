@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "28/12 02:17:09",
+    "Moneta": "XRP",
+    "Azione": "COMPRA",
+    "Prezzo (€)": 0.7332,
+    "Sicurezza": "78%",
+    "Spiegazione": "XRP ha fermato la discesa sul supporto inferiore con un RSI a 34, segnalando un potenziale imminente recupero."
+  },
+  {
+    "Data/Ora": "28/12 02:17:09",
+    "Moneta": "SOL",
+    "Azione": "COMPRA",
+    "Prezzo (€)": 55.6,
+    "Sicurezza": "75%",
+    "Spiegazione": "Solana ha ritracciato fino a un livello di prezzo conveniente con RSI sotto 40, offrendo un buon rapporto rischio/rendimento."
+  },
+  {
+    "Data/Ora": "28/12 02:17:09",
+    "Moneta": "ETH",
+    "Azione": "COMPRA",
+    "Prezzo (€)": 1462.11,
+    "Sicurezza": "80%",
+    "Spiegazione": "Ethereum si trova in area di ipervenduto con prezzo a ridosso del supporto inferiore delle Bollinger Bands, favorendo una risalita veloce."
+  },
+  {
+    "Data/Ora": "28/12 02:17:09",
+    "Moneta": "BTC",
+    "Azione": "COMPRA",
+    "Prezzo (€)": 45539.2,
+    "Sicurezza": "82%",
+    "Spiegazione": "Bitcoin mostra un RSI molto basso vicino a quota 30 e tocca la banda inferiore, creando un'eccellente finestra per un rimbalzo tecnico a breve termine."
+  },
+  {
     "Data/Ora": "28/12 02:03:48",
     "Moneta": "XRP",
     "Azione": "VENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46540.6,
     "Sicurezza": "60%",
     "Spiegazione": "Il prezzo oscilla a ridosso della media mobile con RSI neutrale a 53.90, senza chiari segnali direzionali."
-  },
-  {
-    "Data/Ora": "27/12 14:16:49",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7503,
-    "Sicurezza": "65%",
-    "Spiegazione": "In portafoglio con movimento laterale sotto la media mobile ma senza pressioni ribassiste estreme. Si consiglia di tenere la posizione."
-  },
-  {
-    "Data/Ora": "27/12 14:16:49",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 56.48,
-    "Sicurezza": "70%",
-    "Spiegazione": "Presente in portafoglio con andamento equilibrato e RSI a 54.23. Conviene mantenere la posizione in attesa di un breakout rialzista."
-  },
-  {
-    "Data/Ora": "27/12 14:16:49",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1488.2,
-    "Sicurezza": "70%",
-    "Spiegazione": "Asset già in portafoglio che viaggia perfettamente allineato alla media mobile. Nessun segnale di vendita o ipercomprato."
-  },
-  {
-    "Data/Ora": "27/12 14:16:49",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46553.3,
-    "Sicurezza": "65%",
-    "Spiegazione": "Il prezzo è stabile attorno alla media mobile con RSI neutro a 54.60. Non ci sono estremi di ipervenduto per comprare con sicurezza."
   }
 ]
