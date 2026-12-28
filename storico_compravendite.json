@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "28/12 21:02:11",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7159,
+    "Sicurezza": "70%",
+    "Spiegazione": "RSI vicino all'ipervenduto ma sopra la banda inferiore delle Bollinger. Manteniamo la posizione senza forzare vendite su debolezza lieve."
+  },
+  {
+    "Data/Ora": "28/12 21:02:11",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 55.58,
+    "Sicurezza": "75%",
+    "Spiegazione": "Asset in lieve consolidamento sopra SMA 20 con indicatori equilibrati. Nessuna condizione di uscita raggiunta."
+  },
+  {
+    "Data/Ora": "28/12 21:02:11",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1458.53,
+    "Sicurezza": "75%",
+    "Spiegazione": "Movimento moderatamente rialzista ma senza eccessi di ipercomprato. Si mantiene la posizione proteggendo il capitale."
+  },
+  {
+    "Data/Ora": "28/12 21:02:11",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 45605.1,
+    "Sicurezza": "75%",
+    "Spiegazione": "Prezzo stabile sopra la media a 20 periodi e RSI neutrale. Posizione mantenuta in attesa di un trend direzionale definito."
+  },
+  {
     "Data/Ora": "28/12 20:02:20",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45909.1,
     "Sicurezza": "78%",
     "Spiegazione": "Il prezzo ha perso la SMA 20 confermando l'inversione ribassista; conviene chiudere la posizione per salvaguardare il capitale."
-  },
-  {
-    "Data/Ora": "27/12 23:32:46",
-    "Moneta": "XRP",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 0.7353,
-    "Sicurezza": "76%",
-    "Spiegazione": "Forte ritracciamento con RSI a 28.3 ampiamente scontato; configurazione favorevole per un ingresso tattico a target rapido."
-  },
-  {
-    "Data/Ora": "27/12 23:32:46",
-    "Moneta": "SOL",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 55.55,
-    "Sicurezza": "82%",
-    "Spiegazione": "RSI sotto 30 in netto ipervenduto con prezzo che rimbalza esattamente sulla banda inferiore; segnale favorevole per un rialzo di breve respiro."
-  },
-  {
-    "Data/Ora": "27/12 23:32:46",
-    "Moneta": "ETH",
-    "Azione": "VENDI",
-    "Prezzo (€)": 1468.61,
-    "Sicurezza": "75%",
-    "Spiegazione": "Asset già in portafoglio che evidenzia debolezza e permane sotto la media mobile a 20 periodi; preferibile chiudere la posizione a protezione del capitale."
-  },
-  {
-    "Data/Ora": "27/12 23:32:46",
-    "Moneta": "BTC",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 45828.8,
-    "Sicurezza": "80%",
-    "Spiegazione": "Prezzo in forte sconto con RSI a 32 e tenuta del supporto sulla banda inferiore di Bollinger, ottima opportunità per un rimbalzo veloce."
   }
 ]
