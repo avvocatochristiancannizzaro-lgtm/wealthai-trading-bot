@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "28/12 01:32:40",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7342,
+    "Sicurezza": "68%",
+    "Spiegazione": "Il mercato è completamente piatto con variazione nulla nell'ultima candela. Conviene attendere l'emergere di una chiara direzione."
+  },
+  {
+    "Data/Ora": "28/12 01:32:40",
+    "Moneta": "SOL",
+    "Azione": "VENDI",
+    "Prezzo (€)": 55.68,
+    "Sicurezza": "70%",
+    "Spiegazione": "Nonostante un lieve tentativo di rimbalzo, il prezzo resta compresso sotto la media a 20. Si raccomanda la vendita protettiva."
+  },
+  {
+    "Data/Ora": "28/12 01:32:40",
+    "Moneta": "ETH",
+    "Azione": "VENDI",
+    "Prezzo (€)": 1466.64,
+    "Sicurezza": "74%",
+    "Spiegazione": "Quotazione stabilmente sotto la SMA a 20 periodi e momentum debole. È consigliabile uscire dalla posizione per evitare ulteriori cali."
+  },
+  {
+    "Data/Ora": "28/12 01:32:40",
+    "Moneta": "BTC",
+    "Azione": "VENDI",
+    "Prezzo (€)": 45760.6,
+    "Sicurezza": "75%",
+    "Spiegazione": "Il prezzo si trova sotto la media mobile a 20 periodi con pressione ribassista persistente. Conviene chiudere la posizione per salvaguardare il capitale."
+  },
+  {
     "Data/Ora": "28/12 01:16:57",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46219.0,
     "Sicurezza": "60%",
     "Spiegazione": "Bitcoin si trova sotto la media mobile con RSI neutro-basso ma senza un segnale chiaro di inversione; conviene attendere conferme prima di entrare."
-  },
-  {
-    "Data/Ora": "27/12 13:32:07",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7528,
-    "Sicurezza": "65%",
-    "Spiegazione": "Posizione in portafoglio da mantenere: RSI a 49.71 indica perfetto equilibrio, nessun allarme ribassista."
-  },
-  {
-    "Data/Ora": "27/12 13:32:07",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 56.52,
-    "Sicurezza": "70%",
-    "Spiegazione": "Moneta in portafoglio con andamento stabile sopra la media a 20 periodi; non ci sono segnali di ipercomprato per vendere."
-  },
-  {
-    "Data/Ora": "27/12 13:32:07",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1489.6,
-    "Sicurezza": "60%",
-    "Spiegazione": "Quotazione compressa all'interno delle bande di Bollinger e RSI bilanciato, mancano condizioni rialziste certe."
-  },
-  {
-    "Data/Ora": "27/12 13:32:07",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46552.0,
-    "Sicurezza": "65%",
-    "Spiegazione": "Il prezzo si muove vicino alla media mobile con RSI neutrale a 56, senza una spinta chiara per entrare."
   }
 ]
