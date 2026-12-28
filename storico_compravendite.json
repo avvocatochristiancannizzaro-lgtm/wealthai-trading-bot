@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "28/12 19:02:33",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7146,
+    "Sicurezza": "75%",
+    "Spiegazione": "RSI in ipervenduto ma la candela tiene sopra la banda inferiore; non si vende sui minimi senza rottura violenta."
+  },
+  {
+    "Data/Ora": "28/12 19:02:33",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 55.34,
+    "Sicurezza": "80%",
+    "Spiegazione": "Andamento laterale e indicatori neutri; non vi sono segnali di uscita né motivi per chiudere la posizione."
+  },
+  {
+    "Data/Ora": "28/12 19:02:33",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1445.84,
+    "Sicurezza": "80%",
+    "Spiegazione": "Prezzo a contatto con la SMA 20 senza segnali di inversione ribassista marcata, posizione mantenuta."
+  },
+  {
+    "Data/Ora": "28/12 19:02:33",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 45437.5,
+    "Sicurezza": "85%",
+    "Spiegazione": "Asset già in portafoglio; prezzo stabile poco sopra la media a 20 periodi e oscillatori neutri."
+  },
+  {
     "Data/Ora": "28/12 18:27:57",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45900.5,
     "Sicurezza": "78%",
     "Spiegazione": "Il prezzo e scivolato sotto la media SMA(20), indicando debolezza a breve termine. Vendiamo per proteggere i profitti ed evitare ulteriori cali."
-  },
-  {
-    "Data/Ora": "27/12 23:02:59",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7459,
-    "Sicurezza": "68%",
-    "Spiegazione": "Andamento piatto a ridosso dei supporti con RSI scarico; restiamo in osservazione senza forzare uscite premature."
-  },
-  {
-    "Data/Ora": "27/12 23:02:59",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 56.28,
-    "Sicurezza": "72%",
-    "Spiegazione": "Fase laterale vicino alla banda inferiore con tentativo di tenuta; attendiamo sviluppi mantenendo attive le tutele."
-  },
-  {
-    "Data/Ora": "27/12 23:02:59",
-    "Moneta": "ETH",
-    "Azione": "VENDI",
-    "Prezzo (€)": 1483.45,
-    "Sicurezza": "78%",
-    "Spiegazione": "Posizione debole sotto la media SMA a 20 periodi senza accenni di rimbalzo; liquidiamo per proteggere il capitale."
-  },
-  {
-    "Data/Ora": "27/12 23:02:59",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46384.5,
-    "Sicurezza": "70%",
-    "Spiegazione": "Il prezzo si mantiene sopra il supporto inferiore di Bollinger con un lieve rimbalzo; attendiamo conferma prima di prendere decisioni."
   }
 ]
