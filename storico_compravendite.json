@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "28/12 07:32:16",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.719,
+    "Sicurezza": "74%",
+    "Spiegazione": "Posizione aperta con RSI a 26 che inizia a rimbalzare. Conviene attendere che il movimento rialzista sviluppi verso il target."
+  },
+  {
+    "Data/Ora": "28/12 07:32:16",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 54.56,
+    "Sicurezza": "75%",
+    "Spiegazione": "Già in portafoglio in forte ipervenduto: non si vende sui minimi, si mantiene la posizione in attesa del recupero verso la media."
+  },
+  {
+    "Data/Ora": "28/12 07:32:16",
+    "Moneta": "ETH",
+    "Azione": "COMPRA",
+    "Prezzo (€)": 1435.59,
+    "Sicurezza": "85%",
+    "Spiegazione": "RSI profondo a 26.4 sul supporto della banda inferiore con prima reazione rialzista. Segnale classico di ingresso su ritracciamento."
+  },
+  {
+    "Data/Ora": "28/12 07:32:16",
+    "Moneta": "BTC",
+    "Azione": "COMPRA",
+    "Prezzo (€)": 44924.6,
+    "Sicurezza": "82%",
+    "Spiegazione": "Prezzo a forte sconto con RSI a 31.9 e tenuta della banda inferiore con candela verde. Ottimo punto di ingresso per rimbalzo."
+  },
+  {
     "Data/Ora": "28/12 07:28:40",
     "Moneta": "XRP",
     "Azione": "COMPRA",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46758.2,
     "Sicurezza": "60%",
     "Spiegazione": "Prezzo allineato alla media mobile con RSI neutrale a 52. Conviene attendere un chiaro segnale direzionale prima di entrare."
-  },
-  {
-    "Data/Ora": "27/12 19:46:38",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7539,
-    "Sicurezza": "70%",
-    "Spiegazione": "Posizione in portafoglio in fase laterale-rialzista stabile. L'RSI a 56 conferma equilibrio tra compratori e venditori, si consiglia di attendere."
-  },
-  {
-    "Data/Ora": "27/12 19:46:38",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 57.11,
-    "Sicurezza": "75%",
-    "Spiegazione": "Asset in portafoglio ben impostato sopra la media a 20 periodi. Non ci sono segnali di inversione o ipercomprato, conviene continuare a mantenerla."
-  },
-  {
-    "Data/Ora": "27/12 19:46:38",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1502.24,
-    "Sicurezza": "75%",
-    "Spiegazione": "Moneta già in portafoglio con andamento positivo sopra la media mobile. L'RSI a 62 non segnala eccessi, ideale mantenere la posizione."
-  },
-  {
-    "Data/Ora": "27/12 19:46:38",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46882.9,
-    "Sicurezza": "70%",
-    "Spiegazione": "Il prezzo si trova nella parte alta del canale ma senza ipervenduto favorevole all'acquisto. È prudente attendere un consolidamento o ritracciamento."
   }
 ]
