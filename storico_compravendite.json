@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "28/12 12:02:30",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.715,
+    "Sicurezza": "70%",
+    "Spiegazione": "Forte ipervenduto con tenuta sopra la banda inferiore. Nessun motivo tecnico di vendita precipitosa sui minimi."
+  },
+  {
+    "Data/Ora": "28/12 12:02:30",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 54.77,
+    "Sicurezza": "70%",
+    "Spiegazione": "Prezzo compresso verso la banda inferiore con RSI neutrale-basso. Si mantiene la posizione senza forzare vendite."
+  },
+  {
+    "Data/Ora": "28/12 12:02:30",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1432.05,
+    "Sicurezza": "75%",
+    "Spiegazione": "In ipervenduto con candela oraria in lieve recupero (+0.04%). Già detenuto in portafoglio, si attende il rimbalzo."
+  },
+  {
+    "Data/Ora": "28/12 12:02:30",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 45053.2,
+    "Sicurezza": "70%",
+    "Spiegazione": "Asset già in portafoglio in lieve consolidamento sopra la banda inferiore. Non vi sono segnali di uscita anticipata."
+  },
+  {
     "Data/Ora": "28/12 11:02:41",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46562.1,
     "Sicurezza": "75%",
     "Spiegazione": "Il prezzo si trova sotto la media mobile e l'RSI a 44 indica neutralità. Non ci sono estremi tecnici favorevoli per aprire una posizione."
-  },
-  {
-    "Data/Ora": "27/12 21:02:22",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7476,
-    "Sicurezza": "67%",
-    "Spiegazione": "Il valore oscilla vicino alla banda inferiore senza rotture ribassiste marcate; conviene monitorare e mantenere l'asset."
-  },
-  {
-    "Data/Ora": "27/12 21:02:22",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 56.48,
-    "Sicurezza": "68%",
-    "Spiegazione": "Posizione in portafoglio stabile vicino al supporto; gli indicatori rimangono neutrali senza ragioni per liquidare o incrementare."
-  },
-  {
-    "Data/Ora": "27/12 21:02:22",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1486.83,
-    "Sicurezza": "70%",
-    "Spiegazione": "La moneta è in portafoglio e si mantiene sopra il supporto inferiore; non essendoci segnali di ipercomprato o crolli imminenti, si mantiene la posizione."
-  },
-  {
-    "Data/Ora": "27/12 21:02:22",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46538.5,
-    "Sicurezza": "65%",
-    "Spiegazione": "Il prezzo quota sotto la media mobile e l'RSI non evidenzia ancora un ipervenduto sufficiente per giustificare un nuovo ingresso."
   }
 ]
