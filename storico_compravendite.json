@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "28/12 18:27:57",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7139,
+    "Sicurezza": "60%",
+    "Spiegazione": "L'asset è in ipervenduto ma mostra una tenuta sopra la banda inferiore; non vi sono estremi per vendere ai minimi."
+  },
+  {
+    "Data/Ora": "28/12 18:27:57",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 55.43,
+    "Sicurezza": "68%",
+    "Spiegazione": "Movimento privo di direzionalità marcata con indicatori in perfetto equilibrio; si mantiene la posizione aperta."
+  },
+  {
+    "Data/Ora": "28/12 18:27:57",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1446.6,
+    "Sicurezza": "65%",
+    "Spiegazione": "Prezzo stabile vicino alla media mobile con RSI neutrale; non emergono motivi tecnici per liquidare la posizione."
+  },
+  {
+    "Data/Ora": "28/12 18:27:57",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 45512.1,
+    "Sicurezza": "70%",
+    "Spiegazione": "L'asset è già in portafoglio e scambia in un intervallo laterale sopra la SMA 20 senza segnali di ipercomprato."
+  },
+  {
     "Data/Ora": "28/12 18:02:35",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46384.5,
     "Sicurezza": "70%",
     "Spiegazione": "Il prezzo si mantiene sopra il supporto inferiore di Bollinger con un lieve rimbalzo; attendiamo conferma prima di prendere decisioni."
-  },
-  {
-    "Data/Ora": "27/12 22:47:19",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7437,
-    "Sicurezza": "70%",
-    "Spiegazione": "Gia presente in portafoglio; trovandosi sui minimi locali conviene mantenere la posizione per puntare al recupero verso il target."
-  },
-  {
-    "Data/Ora": "27/12 22:47:19",
-    "Moneta": "SOL",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 56.11,
-    "Sicurezza": "76%",
-    "Spiegazione": "RSI a 37 e reazione positiva dal supporto della banda inferiore, ideale per sfruttare il rimbalzo a breve termine."
-  },
-  {
-    "Data/Ora": "27/12 22:47:19",
-    "Moneta": "ETH",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 1480.02,
-    "Sicurezza": "75%",
-    "Spiegazione": "Prezzo vicino al supporto inferiore con RSI a 39 in ripresa, ottima configurazione per un recupero verso la media."
-  },
-  {
-    "Data/Ora": "27/12 22:47:19",
-    "Moneta": "BTC",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 46269.5,
-    "Sicurezza": "78%",
-    "Spiegazione": "L'RSI sotto 44 e la tenuta della banda inferiore indicano un buon punto d'ingresso a sconto con ripartenza imminente."
   }
 ]
