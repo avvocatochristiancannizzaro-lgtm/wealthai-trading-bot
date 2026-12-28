@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "28/12 00:32:44",
+    "Moneta": "XRP",
+    "Azione": "VENDI",
+    "Prezzo (€)": 0.7354,
+    "Sicurezza": "74%",
+    "Spiegazione": "Debolezza persistente sotto la media mobile a 20 periodi con candela negativa: chiusura per proteggere il capitale."
+  },
+  {
+    "Data/Ora": "28/12 00:32:44",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 55.72,
+    "Sicurezza": "65%",
+    "Spiegazione": "Moneta in portafoglio al momento completamente piatta (0.00%): attendiamo un segnale direzionale prima di agire."
+  },
+  {
+    "Data/Ora": "28/12 00:32:44",
+    "Moneta": "ETH",
+    "Azione": "COMPRA",
+    "Prezzo (€)": 1471.79,
+    "Sicurezza": "78%",
+    "Spiegazione": "Asset in ritracciamento con RSI sotto quota 44 e tenuta del supporto: configurazione ideale per un ingresso rapido."
+  },
+  {
+    "Data/Ora": "28/12 00:32:44",
+    "Moneta": "BTC",
+    "Azione": "COMPRA",
+    "Prezzo (€)": 45890.3,
+    "Sicurezza": "80%",
+    "Spiegazione": "Prezzo a forte sconto con RSI a 37 vicino alla banda inferiore: ottima occasione per un veloce rimbalzo rialzista."
+  },
+  {
     "Data/Ora": "28/12 00:17:13",
     "Moneta": "XRP",
     "Azione": "COMPRA",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46478.1,
     "Sicurezza": "80%",
     "Spiegazione": "Prezzo stabile poco sotto la media a 20 periodi e RSI neutrale a 53.20. Non ci sono estremi di ipervenduto o rotture rialziste per comprare."
-  },
-  {
-    "Data/Ora": "27/12 12:16:57",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7549,
-    "Sicurezza": "75%",
-    "Spiegazione": "Posizione in portafoglio neutrale e poco volatile sopra la media mobile; non ci sono motivi per vendere al momento."
-  },
-  {
-    "Data/Ora": "27/12 12:16:57",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 56.5,
-    "Sicurezza": "75%",
-    "Spiegazione": "Asset in portafoglio stabile sopra la media a 20 periodi; l'RSI a 58 indica continuazione senza segnali di inversione o ipercomprato."
-  },
-  {
-    "Data/Ora": "27/12 12:16:57",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1492.58,
-    "Sicurezza": "70%",
-    "Spiegazione": "Quotazione a ridosso della resistenza delle Bande di Bollinger con RSI a 62.8; meglio attendere un migliore punto di ingresso."
-  },
-  {
-    "Data/Ora": "27/12 12:16:57",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46604.7,
-    "Sicurezza": "70%",
-    "Spiegazione": "Il prezzo e' vicino alla banda superiore e l'RSI sopra 61 sconsiglia nuovi ingressi senza un ritracciamento."
   }
 ]
