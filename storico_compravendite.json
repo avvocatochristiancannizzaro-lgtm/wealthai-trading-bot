@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "28/12 04:02:45",
+    "Moneta": "XRP",
+    "Azione": "COMPRA",
+    "Prezzo (€)": 0.7318,
+    "Sicurezza": "80%",
+    "Spiegazione": "Asset non in portafoglio con ottimo ritracciamento e RSI a 37.79 vicino alla banda inferiore; ottima occasione per puntare a un rapido recupero."
+  },
+  {
+    "Data/Ora": "28/12 04:02:45",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 55.53,
+    "Sicurezza": "70%",
+    "Spiegazione": "Movimento laterale a ridosso della media mobile a 20 periodi; rimaniamo in posizione proteggendo il capitale con lo stop loss."
+  },
+  {
+    "Data/Ora": "28/12 04:02:45",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1462.88,
+    "Sicurezza": "68%",
+    "Spiegazione": "Prezzo stabile poco sopra la banda inferiore con RSI a 39.23; manteniamo la posizione senza vendere su livelli di prezzo già compressi."
+  },
+  {
+    "Data/Ora": "28/12 04:02:45",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 45443.4,
+    "Sicurezza": "65%",
+    "Spiegazione": "Già in portafoglio con candela piatta e RSI basso a 32.89; conviene mantenere la posizione in attesa di un rimbalzo tecnico dal supporto."
+  },
+  {
     "Data/Ora": "28/12 03:47:03",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46680.7,
     "Sicurezza": "65%",
     "Spiegazione": "Prezzo sopra la media ma RSI neutrale a 57; non ci sono segnali sufficientemente forti per giustificare un nuovo acquisto."
-  },
-  {
-    "Data/Ora": "27/12 16:02:16",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7513,
-    "Sicurezza": "68%",
-    "Spiegazione": "Prezzo in perfetto equilibrio sulla media mobile a 20 periodi; nessun segnale negativo, si consiglia il mantenimento."
-  },
-  {
-    "Data/Ora": "27/12 16:02:16",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 56.77,
-    "Sicurezza": "72%",
-    "Spiegazione": "La moneta e solida e vicina alla resistenza; l'RSI a 61 consiglia di lasciar correre il trade senza liquidare in anticipo."
-  },
-  {
-    "Data/Ora": "27/12 16:02:16",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1494.88,
-    "Sicurezza": "75%",
-    "Spiegazione": "Posizione in guadagno vicino alla banda superiore; non siamo ancora in ipercomprato, conviene mantenere la posizione."
-  },
-  {
-    "Data/Ora": "27/12 16:02:16",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46670.1,
-    "Sicurezza": "70%",
-    "Spiegazione": "Il prezzo e stabile sopra la media ma l'RSI a 57 non offre un punto di ingresso conveniente a sconto."
   }
 ]
