@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "28/12 07:02:45",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7281,
+    "Sicurezza": "74%",
+    "Spiegazione": "Gia in portafoglio; la candela positiva conferma la tenuta del supporto e giustifica il mantenimento della posizione."
+  },
+  {
+    "Data/Ora": "28/12 07:02:45",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 55.22,
+    "Sicurezza": "72%",
+    "Spiegazione": "Gia in portafoglio; il prezzo sta rimbalzando dal supporto inferiore senza segnali di uscita anticipata."
+  },
+  {
+    "Data/Ora": "28/12 07:02:45",
+    "Moneta": "ETH",
+    "Azione": "COMPRA",
+    "Prezzo (€)": 1449.58,
+    "Sicurezza": "83%",
+    "Spiegazione": "Forte ritracciamento con RSI basso a 34.91 e supporto ben tenuto sulla banda inferiore di Bollinger."
+  },
+  {
+    "Data/Ora": "28/12 07:02:45",
+    "Moneta": "BTC",
+    "Azione": "COMPRA",
+    "Prezzo (€)": 45311.0,
+    "Sicurezza": "80%",
+    "Spiegazione": "Prezzo a sconto con RSI a 42.46 e candela recente in ripartenza positiva sopra la media mobile a 20 periodi."
+  },
+  {
     "Data/Ora": "28/12 06:47:51",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46850.0,
     "Sicurezza": "65%",
     "Spiegazione": "Il prezzo scambia sopra la media mobile ma senza chiari segnali di ipervenduto o rottura impulsiva. Conviene attendere un punto d'ingresso migliore."
-  },
-  {
-    "Data/Ora": "27/12 19:02:31",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7533,
-    "Sicurezza": "70%",
-    "Spiegazione": "Il trend è moderatamente rialzista e stabile con RSI a 55; non vi sono motivi di vendita anticipata né segnali di inversione al ribasso."
-  },
-  {
-    "Data/Ora": "27/12 19:02:31",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 57.14,
-    "Sicurezza": "72%",
-    "Spiegazione": "Asset già in portafoglio che viaggia saldo sopra la media mobile. L'RSI non supera 70, per cui si continua a mantenere la posizione."
-  },
-  {
-    "Data/Ora": "27/12 19:02:31",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1503.35,
-    "Sicurezza": "75%",
-    "Spiegazione": "La posizione in portafoglio è in guadagno ma l'RSI a 65,7 non ha ancora toccato l'ipercomprato estremo; conviene mantenere il trade con stop loss a protezione."
-  },
-  {
-    "Data/Ora": "27/12 19:02:31",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46894.0,
-    "Sicurezza": "70%",
-    "Spiegazione": "Il prezzo è vicino al limite superiore delle bande e l'RSI a 63 suggerisce cautela: non ci sono le condizioni di sconto ideali per comprare."
   }
 ]
