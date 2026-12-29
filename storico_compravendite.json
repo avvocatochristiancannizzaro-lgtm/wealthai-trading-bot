@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "29/12 21:02:21",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7027,
+    "Sicurezza": "80%",
+    "Spiegazione": "Posizione aperta. RSI prossimo all'ipervenduto ma tenuta sopra il supporto inferiore, si attende il rimbalzo senza chiusure affrettate."
+  },
+  {
+    "Data/Ora": "29/12 21:02:21",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 55.58,
+    "Sicurezza": "85%",
+    "Spiegazione": "Già in portafoglio; movimento laterale contenuto a ridosso della media mobile senza segnali di inversione o ipercomprato."
+  },
+  {
+    "Data/Ora": "29/12 21:02:21",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1443.52,
+    "Sicurezza": "85%",
+    "Spiegazione": "Asset già posseduto in portafoglio. Le quotazioni tengono sopra la banda inferiore delle Bollinger, senza eccessi ribassisti o rialzisti."
+  },
+  {
+    "Data/Ora": "29/12 21:02:21",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 45161.3,
+    "Sicurezza": "85%",
+    "Spiegazione": "Posizione già in portafoglio. Prezzo in moderata compressione sotto la SMA 20 con RSI neutrale, nessuna condizione estrema per liquidare."
+  },
+  {
     "Data/Ora": "29/12 20:02:26",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45298.7,
     "Sicurezza": "72%",
     "Spiegazione": "Asset già in portafoglio in fase di ipervenduto con RSI a 35.9; conviene mantenere e attendere la reazione dal supporto inferiore."
-  },
-  {
-    "Data/Ora": "28/12 06:02:30",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7302,
-    "Sicurezza": "67%",
-    "Spiegazione": "Già in portafoglio. Il prezzo difende il supporto inferiore senza segnali di crollo immediato, manteniamo in attesa del rialzo."
-  },
-  {
-    "Data/Ora": "28/12 06:02:30",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 55.39,
-    "Sicurezza": "72%",
-    "Spiegazione": "Già in portafoglio. Si osserva un buon accenno di recupero verso SMA 20 con RSI in ripresa, teniamo la posizione per raggiungere il target."
-  },
-  {
-    "Data/Ora": "28/12 06:02:30",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1458.04,
-    "Sicurezza": "68%",
-    "Spiegazione": "Già in portafoglio. La candela recente mostra stabilità sopra la banda inferiore, conviene attendere la continuazione della salita."
-  },
-  {
-    "Data/Ora": "28/12 06:02:30",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 45322.4,
-    "Sicurezza": "70%",
-    "Spiegazione": "Già in portafoglio. Il prezzo è in fase di recupero dal supporto con RSI basso, manteniamo la posizione in attesa del rimbalzo verso la media mobile."
   }
 ]
