@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "29/12 00:02:25",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7234,
+    "Sicurezza": "75%",
+    "Spiegazione": "Fase laterale priva di direzionalita estrema; nessuna condizione di vendita soddisfatta."
+  },
+  {
+    "Data/Ora": "29/12 00:02:25",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.31,
+    "Sicurezza": "70%",
+    "Spiegazione": "Buona tenuta sopra la media mobile a 20 periodi con indicatori equilibrati, confermata la tenuta del trade."
+  },
+  {
+    "Data/Ora": "29/12 00:02:25",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1477.47,
+    "Sicurezza": "70%",
+    "Spiegazione": "Trend rialzista intatto vicino alla banda superiore, ma RSI sotto 72: manteniamo senza intervenire."
+  },
+  {
+    "Data/Ora": "29/12 00:02:25",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 45952.9,
+    "Sicurezza": "70%",
+    "Spiegazione": "Prezzo solido sopra la SMA 20 e RSI neutrale-positivo; non ci sono motivi per liquidare la posizione."
+  },
+  {
     "Data/Ora": "28/12 23:02:17",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45890.3,
     "Sicurezza": "80%",
     "Spiegazione": "Prezzo a forte sconto con RSI a 37 vicino alla banda inferiore: ottima occasione per un veloce rimbalzo rialzista."
-  },
-  {
-    "Data/Ora": "28/12 00:17:13",
-    "Moneta": "XRP",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 0.7354,
-    "Sicurezza": "85%",
-    "Spiegazione": "RSI molto basso a 31.17 vicino alla banda inferiore con prima reazione positiva, ideale per un rapido rimbalzo."
-  },
-  {
-    "Data/Ora": "28/12 00:17:13",
-    "Moneta": "SOL",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 55.63,
-    "Sicurezza": "82%",
-    "Spiegazione": "Forte sconto con RSI a 33.8 e tenuta del supporto sulla banda inferiore di Bollinger; ottimo punto di ingresso."
-  },
-  {
-    "Data/Ora": "28/12 00:17:13",
-    "Moneta": "ETH",
-    "Azione": "VENDI",
-    "Prezzo (€)": 1471.65,
-    "Sicurezza": "75%",
-    "Spiegazione": "Asset in portafoglio scivolato sotto la SMA 20; conviene uscire per evitare ulteriori ribassi nel breve periodo."
-  },
-  {
-    "Data/Ora": "28/12 00:17:13",
-    "Moneta": "BTC",
-    "Azione": "VENDI",
-    "Prezzo (€)": 45875.4,
-    "Sicurezza": "75%",
-    "Spiegazione": "Il prezzo si trova sotto la media mobile SMA 20 indicando debolezza; chiudiamo la posizione per proteggere il capitale."
   }
 ]
