@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "29/12 02:09:14",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.717,
+    "Sicurezza": "75%",
+    "Spiegazione": "Prezzo allineato alla media a 20 periodi senza rotture ribassiste significative. Si mantiene la posizione in attesa di sviluppi."
+  },
+  {
+    "Data/Ora": "29/12 02:09:14",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 55.95,
+    "Sicurezza": "80%",
+    "Spiegazione": "Asset in portafoglio in consolidamento sopra la media mobile. L'RSI a 55.82 non giustifica una presa di profitto anticipata."
+  },
+  {
+    "Data/Ora": "29/12 02:09:14",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1466.96,
+    "Sicurezza": "82%",
+    "Spiegazione": "Posizione già aperta e struttura tecnica sopra la SMA a 20 periodi. Nessun segnale di ipercomprato o debolezza critica."
+  },
+  {
+    "Data/Ora": "29/12 02:09:14",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 45627.0,
+    "Sicurezza": "80%",
+    "Spiegazione": "L'asset è già in portafoglio. Il prezzo tiene sopra la media a 20 periodi con RSI neutrale, non ci sono motivi per vendere."
+  },
+  {
     "Data/Ora": "29/12 02:02:22",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45952.1,
     "Sicurezza": "78%",
     "Spiegazione": "Prezzo a sconto con RSI a 39.35 vicino al supporto inferiore. Ottima finestra per un ingresso tattico con target verso la media mobile."
-  },
-  {
-    "Data/Ora": "28/12 00:47:38",
-    "Moneta": "XRP",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 0.7355,
-    "Sicurezza": "80%",
-    "Spiegazione": "Asset non in portafoglio in forte ipervenduto (RSI a 32.96) a contatto con la banda inferiore, ottima configurazione per un rimbalzo rapido."
-  },
-  {
-    "Data/Ora": "28/12 00:47:38",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 55.71,
-    "Sicurezza": "70%",
-    "Spiegazione": "Movimento laterale e piatto a ridosso della banda inferiore; attendiamo una reazione più chiara prima di liquidare o incrementare."
-  },
-  {
-    "Data/Ora": "28/12 00:47:38",
-    "Moneta": "ETH",
-    "Azione": "VENDI",
-    "Prezzo (€)": 1469.27,
-    "Sicurezza": "75%",
-    "Spiegazione": "Trend ribassista sotto la media mobile e pressione in vendita costante: opportuno alleggerire la posizione in portafoglio."
-  },
-  {
-    "Data/Ora": "28/12 00:47:38",
-    "Moneta": "BTC",
-    "Azione": "VENDI",
-    "Prezzo (€)": 45843.2,
-    "Sicurezza": "75%",
-    "Spiegazione": "Il prezzo è sceso nettamente sotto la media a 20 periodi indicando debolezza di breve periodo; meglio chiudere la posizione a protezione del capitale."
   }
 ]
