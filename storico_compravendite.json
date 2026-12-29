@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "29/12 15:02:34",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7068,
+    "Sicurezza": "75%",
+    "Spiegazione": "Gia in portafoglio. Nonostante un RSI debole, la banda inferiore tiene e non vi e rottura ribassista."
+  },
+  {
+    "Data/Ora": "29/12 15:02:34",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 55.97,
+    "Sicurezza": "85%",
+    "Spiegazione": "Gia in portafoglio. Prezzo perfettamente allineato alla media mobile a 20 periodi e RSI bilanciato."
+  },
+  {
+    "Data/Ora": "29/12 15:02:34",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1453.4,
+    "Sicurezza": "80%",
+    "Spiegazione": "Gia in portafoglio. Movimento laterale privo di direzionalita chiara e senza eccessi tecnici."
+  },
+  {
+    "Data/Ora": "29/12 15:02:34",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 45315.7,
+    "Sicurezza": "80%",
+    "Spiegazione": "Gia in portafoglio. Prezzo in consolidamento sopra la banda inferiore con RSI neutrale, nessun motivo di vendita."
+  },
+  {
     "Data/Ora": "29/12 14:02:25",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45253.9,
     "Sicurezza": "82%",
     "Spiegazione": "RSI in forte ipervenduto sotto 30 con tenuta della banda inferiore; ottima occasione di rimbalzo rapido."
-  },
-  {
-    "Data/Ora": "28/12 04:17:31",
-    "Moneta": "XRP",
-    "Azione": "VENDI",
-    "Prezzo (€)": 0.7298,
-    "Sicurezza": "74%",
-    "Spiegazione": "Prezzo stabilmente sotto la SMA 20 con candele in calo: opportuno chiudere l'operazione in portafoglio."
-  },
-  {
-    "Data/Ora": "28/12 04:17:31",
-    "Moneta": "SOL",
-    "Azione": "VENDI",
-    "Prezzo (€)": 55.34,
-    "Sicurezza": "76%",
-    "Spiegazione": "Trend di breve debole e rottura al ribasso della media di riferimento, si consiglia la vendita."
-  },
-  {
-    "Data/Ora": "28/12 04:17:31",
-    "Moneta": "ETH",
-    "Azione": "VENDI",
-    "Prezzo (€)": 1458.0,
-    "Sicurezza": "75%",
-    "Spiegazione": "Ethereum scambia sotto la SMA 20 con indicatori ribassisti; conviene liquidare per proteggere il capitale."
-  },
-  {
-    "Data/Ora": "28/12 04:17:31",
-    "Moneta": "BTC",
-    "Azione": "VENDI",
-    "Prezzo (€)": 45255.1,
-    "Sicurezza": "78%",
-    "Spiegazione": "Il prezzo ha perso la media mobile a 20 periodi e mostra debolezza costante, suggerendo la chiusura della posizione."
   }
 ]
