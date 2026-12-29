@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "29/12 07:02:23",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7177,
+    "Sicurezza": "80%",
+    "Spiegazione": "Fase di equilibrio orizzontale a contatto con la media mobile. Non si rilevano ne segnali di vendita ne spinte direzionali."
+  },
+  {
+    "Data/Ora": "29/12 07:02:23",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.19,
+    "Sicurezza": "85%",
+    "Spiegazione": "Prezzo ben impostato all interno delle Bande di Bollinger con oscillatore a 57.83. Il trend regge senza condizioni di esaurimento."
+  },
+  {
+    "Data/Ora": "29/12 07:02:23",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1471.06,
+    "Sicurezza": "85%",
+    "Spiegazione": "Struttura moderatamente rialzista sopra la SMA 20 e RSI bilanciato a 55.53. Non sussistono motivi tecnici per liquidare la posizione."
+  },
+  {
+    "Data/Ora": "29/12 07:02:23",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 45823.4,
+    "Sicurezza": "85%",
+    "Spiegazione": "Prezzo stabile sopra la media a 20 periodi con RSI neutrale a 52.90. Nessun eccesso di ipercomprato ne segnali di rottura ribassista."
+  },
+  {
     "Data/Ora": "29/12 06:02:26",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45539.2,
     "Sicurezza": "82%",
     "Spiegazione": "Bitcoin mostra un RSI molto basso vicino a quota 30 e tocca la banda inferiore, creando un'eccellente finestra per un rimbalzo tecnico a breve termine."
-  },
-  {
-    "Data/Ora": "28/12 02:03:48",
-    "Moneta": "XRP",
-    "Azione": "VENDI",
-    "Prezzo (€)": 0.7343,
-    "Sicurezza": "74%",
-    "Spiegazione": "Quotazione stabilmente sotto la SMA 20 con momentum ribassista. Si procede alla vendita prudenziale a tutela del saldo."
-  },
-  {
-    "Data/Ora": "28/12 02:03:48",
-    "Moneta": "SOL",
-    "Azione": "VENDI",
-    "Prezzo (€)": 55.63,
-    "Sicurezza": "73%",
-    "Spiegazione": "Il trend di breve termine rimane debole sotto la media a 20 periodi. Meglio uscire dalla posizione per contenere il rischio."
-  },
-  {
-    "Data/Ora": "28/12 02:03:48",
-    "Moneta": "ETH",
-    "Azione": "VENDI",
-    "Prezzo (€)": 1464.55,
-    "Sicurezza": "76%",
-    "Spiegazione": "La permanenza sotto la SMA 20 conferma la tendenza ribassista a breve termine. È opportuno liquidare l'asset già in portafoglio."
-  },
-  {
-    "Data/Ora": "28/12 02:03:48",
-    "Moneta": "BTC",
-    "Azione": "VENDI",
-    "Prezzo (€)": 45652.3,
-    "Sicurezza": "78%",
-    "Spiegazione": "Il prezzo si trova sotto la media mobile a 20 periodi con RSI debole a 33. Conviene vendere per proteggere il capitale da ulteriori ribassi."
   }
 ]
