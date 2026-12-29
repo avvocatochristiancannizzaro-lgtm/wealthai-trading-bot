@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "29/12 19:02:17",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7021,
+    "Sicurezza": "80%",
+    "Spiegazione": "RSI prossimo all'ipervenduto ma asset già detenuto e supporto della banda inferiore ancora integro; si mantiene la posizione."
+  },
+  {
+    "Data/Ora": "29/12 19:02:17",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 55.6,
+    "Sicurezza": "80%",
+    "Spiegazione": "Asset in portafoglio in consolidamento vicino alla media mobile; la volatilità contenuta impone la conservazione della posizione."
+  },
+  {
+    "Data/Ora": "29/12 19:02:17",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1440.68,
+    "Sicurezza": "85%",
+    "Spiegazione": "Posizione già aperta; oscillazione moderata all'interno del canale, nessun segnale valido di vendita o ipercomprato."
+  },
+  {
+    "Data/Ora": "29/12 19:02:17",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 45070.5,
+    "Sicurezza": "85%",
+    "Spiegazione": "Asset già in portafoglio; il prezzo tiene sopra la banda inferiore di Bollinger senza segnali di panico o inversione brusca."
+  },
+  {
     "Data/Ora": "29/12 18:29:59",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45279.3,
     "Sicurezza": "76%",
     "Spiegazione": "L'RSI è a 34.49 in area sconto con prezzo vicino alla banda inferiore, favorendo un rapido rimbalzo tecnico."
-  },
-  {
-    "Data/Ora": "28/12 05:33:36",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7297,
-    "Sicurezza": "80%",
-    "Spiegazione": "La candela attuale è completamente piatta con variazione nulla (0.00%). Si attende una direzione chiara prima di effettuare ulteriori operazioni."
-  },
-  {
-    "Data/Ora": "28/12 05:33:36",
-    "Moneta": "SOL",
-    "Azione": "VENDI",
-    "Prezzo (€)": 55.34,
-    "Sicurezza": "70%",
-    "Spiegazione": "Il prezzo è scivolato sotto la SMA 20 mostrando debolezza tecnica. Si chiude la posizione aperta per limitare l'esposizione al ribasso."
-  },
-  {
-    "Data/Ora": "28/12 05:33:36",
-    "Moneta": "ETH",
-    "Azione": "VENDI",
-    "Prezzo (€)": 1454.47,
-    "Sicurezza": "75%",
-    "Spiegazione": "Ethereum si trova sotto la media mobile a 20 periodi e prosegue la pressione ribassista. Si consiglia l'uscita dalla posizione in conformità alle regole di gestione del rischio."
-  },
-  {
-    "Data/Ora": "28/12 05:33:36",
-    "Moneta": "BTC",
-    "Azione": "VENDI",
-    "Prezzo (€)": 45194.6,
-    "Sicurezza": "75%",
-    "Spiegazione": "Il prezzo ha subito una chiara rottura sotto la SMA 20 confermando un trend ribassista di breve periodo. È opportuno liquidare la posizione per proteggere il capitale."
   }
 ]
