@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "29/12 17:02:17",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7048,
+    "Sicurezza": "85%",
+    "Spiegazione": "Pressione ribassista moderata ma ancora sopra il supporto delle bande. Si mantiene la posizione evitando uscite premature."
+  },
+  {
+    "Data/Ora": "29/12 17:02:17",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 55.92,
+    "Sicurezza": "90%",
+    "Spiegazione": "Quotazione a ridosso della SMA 20 con RSI bilanciato. Mancano segnali di breakout o esaurimento rialzista."
+  },
+  {
+    "Data/Ora": "29/12 17:02:17",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1450.04,
+    "Sicurezza": "85%",
+    "Spiegazione": "Prezzo stabile all'interno delle bande di Bollinger con oscillatore neutrale. Conviene attendere sviluppi di trend."
+  },
+  {
+    "Data/Ora": "29/12 17:02:17",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 45237.0,
+    "Sicurezza": "85%",
+    "Spiegazione": "Asset già in portafoglio in lieve correzione controllata sopra la banda inferiore. Nessun segnale di vendita scattato."
+  },
+  {
     "Data/Ora": "29/12 16:02:27",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45200.0,
     "Sicurezza": "84%",
     "Spiegazione": "L'RSI sotto 28 indica un netto ipervenduto vicino alla banda inferiore, creando un ottimo punto di ingresso per un rimbalzo tecnico a breve termine."
-  },
-  {
-    "Data/Ora": "28/12 04:47:33",
-    "Moneta": "XRP",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 0.729,
-    "Sicurezza": "85%",
-    "Spiegazione": "Moneta non in portafoglio a forte sconto con RSI a 34.5 e prezzo stabile sul supporto inferiore di Bollinger, ottima per un rimbalzo rapido."
-  },
-  {
-    "Data/Ora": "28/12 04:47:33",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 55.29,
-    "Sicurezza": "65%",
-    "Spiegazione": "Il movimento è piatto e aderente al supporto della banda inferiore; conviene attendere una conferma di rimbalzo prima di intervenire."
-  },
-  {
-    "Data/Ora": "28/12 04:47:33",
-    "Moneta": "ETH",
-    "Azione": "VENDI",
-    "Prezzo (€)": 1455.52,
-    "Sicurezza": "75%",
-    "Spiegazione": "La perdita della SMA 20 e l'RSI debole indicano pressione in vendita, rendendo opportuno liquidare la posizione attuale."
-  },
-  {
-    "Data/Ora": "28/12 04:47:33",
-    "Moneta": "BTC",
-    "Azione": "VENDI",
-    "Prezzo (€)": 45190.1,
-    "Sicurezza": "80%",
-    "Spiegazione": "Il prezzo ha rotto con decisione sotto la media mobile a 20 periodi, confermando una debolezza ribassista che consiglia l'uscita a protezione del capitale."
   }
 ]
