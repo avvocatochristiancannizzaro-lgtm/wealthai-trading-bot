@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "30/12 18:02:25",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7005,
+    "Sicurezza": "80%",
+    "Spiegazione": "Posizione esistente in fase di stabilizzazione vicino ai minimi di periodo; assenti indicazioni di breakdown o di ipercomprato."
+  },
+  {
+    "Data/Ora": "30/12 18:02:25",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 55.44,
+    "Sicurezza": "75%",
+    "Spiegazione": "In portafoglio con lieve debolezza ma ancora a ridosso della banda inferiore di Bollinger; non sussistono le condizioni per una vendita forzata."
+  },
+  {
+    "Data/Ora": "30/12 18:02:25",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1466.64,
+    "Sicurezza": "90%",
+    "Spiegazione": "Prezzo sotto la media mobile e momentum privo di forza; mancano i criteri sia di ipervenduto estremo sia di rottura rialzista per comprare."
+  },
+  {
+    "Data/Ora": "30/12 18:02:25",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 45637.4,
+    "Sicurezza": "85%",
+    "Spiegazione": "Asset già in portafoglio che consolida attorno alla SMA 20 senza eccessi né segnali di inversione ribassista marcata. Si mantiene la posizione."
+  },
+  {
     "Data/Ora": "30/12 17:02:31",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45538.3,
     "Sicurezza": "80%",
     "Spiegazione": "Asset già in portafoglio. Il prezzo consolida sopra la SMA 20 con RSI neutrale, senza segnali di vendita."
-  },
-  {
-    "Data/Ora": "28/12 22:02:20",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7164,
-    "Sicurezza": "65%",
-    "Spiegazione": "Leggera flessione sotto la media mobile senza una rottura ribassista grave. Non si ravvisano motivi validi per vendere."
-  },
-  {
-    "Data/Ora": "28/12 22:02:20",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 55.49,
-    "Sicurezza": "70%",
-    "Spiegazione": "Movimento privo di direzionalita chiara e oscillazioni minime. Conviene mantenere la posizione in portafoglio evitando commissioni inutili."
-  },
-  {
-    "Data/Ora": "28/12 22:02:20",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1457.6,
-    "Sicurezza": "70%",
-    "Spiegazione": "Fase di equilibrio sopra la media mobile a 20 periodi con oscillatore RSI neutro. Si mantiene l'asset senza modificare la posizione."
-  },
-  {
-    "Data/Ora": "28/12 22:02:20",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 45567.9,
-    "Sicurezza": "70%",
-    "Spiegazione": "Prezzo stabile sopra la media a 20 periodi e RSI neutrale. Nessun segnale di vendita o condizioni per incrementare la posizione."
   }
 ]
