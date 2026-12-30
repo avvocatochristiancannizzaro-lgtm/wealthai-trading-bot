@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "30/12 10:02:26",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7115,
+    "Sicurezza": "75%",
+    "Spiegazione": "Presente in portafoglio, movimento compresso con RSI equilibrato a 53.8; si mantiene la posizione senza intervenire."
+  },
+  {
+    "Data/Ora": "30/12 10:02:26",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.7,
+    "Sicurezza": "75%",
+    "Spiegazione": "Posizione in portafoglio stabile sopra la media a 20 periodi con RSI neutrale a 60, nessun motivo tecnico per liquidare."
+  },
+  {
+    "Data/Ora": "30/12 10:02:26",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1481.68,
+    "Sicurezza": "70%",
+    "Spiegazione": "Non soddisfa i criteri d'ingresso: l'RSI &egrave; a 65.6 e la candela oraria &egrave; debole (-0.09%), assenza di momentum pulito."
+  },
+  {
+    "Data/Ora": "30/12 10:02:26",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 45824.5,
+    "Sicurezza": "75%",
+    "Spiegazione": "L'asset &egrave; gi&agrave; in portafoglio e mantiene una struttura sopra la SMA 20 senza segnali di ipercomprato o cedimento."
+  },
+  {
     "Data/Ora": "30/12 09:02:38",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45555.1,
     "Sicurezza": "75%",
     "Spiegazione": "Prezzo stabile attorno alla media mobile con RSI neutrale; si mantiene la posizione in attesa di un trend definito."
-  },
-  {
-    "Data/Ora": "28/12 14:02:20",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.717,
-    "Sicurezza": "65%",
-    "Spiegazione": "Forte ipervenduto con supporto ancora intatto sopra la banda inferiore; vendere sui minimi comporterebbe un rischio ingiustificato."
-  },
-  {
-    "Data/Ora": "28/12 14:02:20",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 55.3,
-    "Sicurezza": "55%",
-    "Spiegazione": "Asset in consolidamento stretto attorno alla media a 20 periodi; assenza di motivi per vendere o mediare."
-  },
-  {
-    "Data/Ora": "28/12 14:02:20",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1444.34,
-    "Sicurezza": "55%",
-    "Spiegazione": "Oscillazione all'interno delle bande di Bollinger priva di spunti direzionali chiari; operatività congelata."
-  },
-  {
-    "Data/Ora": "28/12 14:02:20",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 45499.0,
-    "Sicurezza": "60%",
-    "Spiegazione": "Prezzo vicino alla media mobile in totale equilibrio; manteniamo la posizione senza intervenire."
   }
 ]
