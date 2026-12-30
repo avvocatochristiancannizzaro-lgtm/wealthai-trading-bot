@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "30/12 22:02:26",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7048,
+    "Sicurezza": "70%",
+    "Spiegazione": "Oscillazione laterale priva di direzionalita chiara. Nessun segnale di vendita scattato, si attende l'evoluzione del trend."
+  },
+  {
+    "Data/Ora": "30/12 22:02:26",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 55.73,
+    "Sicurezza": "65%",
+    "Spiegazione": "Asset in portafoglio con lieve flessione sotto la SMA 20, ma ancora ben distante dalla banda inferiore; si mantiene la posizione."
+  },
+  {
+    "Data/Ora": "30/12 22:02:26",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1479.5,
+    "Sicurezza": "70%",
+    "Spiegazione": "Manca l'impulso rialzista minimo sulla candela oraria (+0.04% vs soglia +0.30%) per convalidare un segnale affidabile di acquisto."
+  },
+  {
+    "Data/Ora": "30/12 22:02:26",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46056.8,
+    "Sicurezza": "75%",
+    "Spiegazione": "Posizione gia in portafoglio; il prezzo scambia sopra la SMA a 20 periodi senza segnali di ipercomprato o debolezza critica."
+  },
+  {
     "Data/Ora": "30/12 21:48:06",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45872.5,
     "Sicurezza": "85%",
     "Spiegazione": "Asset già in portafoglio con trend positivo sopra la media a 20 periodi e RSI neutrale. Nessun segnale di inversione o ipercomprato estremo."
-  },
-  {
-    "Data/Ora": "29/12 02:09:14",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.717,
-    "Sicurezza": "75%",
-    "Spiegazione": "Prezzo allineato alla media a 20 periodi senza rotture ribassiste significative. Si mantiene la posizione in attesa di sviluppi."
-  },
-  {
-    "Data/Ora": "29/12 02:09:14",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 55.95,
-    "Sicurezza": "80%",
-    "Spiegazione": "Asset in portafoglio in consolidamento sopra la media mobile. L'RSI a 55.82 non giustifica una presa di profitto anticipata."
-  },
-  {
-    "Data/Ora": "29/12 02:09:14",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1466.96,
-    "Sicurezza": "82%",
-    "Spiegazione": "Posizione già aperta e struttura tecnica sopra la SMA a 20 periodi. Nessun segnale di ipercomprato o debolezza critica."
-  },
-  {
-    "Data/Ora": "29/12 02:09:14",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 45627.0,
-    "Sicurezza": "80%",
-    "Spiegazione": "L'asset è già in portafoglio. Il prezzo tiene sopra la media a 20 periodi con RSI neutrale, non ci sono motivi per vendere."
   }
 ]
