@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "30/12 06:02:19",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7113,
+    "Sicurezza": "75%",
+    "Spiegazione": "XRP registra una candela neutra in consolidamento con RSI bilanciato a 54.93. Assenza di segnali di debolezza, posizione confermata."
+  },
+  {
+    "Data/Ora": "30/12 06:02:19",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.68,
+    "Sicurezza": "80%",
+    "Spiegazione": "Solana scambia stabilmente sopra la banda media con dinamica rialzista controllata. Si mantiene l'asset a protezione del capitale."
+  },
+  {
+    "Data/Ora": "30/12 06:02:19",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1482.26,
+    "Sicurezza": "75%",
+    "Spiegazione": "Ethereum mostra un trend positivo solido con RSI a 70.26, appena sotto la soglia di scarico; manteniamo la posizione monitorando la tenuta."
+  },
+  {
+    "Data/Ora": "30/12 06:02:19",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 45809.2,
+    "Sicurezza": "80%",
+    "Spiegazione": "Bitcoin consolida con forza sopra la SMA a 20 periodi con RSI equilibrato. Nessun segnale di inversione o ipercomprato critico."
+  },
+  {
     "Data/Ora": "30/12 05:02:38",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45171.8,
     "Sicurezza": "85%",
     "Spiegazione": "Posizione già in portafoglio e quotazioni sopra la banda inferiore di Bollinger. Non si rilevano condizioni di vendita né motivi per chiudere."
-  },
-  {
-    "Data/Ora": "28/12 09:02:42",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7204,
-    "Sicurezza": "75%",
-    "Spiegazione": "Già in portafoglio ed in forte ipervenduto: non si vende sui minimi mentre il prezzo tenta un rimbalzo."
-  },
-  {
-    "Data/Ora": "28/12 09:02:42",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 54.94,
-    "Sicurezza": "70%",
-    "Spiegazione": "Asset già in portafoglio: movimento laterale sopra la banda inferiore senza eccessi tecnici che giustifichino la chiusura."
-  },
-  {
-    "Data/Ora": "28/12 09:02:42",
-    "Moneta": "ETH",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 1436.6,
-    "Sicurezza": "80%",
-    "Spiegazione": "Asset non in portafoglio in chiaro ipervenduto (RSI sotto 29) con tenuta del supporto e candela oraria stabilizzata."
-  },
-  {
-    "Data/Ora": "28/12 09:02:42",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 45170.0,
-    "Sicurezza": "70%",
-    "Spiegazione": "Posizione già in portafoglio: il prezzo tiene sopra la banda inferiore con RSI neutrale-basso, nessun segnale di vendita."
   }
 ]
