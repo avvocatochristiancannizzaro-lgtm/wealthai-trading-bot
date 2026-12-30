@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "30/12 04:02:10",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7044,
+    "Sicurezza": "80%",
+    "Spiegazione": "Volatilità quasi azzerata e quotazione sopra la banda inferiore; si raccomanda di mantenere l'asset in attesa di un trend definito."
+  },
+  {
+    "Data/Ora": "30/12 04:02:10",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 55.55,
+    "Sicurezza": "80%",
+    "Spiegazione": "Prezzo all'interno delle bande di Bollinger con oscillazione minima; si mantiene la posizione senza forzare uscite premature."
+  },
+  {
+    "Data/Ora": "30/12 04:02:10",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1447.94,
+    "Sicurezza": "85%",
+    "Spiegazione": "Asset già detenuto in perfetto equilibrio sulla media mobile a 20 periodi; non ci sono motivi tecnici per vendere."
+  },
+  {
+    "Data/Ora": "30/12 04:02:10",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 45074.0,
+    "Sicurezza": "85%",
+    "Spiegazione": "Posizione già in portafoglio; il prezzo oscilla poco sotto la SMA 20 con RSI a 40.54 senza segnali di inversione o ipercomprato."
+  },
+  {
     "Data/Ora": "30/12 03:02:21",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 44852.9,
     "Sicurezza": "70%",
     "Spiegazione": "Asset già in portafoglio e in fase di ipervenduto vicino alla banda inferiore. Nessun segnale di uscita."
-  },
-  {
-    "Data/Ora": "28/12 07:47:20",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7166,
-    "Sicurezza": "78%",
-    "Spiegazione": "Asset già in portafoglio: mostra un buon accenno di recupero (+0.25%) dal supporto inferiore, ideale attendere il raggiungimento del profitto."
-  },
-  {
-    "Data/Ora": "28/12 07:47:20",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 54.45,
-    "Sicurezza": "75%",
-    "Spiegazione": "Asset già in portafoglio: sta rimbalzando (+0.15%) sul supporto della banda inferiore con RSI a 24.77, manteniamo la posizione verso il target."
-  },
-  {
-    "Data/Ora": "28/12 07:47:20",
-    "Moneta": "ETH",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 1426.69,
-    "Sicurezza": "88%",
-    "Spiegazione": "Prezzo fortemente ipervenduto (RSI a 20.90) con primo segnale di reazione (+0.11%) sulla banda inferiore di Bollinger."
-  },
-  {
-    "Data/Ora": "28/12 07:47:20",
-    "Moneta": "BTC",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 44683.8,
-    "Sicurezza": "85%",
-    "Spiegazione": "Forte sconto con RSI a 23.42 e prezzo sotto la banda inferiore di Bollinger, ottima opportunità per un rimbalzo tecnico rapido."
   }
 ]
