@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "30/12 03:02:21",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.706,
+    "Sicurezza": "80%",
+    "Spiegazione": "Prezzo allineato alla SMA 20 e RSI neutrale a 42.92. Non ci sono le condizioni per vendere, si attende l'evoluzione del trend."
+  },
+  {
+    "Data/Ora": "30/12 03:02:21",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 55.89,
+    "Sicurezza": "85%",
+    "Spiegazione": "Posizione aperta con oscillazioni minime attorno alla media a 20 periodi. Assenza di segnali di ipercomprato o debolezza critica."
+  },
+  {
+    "Data/Ora": "30/12 03:02:21",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1453.59,
+    "Sicurezza": "85%",
+    "Spiegazione": "Asset già detenuto in portafoglio; movimento laterale sopra la media mobile a 20 periodi e RSI bilanciato, si mantiene la posizione."
+  },
+  {
+    "Data/Ora": "30/12 03:02:21",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 45349.6,
+    "Sicurezza": "85%",
+    "Spiegazione": "Già in portafoglio; prezzo stabile vicino alla SMA 20 con RSI a 49.50 neutrale, nessun segnale di vendita o allarme ribassista."
+  },
+  {
     "Data/Ora": "30/12 02:02:18",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 44683.8,
     "Sicurezza": "85%",
     "Spiegazione": "Forte sconto con RSI a 23.42 e prezzo sotto la banda inferiore di Bollinger, ottima opportunità per un rimbalzo tecnico rapido."
-  },
-  {
-    "Data/Ora": "28/12 07:32:16",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.719,
-    "Sicurezza": "74%",
-    "Spiegazione": "Posizione aperta con RSI a 26 che inizia a rimbalzare. Conviene attendere che il movimento rialzista sviluppi verso il target."
-  },
-  {
-    "Data/Ora": "28/12 07:32:16",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 54.56,
-    "Sicurezza": "75%",
-    "Spiegazione": "Già in portafoglio in forte ipervenduto: non si vende sui minimi, si mantiene la posizione in attesa del recupero verso la media."
-  },
-  {
-    "Data/Ora": "28/12 07:32:16",
-    "Moneta": "ETH",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 1435.59,
-    "Sicurezza": "85%",
-    "Spiegazione": "RSI profondo a 26.4 sul supporto della banda inferiore con prima reazione rialzista. Segnale classico di ingresso su ritracciamento."
-  },
-  {
-    "Data/Ora": "28/12 07:32:16",
-    "Moneta": "BTC",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 44924.6,
-    "Sicurezza": "82%",
-    "Spiegazione": "Prezzo a forte sconto con RSI a 31.9 e tenuta della banda inferiore con candela verde. Ottimo punto di ingresso per rimbalzo."
   }
 ]
