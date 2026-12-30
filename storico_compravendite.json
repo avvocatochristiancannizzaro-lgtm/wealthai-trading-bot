@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "30/12 00:02:12",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.706,
+    "Sicurezza": "85%",
+    "Spiegazione": "Movimento piatto e compresso all'interno delle bande di Bollinger con RSI a 41.83. Conviene mantenere senza operare."
+  },
+  {
+    "Data/Ora": "30/12 00:02:12",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 55.88,
+    "Sicurezza": "88%",
+    "Spiegazione": "Prezzo stabile sopra la SMA 20 con RSI a 52.09. La posizione in portafoglio è solida e va mantenuta."
+  },
+  {
+    "Data/Ora": "30/12 00:02:12",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1446.0,
+    "Sicurezza": "85%",
+    "Spiegazione": "ETH oscilla a ridosso della media mobile restando ben sopra la banda inferiore di Bollinger. Nessun segnale di vendita o allarme."
+  },
+  {
+    "Data/Ora": "30/12 00:02:12",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 45255.9,
+    "Sicurezza": "85%",
+    "Spiegazione": "Il prezzo si muove lateralmente poco sotto la SMA 20 con RSI neutro a 45.96. Manteniamo la posizione senza forzare uscite premature."
+  },
+  {
     "Data/Ora": "29/12 23:02:22",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45311.0,
     "Sicurezza": "80%",
     "Spiegazione": "Prezzo a sconto con RSI a 42.46 e candela recente in ripartenza positiva sopra la media mobile a 20 periodi."
-  },
-  {
-    "Data/Ora": "28/12 06:47:51",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7268,
-    "Sicurezza": "65%",
-    "Spiegazione": "Movimento privo di direzionalità chiara e volatilità ridotta; opportuno attendere nuovi segnali operativi."
-  },
-  {
-    "Data/Ora": "28/12 06:47:51",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 55.14,
-    "Sicurezza": "65%",
-    "Spiegazione": "Prezzo stabile e piatto a ridosso del supporto inferiore; conviene attendere una conferma di rimbalzo prima di decidere."
-  },
-  {
-    "Data/Ora": "28/12 06:47:51",
-    "Moneta": "ETH",
-    "Azione": "VENDI",
-    "Prezzo (€)": 1447.7,
-    "Sicurezza": "78%",
-    "Spiegazione": "Discesa marcata sotto la media mobile con RSI molto basso; si consiglia l'uscita dalla posizione per limitare il rischio."
-  },
-  {
-    "Data/Ora": "28/12 06:47:51",
-    "Moneta": "BTC",
-    "Azione": "VENDI",
-    "Prezzo (€)": 45152.4,
-    "Sicurezza": "75%",
-    "Spiegazione": "Il prezzo ha rotto al ribasso sotto la media mobile a 20 periodi; conviene vendere per proteggere il capitale."
   }
 ]
