@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "30/12 07:02:36",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.709,
+    "Sicurezza": "75%",
+    "Spiegazione": "Fase laterale con RSI a 50.29 sopra la media a 20 periodi. Nessuna condizione per liquidare o modificare."
+  },
+  {
+    "Data/Ora": "30/12 07:02:36",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.36,
+    "Sicurezza": "75%",
+    "Spiegazione": "Posizione già attiva con prezzo sopra SMA 20 e indicatori equilibrati. Si mantiene senza intervenire."
+  },
+  {
+    "Data/Ora": "30/12 07:02:36",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1474.86,
+    "Sicurezza": "75%",
+    "Spiegazione": "Prezzo solido sopra la media mobile e RSI a 63.88, non ancora in ipercomprato critico per richiedere la vendita."
+  },
+  {
+    "Data/Ora": "30/12 07:02:36",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 45688.3,
+    "Sicurezza": "75%",
+    "Spiegazione": "Asset già in portafoglio con trend sopra SMA 20 e RSI neutro. Nessun segnale di vendita o allarme ribassista."
+  },
+  {
     "Data/Ora": "30/12 06:02:19",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45100.0,
     "Sicurezza": "65%",
     "Spiegazione": "Posizione già in portafoglio: il prezzo tiene sopra la banda inferiore di Bollinger senza segnali di uscita anticipata."
-  },
-  {
-    "Data/Ora": "28/12 10:02:27",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.72,
-    "Sicurezza": "85%",
-    "Spiegazione": "Già presente in portafoglio con RSI fortemente scarico; liquidare sui minimi senza violazione della banda inferiore sarebbe inefficiente."
-  },
-  {
-    "Data/Ora": "28/12 10:02:27",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 54.93,
-    "Sicurezza": "85%",
-    "Spiegazione": "Asset già in portafoglio con andamento debole ma stabile sopra il supporto inferiore. Nessun segnale di uscita."
-  },
-  {
-    "Data/Ora": "28/12 10:02:27",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1437.0,
-    "Sicurezza": "80%",
-    "Spiegazione": "RSI in ipervenduto ma la candela oraria è ancora negativa. Manca la conferma di rimbalzo necessaria per aprire una posizione."
-  },
-  {
-    "Data/Ora": "28/12 10:02:27",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 45171.8,
-    "Sicurezza": "85%",
-    "Spiegazione": "Posizione già in portafoglio e quotazioni sopra la banda inferiore di Bollinger. Non si rilevano condizioni di vendita né motivi per chiudere."
   }
 ]
