@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "30/12 02:02:18",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7052,
+    "Sicurezza": "85%",
+    "Spiegazione": "Lieve debolezza ma prezzo ben all interno delle bande di Bollinger. Si mantiene la posizione in attesa di direzionalita."
+  },
+  {
+    "Data/Ora": "30/12 02:02:18",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 55.88,
+    "Sicurezza": "85%",
+    "Spiegazione": "Prezzo stabile sopra la media a 20 periodi e RSI bilanciato. Mancano eccessi di mercato per giustificare vendite."
+  },
+  {
+    "Data/Ora": "30/12 02:02:18",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1448.87,
+    "Sicurezza": "85%",
+    "Spiegazione": "Mercato piatto e oscillazione minima attorno alla SMA 20. Conviene mantenere la posizione senza forzare operazioni."
+  },
+  {
+    "Data/Ora": "30/12 02:02:18",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 45293.6,
+    "Sicurezza": "85%",
+    "Spiegazione": "Posizione gia aperta con RSI neutro e prezzo allineato alla media mobile. Nessun segnale di vendita o allarme."
+  },
+  {
     "Data/Ora": "30/12 01:02:27",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 44924.6,
     "Sicurezza": "82%",
     "Spiegazione": "Prezzo a forte sconto con RSI a 31.9 e tenuta della banda inferiore con candela verde. Ottimo punto di ingresso per rimbalzo."
-  },
-  {
-    "Data/Ora": "28/12 07:28:40",
-    "Moneta": "XRP",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 0.7169,
-    "Sicurezza": "85%",
-    "Spiegazione": "XRP mostra un ipervenduto estremo (RSI sotto 20), tipico segnale di esaurimento della pressione ribassista a breve termine."
-  },
-  {
-    "Data/Ora": "28/12 07:28:40",
-    "Moneta": "SOL",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 54.44,
-    "Sicurezza": "80%",
-    "Spiegazione": "Solana è scambiata a forte sconto con RSI a 21.9 sotto la banda inferiore, creando un'opportunità a basso rischio per un rapido recupero."
-  },
-  {
-    "Data/Ora": "28/12 07:28:40",
-    "Moneta": "ETH",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 1432.48,
-    "Sicurezza": "84%",
-    "Spiegazione": "Ethereum ha raggiunto un RSI molto basso di 21.4 al di sotto delle bande, indicando un eccesso di vendite pronto a recuperare."
-  },
-  {
-    "Data/Ora": "28/12 07:28:40",
-    "Moneta": "BTC",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 44785.2,
-    "Sicurezza": "82%",
-    "Spiegazione": "Bitcoin si trova in marcato ipervenduto (RSI 25.3) ed è sceso sotto la banda inferiore di Bollinger, offrendo un ottimo punto d'ingresso per un rimbalzo."
   }
 ]
