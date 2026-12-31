@@ -2509,5 +2509,14 @@
     "pnl_eur": -15.94,
     "pnl_pct": -17.22,
     "benchmark_btc_eur": 95.74
+  },
+  {
+    "timestamp": "2026-12-31 14:02:34",
+    "eur_liquidi": 56.56,
+    "valore_crypto": 20.04,
+    "patrimonio_totale": 76.6,
+    "pnl_eur": -15.97,
+    "pnl_pct": -17.25,
+    "benchmark_btc_eur": 95.75
   }
 ]
