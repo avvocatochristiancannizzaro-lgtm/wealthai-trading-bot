@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "31/12 10:06:39",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7144,
+    "Sicurezza": "70%",
+    "Spiegazione": "Asset in portafoglio stabile sulla SMA20; nessuna condizione di ipercomprato o rottura ribassista grave."
+  },
+  {
+    "Data/Ora": "31/12 10:06:39",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 57.21,
+    "Sicurezza": "65%",
+    "Spiegazione": "RSI e SMA favorevoli ma variazione oraria insufficiente (+0.12% vs +0.3% richiesto) per confermare il breakout."
+  },
+  {
+    "Data/Ora": "31/12 10:06:39",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1537.56,
+    "Sicurezza": "55%",
+    "Spiegazione": "Candela oraria negativa ed RSI elevato escludono l'ingresso long in assenza di forza d'acquisto."
+  },
+  {
+    "Data/Ora": "31/12 10:06:39",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 47928.6,
+    "Sicurezza": "60%",
+    "Spiegazione": "Prezzo sopra SMA20 ma RSI oltre 60 e candela flat, mancano i requisiti per un ingresso a basso rischio."
+  },
+  {
     "Data/Ora": "31/12 10:02:35",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45214.3,
     "Sicurezza": "85%",
     "Spiegazione": "Asset gia presente in portafoglio. Prezzo in consolidamento sopra la banda inferiore, non vi sono condizioni estreme di vendita."
-  },
-  {
-    "Data/Ora": "29/12 15:02:34",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7068,
-    "Sicurezza": "75%",
-    "Spiegazione": "Gia in portafoglio. Nonostante un RSI debole, la banda inferiore tiene e non vi e rottura ribassista."
-  },
-  {
-    "Data/Ora": "29/12 15:02:34",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 55.97,
-    "Sicurezza": "85%",
-    "Spiegazione": "Gia in portafoglio. Prezzo perfettamente allineato alla media mobile a 20 periodi e RSI bilanciato."
-  },
-  {
-    "Data/Ora": "29/12 15:02:34",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1453.4,
-    "Sicurezza": "80%",
-    "Spiegazione": "Gia in portafoglio. Movimento laterale privo di direzionalita chiara e senza eccessi tecnici."
-  },
-  {
-    "Data/Ora": "29/12 15:02:34",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 45315.7,
-    "Sicurezza": "80%",
-    "Spiegazione": "Gia in portafoglio. Prezzo in consolidamento sopra la banda inferiore con RSI neutrale, nessun motivo di vendita."
   }
 ]
