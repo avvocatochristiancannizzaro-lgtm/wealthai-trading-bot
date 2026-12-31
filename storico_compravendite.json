@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "31/12 22:02:09",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7034,
+    "Sicurezza": "60%",
+    "Spiegazione": "Asset in portafoglio: nessun eccesso di ipercomprato né rotture ribassiste violente. Si mantiene la posizione."
+  },
+  {
+    "Data/Ora": "31/12 22:02:09",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.86,
+    "Sicurezza": "50%",
+    "Spiegazione": "Volatilità ridotta e candela oraria piatta all'interno delle bande di Bollinger. Nessuna opportunità ad alta probabilità."
+  },
+  {
+    "Data/Ora": "31/12 22:02:09",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1515.94,
+    "Sicurezza": "50%",
+    "Spiegazione": "Movimento debole e privo di momentum sotto la media mobile. Situazione neutrale che impone attesa."
+  },
+  {
+    "Data/Ora": "31/12 22:02:09",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46919.1,
+    "Sicurezza": "50%",
+    "Spiegazione": "Prezzo sotto la SMA a 20 periodi e oscillatori neutrali. Non ci sono segnali di breakout o ipervenduto."
+  },
+  {
     "Data/Ora": "31/12 21:02:04",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45349.6,
     "Sicurezza": "85%",
     "Spiegazione": "Già in portafoglio; prezzo stabile vicino alla SMA 20 con RSI a 49.50 neutrale, nessun segnale di vendita o allarme ribassista."
-  },
-  {
-    "Data/Ora": "30/12 02:02:18",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7052,
-    "Sicurezza": "85%",
-    "Spiegazione": "Lieve debolezza ma prezzo ben all interno delle bande di Bollinger. Si mantiene la posizione in attesa di direzionalita."
-  },
-  {
-    "Data/Ora": "30/12 02:02:18",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 55.88,
-    "Sicurezza": "85%",
-    "Spiegazione": "Prezzo stabile sopra la media a 20 periodi e RSI bilanciato. Mancano eccessi di mercato per giustificare vendite."
-  },
-  {
-    "Data/Ora": "30/12 02:02:18",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1448.87,
-    "Sicurezza": "85%",
-    "Spiegazione": "Mercato piatto e oscillazione minima attorno alla SMA 20. Conviene mantenere la posizione senza forzare operazioni."
-  },
-  {
-    "Data/Ora": "30/12 02:02:18",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 45293.6,
-    "Sicurezza": "85%",
-    "Spiegazione": "Posizione gia aperta con RSI neutro e prezzo allineato alla media mobile. Nessun segnale di vendita o allarme."
   }
 ]
