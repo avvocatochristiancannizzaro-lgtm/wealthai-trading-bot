@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "31/12 02:07:43",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7218,
+    "Sicurezza": "70%",
+    "Spiegazione": "Asset già in portafoglio ben posizionato sopra SMA 20. RSI a 64 non giustifica prese di profitto anticipate."
+  },
+  {
+    "Data/Ora": "31/12 02:07:43",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 57.55,
+    "Sicurezza": "55%",
+    "Spiegazione": "Trend positivo sopra SMA 20 ma senza volumi e con candela neutra. Mancano i requisiti di rottura confermata."
+  },
+  {
+    "Data/Ora": "31/12 02:07:43",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1548.65,
+    "Sicurezza": "50%",
+    "Spiegazione": "Prezzo sopra la banda superiore di Bollinger con RSI a quasi 80. Ingresso sconsigliato a causa dell'iperestensione."
+  },
+  {
+    "Data/Ora": "31/12 02:07:43",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 47886.4,
+    "Sicurezza": "50%",
+    "Spiegazione": "RSI in forte zona di ipercomprato a 74.5 con candela oraria debole. Rischio correzione elevato, nessun setup di acquisto valido."
+  },
+  {
     "Data/Ora": "31/12 02:02:32",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45454.7,
     "Sicurezza": "85%",
     "Spiegazione": "Prezzo leggermente sotto la SMA 20 ma stabile dentro le Bande di Bollinger; non ci sono motivi tecnici per vendere."
-  },
-  {
-    "Data/Ora": "29/12 07:02:23",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7177,
-    "Sicurezza": "80%",
-    "Spiegazione": "Fase di equilibrio orizzontale a contatto con la media mobile. Non si rilevano ne segnali di vendita ne spinte direzionali."
-  },
-  {
-    "Data/Ora": "29/12 07:02:23",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 56.19,
-    "Sicurezza": "85%",
-    "Spiegazione": "Prezzo ben impostato all interno delle Bande di Bollinger con oscillatore a 57.83. Il trend regge senza condizioni di esaurimento."
-  },
-  {
-    "Data/Ora": "29/12 07:02:23",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1471.06,
-    "Sicurezza": "85%",
-    "Spiegazione": "Struttura moderatamente rialzista sopra la SMA 20 e RSI bilanciato a 55.53. Non sussistono motivi tecnici per liquidare la posizione."
-  },
-  {
-    "Data/Ora": "29/12 07:02:23",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 45823.4,
-    "Sicurezza": "85%",
-    "Spiegazione": "Prezzo stabile sopra la media a 20 periodi con RSI neutrale a 52.90. Nessun eccesso di ipercomprato ne segnali di rottura ribassista."
   }
 ]
