@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "31/12 04:02:24",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7272,
+    "Sicurezza": "75%",
+    "Spiegazione": "Asset in portafoglio sopra la SMA20; RSI a 69.68 non ha ancora superato la soglia di vendita a 72. Si mantiene la posizione."
+  },
+  {
+    "Data/Ora": "31/12 04:02:24",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 57.87,
+    "Sicurezza": "80%",
+    "Spiegazione": "RSI a 64.65 non rientra nella finestra di breakout controllato (50-60). Assenza di conferme volumetriche sufficienti per un ingresso."
+  },
+  {
+    "Data/Ora": "31/12 04:02:24",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1553.94,
+    "Sicurezza": "85%",
+    "Spiegazione": "Prezzo in forte ipercomprato con RSI a 79.36. Si attende un ritracciamento salutare verso la SMA a 20 periodi prima di valutare ingressi."
+  },
+  {
+    "Data/Ora": "31/12 04:02:24",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 48306.3,
+    "Sicurezza": "85%",
+    "Spiegazione": "RSI a 78.96 indica forte ipercomprato vicino alla Banda di Bollinger superiore. Rischio correzione elevato, nessun setup di acquisto valido."
+  },
+  {
     "Data/Ora": "31/12 03:02:27",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45569.7,
     "Sicurezza": "85%",
     "Spiegazione": "Bitcoin oscilla vicino alla media mobile con RSI neutrale a 46.36. Nessun segnale di vendita né pericolo immediato."
-  },
-  {
-    "Data/Ora": "29/12 09:02:25",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7132,
-    "Sicurezza": "75%",
-    "Spiegazione": "Prezzo leggermente sotto la media ma ben contenuto sopra la banda inferiore; nessun motivo per vendere in perdita."
-  },
-  {
-    "Data/Ora": "29/12 09:02:25",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 56.08,
-    "Sicurezza": "85%",
-    "Spiegazione": "Prezzo sopra la SMA a 20 periodi e struttura rialzista solida senza ipercomprato; ottima tenuta della posizione."
-  },
-  {
-    "Data/Ora": "29/12 09:02:25",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1460.84,
-    "Sicurezza": "80%",
-    "Spiegazione": "Movimento piatto attorno alla media a 20 periodi con RSI neutrale; si consiglia di attendere sviluppi di trend definiti."
-  },
-  {
-    "Data/Ora": "29/12 09:02:25",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 45593.6,
-    "Sicurezza": "80%",
-    "Spiegazione": "Prezzo stabile vicino alla media mobile a 20 periodi e RSI neutrale a 47; mantenimento della posizione senza segnali di allarme."
   }
 ]
