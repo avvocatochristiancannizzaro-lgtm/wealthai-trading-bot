@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "31/12 20:02:15",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7021,
+    "Sicurezza": "60%",
+    "Spiegazione": "Asset in portafoglio che mantiene i supporti delle Bande di Bollinger. Nessun segnale di vendita scattato."
+  },
+  {
+    "Data/Ora": "31/12 20:02:15",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.39,
+    "Sicurezza": "50%",
+    "Spiegazione": "Volatilità compressa e prezzo al di sotto della media mobile di breve. Restiamo in attesa."
+  },
+  {
+    "Data/Ora": "31/12 20:02:15",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1507.72,
+    "Sicurezza": "50%",
+    "Spiegazione": "Quadro tecnico laterale-ribassista privo di catalizzatori rialzisti. Mancano i requisiti di entrata."
+  },
+  {
+    "Data/Ora": "31/12 20:02:15",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46759.3,
+    "Sicurezza": "50%",
+    "Spiegazione": "Prezzo sotto la SMA a 20 periodi e RSI neutrale a 43. Assenza di segnali direzionali affidabili."
+  },
+  {
     "Data/Ora": "31/12 19:02:21",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45200.0,
     "Sicurezza": "85%",
     "Spiegazione": "Gia in portafoglio; prezzo vicino alla SMA 20 e RSI neutrale senza segnali di uscita."
-  },
-  {
-    "Data/Ora": "30/12 00:04:30",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.706,
-    "Sicurezza": "85%",
-    "Spiegazione": "Gia in portafoglio con movimento laterale compreso tra le bande di Bollinger. Nessuna condizione di vendita presente."
-  },
-  {
-    "Data/Ora": "30/12 00:04:30",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 55.89,
-    "Sicurezza": "85%",
-    "Spiegazione": "Prezzo allineato alla media a 20 periodi con RSI neutrale. Nessun eccesso di mercato: si mantiene la posizione."
-  },
-  {
-    "Data/Ora": "30/12 00:04:30",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1447.86,
-    "Sicurezza": "85%",
-    "Spiegazione": "Asset in portafoglio con andamento piatto e RSI equilibrato a 45.6. Si mantiene la posizione senza operare."
-  },
-  {
-    "Data/Ora": "30/12 00:04:30",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 45293.2,
-    "Sicurezza": "85%",
-    "Spiegazione": "Gia in portafoglio e in fase neutrale vicino alla SMA 20. Nessun segnale di ipercomprato o ribasso marcato che giustifichi la vendita."
   }
 ]
