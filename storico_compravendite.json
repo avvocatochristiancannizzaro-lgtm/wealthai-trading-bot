@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "31/12 18:22:53",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7016,
+    "Sicurezza": "80%",
+    "Spiegazione": "La posizione in portafoglio tiene sopra la banda inferiore con candela verde; si mantiene l'asset."
+  },
+  {
+    "Data/Ora": "31/12 18:22:53",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.27,
+    "Sicurezza": "85%",
+    "Spiegazione": "Fase interlocutoria con oscillatore RSI a 42. Conviene attendere una rottura o un rimbalzo solido."
+  },
+  {
+    "Data/Ora": "31/12 18:22:53",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1500.26,
+    "Sicurezza": "85%",
+    "Spiegazione": "Il trend orario rimane debole sotto la media a 20 periodi senza segnali di ipervenduto marcato."
+  },
+  {
+    "Data/Ora": "31/12 18:22:53",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46596.8,
+    "Sicurezza": "85%",
+    "Spiegazione": "Prezzo sotto la SMA 20 e RSI neutro-basso a 40. Non ci sono condizioni confermate di ingresso."
+  },
+  {
     "Data/Ora": "31/12 18:02:26",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45255.9,
     "Sicurezza": "85%",
     "Spiegazione": "Il prezzo si muove lateralmente poco sotto la SMA 20 con RSI neutro a 45.96. Manteniamo la posizione senza forzare uscite premature."
-  },
-  {
-    "Data/Ora": "29/12 23:02:22",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7072,
-    "Sicurezza": "85%",
-    "Spiegazione": "Andamento laterale con RSI a 43.9 all'interno delle bande. Nessun motivo per intervenire a mercato."
-  },
-  {
-    "Data/Ora": "29/12 23:02:22",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 55.99,
-    "Sicurezza": "85%",
-    "Spiegazione": "Prezzo stabile sopra la SMA20 con RSI a 54. La posizione in portafoglio prosegue senza condizioni di vendita."
-  },
-  {
-    "Data/Ora": "29/12 23:02:22",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1448.34,
-    "Sicurezza": "85%",
-    "Spiegazione": "Asset gia detenuto con RSI a 46 e oscillazioni minime. Si mantiene la posizione proteggendo il capitale."
-  },
-  {
-    "Data/Ora": "29/12 23:02:22",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 45316.4,
-    "Sicurezza": "85%",
-    "Spiegazione": "Gia in portafoglio e mercato neutrale vicino alla SMA20. Nessun eccesso da scaricare o segnale ribassista critico."
   }
 ]
