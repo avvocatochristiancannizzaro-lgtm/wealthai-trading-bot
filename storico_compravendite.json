@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "31/12 03:02:27",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7261,
+    "Sicurezza": "75%",
+    "Spiegazione": "Asset in portafoglio sopra la SMA20; RSI a 69.5 non giustifica ancora la presa di profitto."
+  },
+  {
+    "Data/Ora": "31/12 03:02:27",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 57.84,
+    "Sicurezza": "80%",
+    "Spiegazione": "RSI sopra 60 con candela oraria negativa. Mancano i requisiti di breakout o tenuta sui supporti."
+  },
+  {
+    "Data/Ora": "31/12 03:02:27",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1552.36,
+    "Sicurezza": "85%",
+    "Spiegazione": "Forte ipercomprato con RSI a 79.5 e candela oraria in ritracciamento. Rischio correzione elevato."
+  },
+  {
+    "Data/Ora": "31/12 03:02:27",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 47963.4,
+    "Sicurezza": "85%",
+    "Spiegazione": "RSI a 74.7 indica ipercomprato e la candela oraria e negativa. Nessun presupposto per acquistare."
+  },
+  {
     "Data/Ora": "31/12 02:07:43",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45593.6,
     "Sicurezza": "80%",
     "Spiegazione": "Prezzo stabile vicino alla media mobile a 20 periodi e RSI neutrale a 47; mantenimento della posizione senza segnali di allarme."
-  },
-  {
-    "Data/Ora": "29/12 08:02:25",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7107,
-    "Sicurezza": "80%",
-    "Spiegazione": "RSI debole ma il supporto della banda inferiore regge; non vi &egrave; rottura ribassista conclamata per uscire."
-  },
-  {
-    "Data/Ora": "29/12 08:02:25",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 55.83,
-    "Sicurezza": "85%",
-    "Spiegazione": "Prezzo in equilibrio sulla media mobile a 20 periodi; non sussistono condizioni estreme di ipercomprato per liquidare."
-  },
-  {
-    "Data/Ora": "29/12 08:02:25",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1456.86,
-    "Sicurezza": "85%",
-    "Spiegazione": "Movimento neutrale e oscillatore bilanciato; la posizione in portafoglio viene mantenuta senza variazioni."
-  },
-  {
-    "Data/Ora": "29/12 08:02:25",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 45454.7,
-    "Sicurezza": "85%",
-    "Spiegazione": "Prezzo leggermente sotto la SMA 20 ma stabile dentro le Bande di Bollinger; non ci sono motivi tecnici per vendere."
   }
 ]
