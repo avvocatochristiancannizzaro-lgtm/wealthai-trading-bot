@@ -1,14 +1,14 @@
 {
   "eur_liberi": 56.56,
-  "patrimonio_totale_eur": 76.15,
-  "pnl_eur": -16.42,
-  "pnl_pct": -17.74,
-  "benchmark_btc_eur": 93.01,
+  "patrimonio_totale_eur": 76.13,
+  "pnl_eur": -16.44,
+  "pnl_pct": -17.76,
+  "benchmark_btc_eur": 92.99,
   "assets": [
     {
       "asset": "XRP",
       "quantita": 27.897894,
-      "valore_eur": 19.59
+      "valore_eur": 19.57
     }
   ]
 }
