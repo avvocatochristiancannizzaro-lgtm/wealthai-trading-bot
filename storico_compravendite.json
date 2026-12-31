@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "31/12 06:02:12",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.725,
+    "Sicurezza": "75%",
+    "Spiegazione": "Asset già in portafoglio che viaggia stabilmente sopra la SMA 20 con RSI a 65.78, al di sotto della soglia di vendita a 72."
+  },
+  {
+    "Data/Ora": "31/12 06:02:12",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 57.86,
+    "Sicurezza": "65%",
+    "Spiegazione": "Trend positivo ma RSI a 63.91 e candela oraria debole (+0.05%) non soddisfano i requisiti di breakout confermato."
+  },
+  {
+    "Data/Ora": "31/12 06:02:12",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1560.97,
+    "Sicurezza": "70%",
+    "Spiegazione": "Prezzo molto tirato con RSI superiore a 80. Si attende uno storno verso la SMA 20 prima di valutare ingressi."
+  },
+  {
+    "Data/Ora": "31/12 06:02:12",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 48501.4,
+    "Sicurezza": "70%",
+    "Spiegazione": "RSI a 80.18 indica forte ipercomprato e candela piatta (+0.01%). Rischio ritracciamento elevato, nessun segnale valido di acquisto."
+  },
+  {
     "Data/Ora": "31/12 05:02:30",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45168.1,
     "Sicurezza": "80%",
     "Spiegazione": "L'asset è già in portafoglio; il prezzo tiene sopra la Banda di Bollinger inferiore e non ci sono motivi tecnici per liquidare."
-  },
-  {
-    "Data/Ora": "29/12 10:22:58",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7111,
-    "Sicurezza": "80%",
-    "Spiegazione": "Prezzo vicino alla banda inferiore ma la tenuta del supporto esclude una svendita ingiustificata. Si attende l'evoluzione."
-  },
-  {
-    "Data/Ora": "29/12 10:22:58",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 55.94,
-    "Sicurezza": "85%",
-    "Spiegazione": "Prezzo stabile sopra la media mobile a 20 periodi con RSI neutrale. Nessuna condizione di vendita presente."
-  },
-  {
-    "Data/Ora": "29/12 10:22:58",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1458.21,
-    "Sicurezza": "85%",
-    "Spiegazione": "Asset già posseduto e all'interno delle bande di Bollinger. RSI neutro a 46, si mantiene la posizione senza operare."
-  },
-  {
-    "Data/Ora": "29/12 10:22:58",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 45497.5,
-    "Sicurezza": "85%",
-    "Spiegazione": "Posizione già in portafoglio. Movimento laterale sotto la media a 20 periodi senza segnali di allarme o ipercomprato."
   }
 ]
