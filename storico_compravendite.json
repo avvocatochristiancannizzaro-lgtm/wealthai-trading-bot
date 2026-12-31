@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "31/12 01:02:30",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7293,
+    "Sicurezza": "75%",
+    "Spiegazione": "In portafoglio con trend rialzista solido e RSI vicino ma non superiore a 72. Si mantiene la posizione monitorando attentamente l'ipercomprato."
+  },
+  {
+    "Data/Ora": "31/12 01:02:30",
+    "Moneta": "SOL",
+    "Azione": "VENDI",
+    "Prezzo (€)": 58.34,
+    "Sicurezza": "80%",
+    "Spiegazione": "Già in portafoglio, RSI superiore a 72 e quotazione oltre la banda superiore. Si chiude la posizione per proteggere e incassare il capitale."
+  },
+  {
+    "Data/Ora": "31/12 01:02:30",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1554.95,
+    "Sicurezza": "85%",
+    "Spiegazione": "Asset in forte estensione con RSI a 81. Assenza di setup favorevoli d'ingresso; prudenza e attesa di un ritracciamento."
+  },
+  {
+    "Data/Ora": "31/12 01:02:30",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 48477.6,
+    "Sicurezza": "85%",
+    "Spiegazione": "RSI sopra 81 e prezzo sopra la Banda di Bollinger superiore indicano forte ipercomprato. Rischio correzione elevato: non si compra ai massimi."
+  },
+  {
     "Data/Ora": "31/12 00:02:36",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45910.5,
     "Sicurezza": "85%",
     "Spiegazione": "Posizione già in portafoglio. Il prezzo è stabile sopra la SMA a 20 periodi senza segnali di ipercomprato o cedimento."
-  },
-  {
-    "Data/Ora": "29/12 05:02:13",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7236,
-    "Sicurezza": "85%",
-    "Spiegazione": "Già detenuto in portafoglio. L'RSI è perfettamente bilanciato vicino a 51 sopra la SMA 20, ideale per mantenere la posizione."
-  },
-  {
-    "Data/Ora": "29/12 05:02:13",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 56.29,
-    "Sicurezza": "85%",
-    "Spiegazione": "Asset già in portafoglio. Si trova nella parte alta delle Bande di Bollinger con trend positivo e non richiede alleggerimenti."
-  },
-  {
-    "Data/Ora": "29/12 05:02:13",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1477.62,
-    "Sicurezza": "85%",
-    "Spiegazione": "Già presente a portafoglio. Mantiene la struttura rialzista sopra la SMA 20 senza segnali di inversione o ipercomprato."
-  },
-  {
-    "Data/Ora": "29/12 05:02:13",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46000.0,
-    "Sicurezza": "85%",
-    "Spiegazione": "Posizione già in portafoglio. Il prezzo è stabile sopra la SMA 20 con RSI neutrale, non ci sono condizioni di vendita."
   }
 ]
