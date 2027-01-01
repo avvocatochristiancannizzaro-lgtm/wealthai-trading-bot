@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "01/01 14:25:28",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.71,
+    "Sicurezza": "65%",
+    "Spiegazione": "Asset già in portafoglio, RSI equilibrato e prezzo saldamente sopra la media mobile; la posizione viene mantenuta."
+  },
+  {
+    "Data/Ora": "01/01 14:25:28",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 57.74,
+    "Sicurezza": "55%",
+    "Spiegazione": "RSI neutrale e candela oraria negativa non confermano la continuazione del trend al rialzo."
+  },
+  {
+    "Data/Ora": "01/01 14:25:28",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1535.03,
+    "Sicurezza": "55%",
+    "Spiegazione": "Sebbene sopra la SMA a 20 periodi, la candela attuale è in lieve ritracciamento e manca la forza per un acquisto."
+  },
+  {
+    "Data/Ora": "01/01 14:25:28",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46803.1,
+    "Sicurezza": "50%",
+    "Spiegazione": "Prezzo al di sotto della media mobile e candela oraria negativa; non ci sono segnali rialzisti confermati."
+  },
+  {
     "Data/Ora": "01/01 14:02:14",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45631.1,
     "Sicurezza": "80%",
     "Spiegazione": "Prezzo stabile vicino alla SMA 20 con RSI neutro. Nessun segnale di vendita o allarme per la posizione in portafoglio."
-  },
-  {
-    "Data/Ora": "30/12 19:02:45",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.6997,
-    "Sicurezza": "70%",
-    "Spiegazione": "Prezzo a ridosso del supporto della banda inferiore con oscillatore vicino all'ipervenduto. Nessuna rottura tale da giustificare la vendita."
-  },
-  {
-    "Data/Ora": "30/12 19:02:45",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 55.44,
-    "Sicurezza": "70%",
-    "Spiegazione": "Il prezzo si mantiene sopra la banda inferiore di Bollinger senza rotture ribassiste critiche. Mantenimento in portafoglio."
-  },
-  {
-    "Data/Ora": "30/12 19:02:45",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1474.0,
-    "Sicurezza": "65%",
-    "Spiegazione": "Candela oraria positiva ma il prezzo non ha ancora superato con decisione la SMA 20. Attendere conferma."
-  },
-  {
-    "Data/Ora": "30/12 19:02:45",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 45615.5,
-    "Sicurezza": "75%",
-    "Spiegazione": "Prezzo allineato alla media a 20 periodi e RSI neutrale. Nessun segnale di vendita o cambio trend."
   }
 ]
