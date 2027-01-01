@@ -7,10 +7,10 @@ import config
 FILE_CASSAFORTE = "cassaforte_profitti.json"
 FILE_STORICO_PATRIMONIO = "storico_patrimonio.json"
 
-# Riferimento reale aggiornato (€68,17 precedenti + €24,40 nuovo deposito)
-CAPITALE_RIFERIMENTO_EUR = 92.57
-# Quantità di BTC equivalente ai €92,57 (con BTC a ~€46.538,50) per un confronto "Buy & Hold" onesto
-BTC_BENCHMARK_QTY = 0.001989
+# Riferimento reale aggiornato (ripartenza del 01/01/2027)
+CAPITALE_RIFERIMENTO_EUR = 76.28
+# Quantità di BTC equivalente ai €76,28 (con BTC a ~€46.482,50) per un confronto "Buy & Hold" onesto
+BTC_BENCHMARK_QTY = 0.001641
 
 
 def registra_snapshot_patrimonio(
@@ -92,7 +92,7 @@ def controlla_e_accantona():
         f"EUR liquidi: €{eur_liberi:.2f} | Benchmark BTC: €{record['benchmark_btc_eur']:.2f}"
     )
 
-    soglia = getattr(config, "SOGLIA_TESORIERE_EUR", 100.0)
+    soglia = getattr(config, "SOGLIA_TESORIERE_EUR", 85.0)
     capitale_op = getattr(config, "CAPITALE_OPERATIVO_EUR", CAPITALE_RIFERIMENTO_EUR)
 
     if eur_liberi > soglia:
