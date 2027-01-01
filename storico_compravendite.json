@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "01/01 05:02:20",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7025,
+    "Sicurezza": "80%",
+    "Spiegazione": "Asset gia in portafoglio senza segnali di ipercomprato ne crolli strutturali; manteniamo la posizione."
+  },
+  {
+    "Data/Ora": "01/01 05:02:20",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.9,
+    "Sicurezza": "85%",
+    "Spiegazione": "RSI neutrale a 49.57 e prezzo fermo sulla media mobile; rischio elevato di falsi segnali."
+  },
+  {
+    "Data/Ora": "01/01 05:02:20",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1509.17,
+    "Sicurezza": "80%",
+    "Spiegazione": "Movimento piatto all'interno delle bande di Bollinger con assenza di pressione rialzista o ipervenduto."
+  },
+  {
+    "Data/Ora": "01/01 05:02:20",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46661.2,
+    "Sicurezza": "80%",
+    "Spiegazione": "Prezzo sotto la SMA a 20 periodi e oscillatori neutri senza volumi; nessuna configurazione d'ingresso valida."
+  },
+  {
     "Data/Ora": "01/01 04:02:07",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45824.5,
     "Sicurezza": "75%",
     "Spiegazione": "L'asset &egrave; gi&agrave; in portafoglio e mantiene una struttura sopra la SMA 20 senza segnali di ipercomprato o cedimento."
-  },
-  {
-    "Data/Ora": "30/12 09:02:38",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7147,
-    "Sicurezza": "70%",
-    "Spiegazione": "Posizione gia aperta con indicatori in fascia neutrale; non sussistono motivi tecnici di vendita."
-  },
-  {
-    "Data/Ora": "30/12 09:02:38",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 57.35,
-    "Sicurezza": "68%",
-    "Spiegazione": "Asset in portafoglio vicino all'ipercomprato ma RSI ancora sotto 72; si mantiene in osservazione senza forzare."
-  },
-  {
-    "Data/Ora": "30/12 09:02:38",
-    "Moneta": "ETH",
-    "Azione": "VENDI",
-    "Prezzo (€)": 1491.03,
-    "Sicurezza": "80%",
-    "Spiegazione": "Gia in portafoglio con RSI superiore a 72 e prezzo sopra la banda superiore: opportunita ideale per monetizzare."
-  },
-  {
-    "Data/Ora": "30/12 09:02:38",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46120.4,
-    "Sicurezza": "70%",
-    "Spiegazione": "L'asset e gia in portafoglio con trend positivo ma RSI sotto la soglia di vendita. Manteniamo la posizione."
   }
 ]

@@ -438,5 +438,10 @@
     "data": "2027-01-01T04:02:13.971283",
     "profitto_accantonato_eur": 16.56,
     "saldo_residuo_operativo": 40.0
+  },
+  {
+    "data": "2027-01-01T05:02:27.021496",
+    "profitto_accantonato_eur": 16.56,
+    "saldo_residuo_operativo": 40.0
   }
 ]
