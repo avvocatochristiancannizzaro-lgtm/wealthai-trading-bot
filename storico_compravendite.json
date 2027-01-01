@@ -1,5 +1,69 @@
 [
   {
+    "Data/Ora": "01/01 20:02:23",
+    "Moneta": "AVAX",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 5.357,
+    "Sicurezza": "85%",
+    "Spiegazione": "RSI favorevole ma candela piatta senza spinta. Non soddisfa i requisiti di acquisto prudenziale."
+  },
+  {
+    "Data/Ora": "01/01 20:02:23",
+    "Moneta": "DOT",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.5073,
+    "Sicurezza": "90%",
+    "Spiegazione": "Prezzo fermo a contatto con la SMA 20 con RSI a 50. Assenza di segnali direzionali."
+  },
+  {
+    "Data/Ora": "01/01 20:02:23",
+    "Moneta": "LINK",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 7.1449,
+    "Sicurezza": "90%",
+    "Spiegazione": "Fase totalmente neutrale con candela invariata. Attendere volumi e conferme prima di operare."
+  },
+  {
+    "Data/Ora": "01/01 20:02:23",
+    "Moneta": "ADA",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.1212,
+    "Sicurezza": "85%",
+    "Spiegazione": "Manca la spinta direzionale minima (+0.3%) per confermare la rottura al rialzo. Si consiglia prudenza."
+  },
+  {
+    "Data/Ora": "01/01 20:02:23",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7135,
+    "Sicurezza": "80%",
+    "Spiegazione": "In portafoglio con andamento regolare e RSI equilibrato (57.65). Posizione da mantenere con disciplina."
+  },
+  {
+    "Data/Ora": "01/01 20:02:23",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 57.72,
+    "Sicurezza": "85%",
+    "Spiegazione": "Sebbene sopra la SMA 20, la variazione oraria (+0.09%) non conferma un breakout rialzista affidabile."
+  },
+  {
+    "Data/Ora": "01/01 20:02:23",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1530.27,
+    "Sicurezza": "80%",
+    "Spiegazione": "Asset in portafoglio che consolida stabilmente sopra la media mobile. Nessun segnale di vendita."
+  },
+  {
+    "Data/Ora": "01/01 20:02:23",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46611.1,
+    "Sicurezza": "85%",
+    "Spiegazione": "Prezzo sotto la SMA a 20 periodi e momentum debole. Mancano i requisiti per un ingresso sicuro."
+  },
+  {
     "Data/Ora": "01/01 19:02:06",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1534,69 +1598,5 @@
     "Prezzo (€)": 47900.6,
     "Sicurezza": "85%",
     "Spiegazione": "RSI a 74.8 indica forte ipercomprato vicino alla banda superiore. Rischio di correzione troppo elevato per comprare."
-  },
-  {
-    "Data/Ora": "31/12 01:02:30",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7293,
-    "Sicurezza": "75%",
-    "Spiegazione": "In portafoglio con trend rialzista solido e RSI vicino ma non superiore a 72. Si mantiene la posizione monitorando attentamente l'ipercomprato."
-  },
-  {
-    "Data/Ora": "31/12 01:02:30",
-    "Moneta": "SOL",
-    "Azione": "VENDI",
-    "Prezzo (€)": 58.34,
-    "Sicurezza": "80%",
-    "Spiegazione": "Già in portafoglio, RSI superiore a 72 e quotazione oltre la banda superiore. Si chiude la posizione per proteggere e incassare il capitale."
-  },
-  {
-    "Data/Ora": "31/12 01:02:30",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1554.95,
-    "Sicurezza": "85%",
-    "Spiegazione": "Asset in forte estensione con RSI a 81. Assenza di setup favorevoli d'ingresso; prudenza e attesa di un ritracciamento."
-  },
-  {
-    "Data/Ora": "31/12 01:02:30",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 48477.6,
-    "Sicurezza": "85%",
-    "Spiegazione": "RSI sopra 81 e prezzo sopra la Banda di Bollinger superiore indicano forte ipercomprato. Rischio correzione elevato: non si compra ai massimi."
-  },
-  {
-    "Data/Ora": "31/12 00:02:36",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7145,
-    "Sicurezza": "75%",
-    "Spiegazione": "Presente in portafoglio, oscilla poco sopra la media mobile senza segnali di ipercomprato né inversioni ribassiste."
-  },
-  {
-    "Data/Ora": "31/12 00:02:36",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 57.03,
-    "Sicurezza": "78%",
-    "Spiegazione": "Già in portafoglio con trend rialzista intatto sopra la media a 20 periodi e oscillatori equilibrati; manteniamo la posizione."
-  },
-  {
-    "Data/Ora": "31/12 00:02:36",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1506.74,
-    "Sicurezza": "80%",
-    "Spiegazione": "Non in portafoglio, ma l'RSI elevato a 69.47 e la spinta ridotta non offrono un punto di ingresso sicuro con margine favorevole."
-  },
-  {
-    "Data/Ora": "31/12 00:02:36",
-    "Moneta": "BTC",
-    "Azione": "VENDI",
-    "Prezzo (€)": 47167.2,
-    "Sicurezza": "85%",
-    "Spiegazione": "L'asset è in portafoglio e mostra un chiaro ipercomprato con RSI a 72.61 sopra la Banda Superiore di Bollinger; ideale per monetizzare."
   }
 ]
