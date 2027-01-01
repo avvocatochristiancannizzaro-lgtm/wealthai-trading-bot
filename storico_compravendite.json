@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "01/01 17:02:04",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7128,
+    "Sicurezza": "85%",
+    "Spiegazione": "Asset già in portafoglio con andamento regolare e indicatori neutri; non vi sono segnali di inversione ribassista."
+  },
+  {
+    "Data/Ora": "01/01 17:02:04",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 57.64,
+    "Sicurezza": "75%",
+    "Spiegazione": "Sebbene sopra la SMA 20, la forza della candela oraria (+0.02%) è insufficiente per confermare un breakout valido."
+  },
+  {
+    "Data/Ora": "01/01 17:02:04",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1533.28,
+    "Sicurezza": "85%",
+    "Spiegazione": "Posizione in portafoglio stabile sopra la SMA 20 con RSI bilanciato; nessun segnale di uscita o ipercomprato."
+  },
+  {
+    "Data/Ora": "01/01 17:02:04",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46639.3,
+    "Sicurezza": "80%",
+    "Spiegazione": "Prezzo sotto la media mobile a 20 periodi e momentum neutrale; mancano i requisiti tecnici per un acquisto sicuro."
+  },
+  {
     "Data/Ora": "01/01 16:02:13",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46056.8,
     "Sicurezza": "75%",
     "Spiegazione": "Posizione gia in portafoglio; il prezzo scambia sopra la SMA a 20 periodi senza segnali di ipercomprato o debolezza critica."
-  },
-  {
-    "Data/Ora": "30/12 21:48:06",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7059,
-    "Sicurezza": "65%",
-    "Spiegazione": "Asset in portafoglio in fase laterale neutrale (RSI 48) a ridosso della SMA 20. Nessun segnale di vendita scattato."
-  },
-  {
-    "Data/Ora": "30/12 21:48:06",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 56.03,
-    "Sicurezza": "65%",
-    "Spiegazione": "Moneta già in portafoglio con rimbalzo orario in corso verso la media mobile. Non ci sono estremi per vendere, si mantiene."
-  },
-  {
-    "Data/Ora": "30/12 21:48:06",
-    "Moneta": "ETH",
-    "Azione": "COMPRA",
-    "Prezzo (€)": 1484.21,
-    "Sicurezza": "80%",
-    "Spiegazione": "Confermata rottura rialzista sopra la SMA 20 con candela a +0.97% e RSI a 58.7. Ottimo rapporto rischio/rendimento su asset non in portafoglio."
-  },
-  {
-    "Data/Ora": "30/12 21:48:06",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46176.8,
-    "Sicurezza": "70%",
-    "Spiegazione": "Asset già in portafoglio in solido trend sopra la SMA 20. RSI a 60 indica forza senza eccessi di ipercomprato: si mantiene la posizione."
   }
 ]
