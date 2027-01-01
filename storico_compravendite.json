@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "01/01 14:02:14",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7127,
+    "Sicurezza": "65%",
+    "Spiegazione": "Asset in portafoglio ben impostato sopra la SMA 20. Non ci sono segnali di ipercomprato né inversioni ribassiste, si mantiene."
+  },
+  {
+    "Data/Ora": "01/01 14:02:14",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 57.94,
+    "Sicurezza": "50%",
+    "Spiegazione": "Movimento laterale vicino alla resistenza delle Bande di Bollinger senza volumi o variazione percentuale sufficienti per entrare."
+  },
+  {
+    "Data/Ora": "01/01 14:02:14",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1540.6,
+    "Sicurezza": "50%",
+    "Spiegazione": "Quotazione a ridosso della Banda Superiore con RSI oltre 60 e poco volume direzionale; rischio acquisto sui massimi locali."
+  },
+  {
+    "Data/Ora": "01/01 14:02:14",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 47034.8,
+    "Sicurezza": "55%",
+    "Spiegazione": "Prezzo sopra SMA 20 con RSI neutrale, ma la spinta rialzista della candela (+0.06%) è insufficiente per confermare l'ingresso."
+  },
+  {
     "Data/Ora": "01/01 13:02:18",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45615.5,
     "Sicurezza": "75%",
     "Spiegazione": "Prezzo allineato alla media a 20 periodi e RSI neutrale. Nessun segnale di vendita o cambio trend."
-  },
-  {
-    "Data/Ora": "30/12 18:02:25",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7005,
-    "Sicurezza": "80%",
-    "Spiegazione": "Posizione esistente in fase di stabilizzazione vicino ai minimi di periodo; assenti indicazioni di breakdown o di ipercomprato."
-  },
-  {
-    "Data/Ora": "30/12 18:02:25",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 55.44,
-    "Sicurezza": "75%",
-    "Spiegazione": "In portafoglio con lieve debolezza ma ancora a ridosso della banda inferiore di Bollinger; non sussistono le condizioni per una vendita forzata."
-  },
-  {
-    "Data/Ora": "30/12 18:02:25",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1466.64,
-    "Sicurezza": "90%",
-    "Spiegazione": "Prezzo sotto la media mobile e momentum privo di forza; mancano i criteri sia di ipervenduto estremo sia di rottura rialzista per comprare."
-  },
-  {
-    "Data/Ora": "30/12 18:02:25",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 45637.4,
-    "Sicurezza": "85%",
-    "Spiegazione": "Asset già in portafoglio che consolida attorno alla SMA 20 senza eccessi né segnali di inversione ribassista marcata. Si mantiene la posizione."
   }
 ]
