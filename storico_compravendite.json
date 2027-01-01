@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "01/01 07:02:21",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7054,
+    "Sicurezza": "65%",
+    "Spiegazione": "Asset in portafoglio stabile sopra la SMA20. Nessun segnale di vendita o ipercomprato, si mantiene."
+  },
+  {
+    "Data/Ora": "01/01 07:02:21",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 57.11,
+    "Sicurezza": "55%",
+    "Spiegazione": "Trend laterale a ridosso della SMA20 senza forza volumetrica o di prezzo per giustificare un buy."
+  },
+  {
+    "Data/Ora": "01/01 07:02:21",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1520.8,
+    "Sicurezza": "55%",
+    "Spiegazione": "Prezzo sopra la media ma manca spinta rialzista della candela (+0.3%). Si attende conferma."
+  },
+  {
+    "Data/Ora": "01/01 07:02:21",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46864.9,
+    "Sicurezza": "50%",
+    "Spiegazione": "Prezzo sotto la media a 20 periodi e candela neutrale. Non ci sono i presupposti per un ingresso."
+  },
+  {
     "Data/Ora": "01/01 06:02:12",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45764.4,
     "Sicurezza": "85%",
     "Spiegazione": "Posizione aperta e solida sopra la SMA 20 con RSI neutro. Nessun segnale di vendita rilevato."
-  },
-  {
-    "Data/Ora": "30/12 12:02:23",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7116,
-    "Sicurezza": "85%",
-    "Spiegazione": "Mantenimento in portafoglio: trend stabile sopra la media a 20 periodi con RSI neutrale, senza segnali di uscita."
-  },
-  {
-    "Data/Ora": "30/12 12:02:23",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 56.82,
-    "Sicurezza": "85%",
-    "Spiegazione": "Asset già in portafoglio ben impostato sopra la SMA 20; la modesta contrazione oraria non richiede prese di profitto."
-  },
-  {
-    "Data/Ora": "30/12 12:02:23",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1487.64,
-    "Sicurezza": "80%",
-    "Spiegazione": "Asset non in portafoglio: la candela attuale è leggermente negativa e l'RSI a 68 non rispetta i criteri restrittivi di acquisto."
-  },
-  {
-    "Data/Ora": "30/12 12:02:23",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 45838.5,
-    "Sicurezza": "85%",
-    "Spiegazione": "Posizione in portafoglio solida sopra la SMA 20 con RSI neutrale (58). Nessun segnale di vendita o ipercomprato."
   }
 ]
