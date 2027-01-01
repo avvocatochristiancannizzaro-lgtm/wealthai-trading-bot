@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "01/01 01:02:16",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7028,
+    "Sicurezza": "60%",
+    "Spiegazione": "Posizione mantenuta: oscillazione contenuta sopra la banda inferiore, senza segnali di ipercomprato o crolli imminenti."
+  },
+  {
+    "Data/Ora": "01/01 01:02:16",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.88,
+    "Sicurezza": "50%",
+    "Spiegazione": "Prezzo compresso all'interno delle Bande di Bollinger con volumi piatti; non sussistono i presupposti per entrare."
+  },
+  {
+    "Data/Ora": "01/01 01:02:16",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1513.31,
+    "Sicurezza": "50%",
+    "Spiegazione": "Fase laterale senza momentum chiaro e oscillatori a metà range; conviene attendere una conferma direzionale."
+  },
+  {
+    "Data/Ora": "01/01 01:02:16",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46805.7,
+    "Sicurezza": "50%",
+    "Spiegazione": "Prezzo sotto la SMA 20 con RSI neutrale a 44.89; non ci sono segnali di ipervenduto né di rottura rialzista."
+  },
+  {
     "Data/Ora": "01/01 00:02:15",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45688.3,
     "Sicurezza": "75%",
     "Spiegazione": "Asset già in portafoglio con trend sopra SMA 20 e RSI neutro. Nessun segnale di vendita o allarme ribassista."
-  },
-  {
-    "Data/Ora": "30/12 06:02:19",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7113,
-    "Sicurezza": "75%",
-    "Spiegazione": "XRP registra una candela neutra in consolidamento con RSI bilanciato a 54.93. Assenza di segnali di debolezza, posizione confermata."
-  },
-  {
-    "Data/Ora": "30/12 06:02:19",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 56.68,
-    "Sicurezza": "80%",
-    "Spiegazione": "Solana scambia stabilmente sopra la banda media con dinamica rialzista controllata. Si mantiene l'asset a protezione del capitale."
-  },
-  {
-    "Data/Ora": "30/12 06:02:19",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1482.26,
-    "Sicurezza": "75%",
-    "Spiegazione": "Ethereum mostra un trend positivo solido con RSI a 70.26, appena sotto la soglia di scarico; manteniamo la posizione monitorando la tenuta."
-  },
-  {
-    "Data/Ora": "30/12 06:02:19",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 45809.2,
-    "Sicurezza": "80%",
-    "Spiegazione": "Bitcoin consolida con forza sopra la SMA a 20 periodi con RSI equilibrato. Nessun segnale di inversione o ipercomprato critico."
   }
 ]
