@@ -20,6 +20,12 @@ st.set_page_config(
 
 st.markdown("""
 <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+    html, body, [class*="css"] {
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
     /* Nasconde barra superiore, toolbar e badge di Streamlit Cloud */
     #MainMenu,
     header,
@@ -33,114 +39,167 @@ st.markdown("""
     }
 
     .block-container {
-        padding-top: 0.9rem !important;
-        padding-bottom: 2.2rem !important;
+        padding-top: 0.75rem !important;
+        padding-bottom: 2.4rem !important;
         padding-left: 0.85rem !important;
         padding-right: 0.85rem !important;
         max-width: 100% !important;
     }
 
     .stApp {
-        background: radial-gradient(circle at top, #131c31 0%, #090d16 62%);
+        background: radial-gradient(circle at 20% 0%, #172554 0%, #0b1120 45%, #060911 100%);
         color: #f8fafc;
     }
 
-    h1 {
-        font-size: 1.55rem !important;
-        line-height: 1.15 !important;
-        margin-bottom: 0.35rem !important;
+    /* Header compatto stile app */
+    .app-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 4px 2px 10px 2px;
+    }
+    .app-title {
+        font-size: 1.38rem;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+        color: #ffffff;
+    }
+    .app-badge {
+        background: rgba(34, 197, 94, 0.16);
+        border: 1px solid rgba(74, 222, 128, 0.35);
+        color: #4ade80;
+        font-size: 0.7rem;
+        font-weight: 700;
+        padding: 4px 10px;
+        border-radius: 999px;
+        letter-spacing: 0.04em;
     }
 
-    .stButton > button {
-        background: linear-gradient(135deg, #2563eb, #1d4ed8) !important;
+    /* Pulsanti moderni */
+    .stButton > button,
+    .stDownloadButton > button {
+        background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%) !important;
         color: #ffffff !important;
         border: 1px solid rgba(147, 197, 253, 0.35) !important;
-        border-radius: 12px !important;
+        border-radius: 14px !important;
         font-weight: 600 !important;
-        padding: 0.55rem 1rem !important;
+        padding: 0.58rem 1rem !important;
         width: 100%;
+        box-shadow: 0 6px 18px rgba(37, 99, 235, 0.28);
+        transition: all 0.2s ease;
+    }
+    .stDownloadButton > button {
+        background: rgba(30, 41, 59, 0.9) !important;
+        border: 1px solid rgba(148, 163, 184, 0.25) !important;
+        box-shadow: none;
     }
 
+    /* Card KPI stile Glassmorphism */
     .kpi-card,
     div[data-testid="stMetric"] {
-        background: rgba(15, 23, 42, 0.88);
-        border: 1px solid rgba(148, 163, 184, 0.18);
-        border-radius: 14px;
-        padding: 12px 14px;
-        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+        background: linear-gradient(145deg, rgba(30, 41, 59, 0.72), rgba(15, 23, 42, 0.92));
+        border: 1px solid rgba(255, 255, 255, 0.09);
+        border-radius: 18px;
+        padding: 14px 16px;
+        box-shadow: 0 10px 28px rgba(0, 0, 0, 0.32);
+        backdrop-filter: blur(10px);
         margin-bottom: 10px;
     }
     .kpi-label,
     div[data-testid="stMetric"] label {
         color: #94a3b8 !important;
-        font-size: 0.72rem !important;
-        letter-spacing: 0.04em;
+        font-size: 0.68rem !important;
+        font-weight: 600 !important;
+        letter-spacing: 0.06em;
         text-transform: uppercase;
         display: block;
     }
     .kpi-value,
     div[data-testid="stMetric"] [data-testid="stMetricValue"] {
-        font-size: 1.2rem !important;
-        font-weight: 700 !important;
-        color: #f8fafc !important;
-        margin: 4px 0;
+        font-size: 1.32rem !important;
+        font-weight: 800 !important;
+        letter-spacing: -0.02em;
+        color: #ffffff !important;
+        margin: 4px 0 2px 0;
     }
     .kpi-sub {
-        font-size: 0.78rem;
+        font-size: 0.76rem;
         color: #38bdf8;
+        font-weight: 500;
     }
 
+    /* Card Crypto griglia 2x2 */
     .crypto-card {
-        background: rgba(15, 23, 42, 0.9);
-        border: 1px solid rgba(148, 163, 184, 0.18);
-        border-radius: 14px;
+        background: linear-gradient(160deg, rgba(22, 32, 52, 0.85), rgba(13, 20, 36, 0.95));
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 16px;
         padding: 12px 13px;
         margin-bottom: 10px;
-        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
     }
     .crypto-header {
         display: flex;
         justify-content: space-between;
         align-items: center;
-        margin-bottom: 4px;
+        margin-bottom: 6px;
     }
     .crypto-name {
         font-weight: 700;
-        font-size: 0.98rem;
+        font-size: 0.96rem;
         color: #f8fafc;
     }
     .crypto-price {
         font-size: 1.18rem;
-        font-weight: 700;
+        font-weight: 800;
         color: #ffffff;
-        margin-bottom: 3px;
+        letter-spacing: -0.01em;
+        margin-bottom: 2px;
     }
     .crypto-status {
-        font-size: 0.74rem;
-        color: #cbd5e1;
-        line-height: 1.25;
+        font-size: 0.7rem;
+        color: #94a3b8;
     }
     .pill-up {
         background: rgba(34, 197, 94, 0.18);
         color: #4ade80;
-        padding: 2px 7px;
+        padding: 2px 8px;
         border-radius: 999px;
         font-size: 0.72rem;
-        font-weight: 600;
+        font-weight: 700;
     }
     .pill-down {
         background: rgba(239, 68, 68, 0.18);
         color: #f87171;
-        padding: 2px 7px;
+        padding: 2px 8px;
         border-radius: 999px;
         font-size: 0.72rem;
+        font-weight: 700;
+    }
+
+    /* Tabs più puliti su mobile */
+    .stTabs [data-baseweb="tab-list"] {
+        gap: 6px;
+        background: rgba(15, 23, 42, 0.65);
+        padding: 4px;
+        border-radius: 14px;
+        border: 1px solid rgba(255, 255, 255, 0.06);
+    }
+    .stTabs [data-baseweb="tab"] {
+        border-radius: 10px;
+        padding: 6px 10px;
+        font-size: 0.8rem;
         font-weight: 600;
+        color: #94a3b8;
+    }
+    .stTabs [aria-selected="true"] {
+        background: rgba(37, 99, 235, 0.25) !important;
+        color: #38bdf8 !important;
     }
 
     [data-testid="stDataFrame"] > div {
         background: rgba(15, 23, 42, 0.92) !important;
-        border: 1px solid rgba(148, 163, 184, 0.2) !important;
-        border-radius: 12px !important;
+        border: 1px solid rgba(148, 163, 184, 0.18) !important;
+        border-radius: 14px !important;
     }
 </style>
 """, unsafe_allow_html=True)
@@ -156,7 +215,12 @@ def carica_json(percorso):
     return []
 
 
-st.title("💎 WealthAI • Monitor Cloud Kraken")
+st.markdown("""
+<div class="app-header">
+    <div class="app-title">💎 WealthAI</div>
+    <div class="app-badge">● LIVE H24</div>
+</div>
+""", unsafe_allow_html=True)
 
 if st.button("🔄 Aggiorna Dati Ora"):
     st.rerun()
@@ -181,7 +245,7 @@ except Exception as e:
 if errore_kraken:
     st.warning(f"Nota lettura saldo Kraken: {errore_kraken}")
 
-# --- PREZZI LIVE (GRIGLIA 2x2) ---
+# --- PREZZI LIVE ---
 simboli = getattr(config, "WATCHLIST_CRYPTO", config.CRYPTO_PRINCIPALI)
 mappa_prezzi = {}
 carte_crypto = []
@@ -199,8 +263,46 @@ for sim in simboli:
     except Exception:
         pass
 
+for m in monete_possedute:
+    p = mappa_prezzi.get(m["Moneta"], 0.0)
+    m["Prezzo (€)"] = round(p, 4 if p < 10 else 2)
+    m["Valore (€)"] = round(m["Quantità"] * p, 2)
+    valore_crypto_eur += m["Valore (€)"]
+
+patrimonio_totale = eur_liquidi + valore_crypto_eur
+storico = carica_json(FILE_STORICO_ORDINI)
+ultimo_controllo = storico[0].get("Data/Ora", "In attesa") if storico else "In attesa"
+
+# --- KPI PRINCIPALI ---
+k1, k2, k3 = st.columns(3)
+with k1:
+    st.markdown(f"""
+    <div class="kpi-card">
+        <div class="kpi-label">Patrimonio Totale</div>
+        <div class="kpi-value">€{patrimonio_totale:,.2f}</div>
+        <div class="kpi-sub">EUR: €{eur_liquidi:,.2f} • Crypto: €{valore_crypto_eur:,.2f}</div>
+    </div>
+    """, unsafe_allow_html=True)
+with k2:
+    st.markdown(f"""
+    <div class="kpi-card">
+        <div class="kpi-label">Asset Attivi</div>
+        <div class="kpi-value">{len(monete_possedute)} Crypto</div>
+        <div class="kpi-sub">{len(simboli)} coppie EUR monitorate</div>
+    </div>
+    """, unsafe_allow_html=True)
+with k3:
+    st.markdown(f"""
+    <div class="kpi-card">
+        <div class="kpi-label">Ultimo Ciclo</div>
+        <div class="kpi-value">{ultimo_controllo}</div>
+        <div class="kpi-sub">Monitoraggio automatico H24</div>
+    </div>
+    """, unsafe_allow_html=True)
+
+# --- GRIGLIA 2x2 CRIPTO ---
 if carte_crypto:
-    st.markdown("### 🏆 Criptovalute Monitorate (EUR)")
+    st.markdown("### 🏆 Mercati Monitorati")
     for i in range(0, len(carte_crypto), 2):
         cols = st.columns(2)
         for j, (nome, prezzo, var_pct) in enumerate(carte_crypto[i:i + 2]):
@@ -215,63 +317,24 @@ if carte_crypto:
                         <span class="{pill_class}">{segno}{var_pct:.2f}%</span>
                     </div>
                     <div class="crypto-price">{prezzo_fmt}</div>
-                    <div class="crypto-status">Coppia {nome}/EUR</div>
+                    <div class="crypto-status">{nome}/EUR</div>
                 </div>
                 """, unsafe_allow_html=True)
-
-for m in monete_possedute:
-    p = mappa_prezzi.get(m["Moneta"], 0.0)
-    m["Prezzo (€)"] = round(p, 2)
-    m["Valore (€)"] = round(m["Quantità"] * p, 2)
-    valore_crypto_eur += m["Valore (€)"]
-
-patrimonio_totale = eur_liquidi + valore_crypto_eur
-storico = carica_json(FILE_STORICO_ORDINI)
-ultimo_controllo = storico[0].get("Data/Ora", "In attesa") if storico else "In attesa"
-
-# --- KPI PRINCIPALI ---
-k1, k2, k3 = st.columns(3)
-with k1:
-    st.markdown(f"""
-    <div class="kpi-card">
-        <div class="kpi-label">Patrimonio Totale Kraken</div>
-        <div class="kpi-value">€{patrimonio_totale:,.2f}</div>
-        <div class="kpi-sub">EUR liquidi: €{eur_liquidi:,.2f} • Crypto: €{valore_crypto_eur:,.2f}</div>
-    </div>
-    """, unsafe_allow_html=True)
-with k2:
-    st.markdown(f"""
-    <div class="kpi-card">
-        <div class="kpi-label">Asset in Portafoglio</div>
-        <div class="kpi-value">{len(monete_possedute)} Crypto</div>
-        <div class="kpi-sub">Monitoraggio su {len(simboli)} coppie EUR</div>
-    </div>
-    """, unsafe_allow_html=True)
-with k3:
-    st.markdown(f"""
-    <div class="kpi-card">
-        <div class="kpi-label">Ultimo Ciclo Cloud</div>
-        <div class="kpi-value">{ultimo_controllo}</div>
-        <div class="kpi-sub">Monitoraggio automatico H24</div>
-    </div>
-    """, unsafe_allow_html=True)
 
 st.write("")
 
 # --- SCHEDE ---
 tab_pnl, tab_pf, tab_graf, tab_log = st.tabs([
-    "📊 P&L Reale",
+    "📊 P&L",
     "💼 Portafoglio",
-    "📈 Grafici Live",
-    "📜 Diario Decisioni AI"
+    "📈 Grafici",
+    "📜 Diario AI"
 ])
 
 with tab_pnl:
-    st.markdown("### 📊 Rendimento Netto vs Buy & Hold BTC")
     snap = carica_json(FILE_STORICO_PATRIMONIO)
-
     if not snap:
-        st.info("In attesa del primo snapshot in `storico_patrimonio.json` (verrà creato automaticamente al prossimo ciclo di GitHub Actions).")
+        st.info("In attesa del primo snapshot in `storico_patrimonio.json`.")
     else:
         df_p = pd.DataFrame(snap)
         df_p["dt"] = pd.to_datetime(df_p["timestamp"])
@@ -285,15 +348,15 @@ with tab_pnl:
         delta_bh = round(p_tot - p_btc, 2) if p_btc > 0 else 0.0
 
         c1, c2, c3 = st.columns(3)
-        c1.metric("Patrimonio Totale", f"€{p_tot:,.2f}", f"{p_pnl:+.2f} € ({p_pct:+.2f}%)")
+        c1.metric("Patrimonio", f"€{p_tot:,.2f}", f"{p_pnl:+.2f} € ({p_pct:+.2f}%)")
         c2.metric("EUR Liquidi", f"€{p_eur:,.2f}")
-        c3.metric("vs Buy & Hold BTC", f"€{p_btc:,.2f}" if p_btc > 0 else "N/D", f"{delta_bh:+.2f} €" if p_btc > 0 else None)
+        c3.metric("vs BTC", f"€{p_btc:,.2f}" if p_btc > 0 else "N/D", f"{delta_bh:+.2f} €" if p_btc > 0 else None)
 
         fig_pnl = go.Figure()
         fig_pnl.add_trace(go.Scatter(
             x=df_p["dt"],
             y=df_p["patrimonio_totale"],
-            name="Bot (Totale €)",
+            name="Bot (€)",
             mode="lines+markers",
             line=dict(color="#38bdf8", width=3, shape="spline")
         ))
@@ -301,7 +364,7 @@ with tab_pnl:
             fig_pnl.add_trace(go.Scatter(
                 x=df_p["dt"],
                 y=df_p["benchmark_btc_eur"],
-                name="Benchmark BTC (€)",
+                name="BTC (€)",
                 mode="lines",
                 line=dict(color="#f59e0b", width=2, dash="dash")
             ))
@@ -314,7 +377,7 @@ with tab_pnl:
         )
         fig_pnl.update_layout(
             template="plotly_dark",
-            height=320,
+            height=300,
             margin=dict(l=0, r=0, t=20, b=0),
             paper_bgcolor="rgba(0,0,0,0)",
             plot_bgcolor="rgba(0,0,0,0)",
@@ -332,26 +395,27 @@ with tab_pnl:
             mime="text/csv",
         )
 
-        st.caption(f"Riferimento capitale iniziale: €{tesoriere.CAPITALE_RIFERIMENTO_EUR:.2f} • Confronto BTC su {tesoriere.BTC_BENCHMARK_QTY} BTC.")
-
 with tab_pf:
     if monete_possedute:
         st.dataframe(pd.DataFrame(monete_possedute), use_container_width=True, hide_index=True)
     else:
-        st.info("Nessuna criptovaluta rilevata in portafoglio (o saldo interamente in EUR liquidi).")
+        st.info("Nessuna criptovaluta rilevata in portafoglio.")
 
 with tab_graf:
     scelta = st.selectbox("Seleziona criptovaluta:", simboli)
     df_g = analista.scarica_dati(scelta, config.TIMEFRAME)
     df_g["Ora"] = pd.to_datetime(df_g["timestamp"], unit="ms")
+    colore_linea = "#22c55e" if df_g["close"].iloc[-1] >= df_g["close"].iloc[0] else "#ef4444"
+    colore_area = "rgba(34, 197, 94, 0.14)" if colore_linea == "#22c55e" else "rgba(239, 68, 68, 0.14)"
+
     fig = go.Figure()
     fig.add_trace(go.Scatter(
         x=df_g["Ora"], y=df_g["close"], mode="lines",
-        line=dict(color="#38bdf8", width=3, shape="spline"),
-        fill="tozeroy", fillcolor="rgba(56, 189, 248, 0.14)"
+        line=dict(color=colore_linea, width=3, shape="spline"),
+        fill="tozeroy", fillcolor=colore_area
     ))
     fig.update_layout(
-        template="plotly_dark", height=340, margin=dict(l=0, r=0, t=10, b=0),
+        template="plotly_dark", height=320, margin=dict(l=0, r=0, t=10, b=0),
         paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)"
     )
     st.plotly_chart(fig, use_container_width=True)
