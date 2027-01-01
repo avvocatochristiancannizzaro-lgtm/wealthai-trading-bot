@@ -1,0 +1,8 @@
+{
+  "BTC/EUR": {
+    "ingresso": 45416.9,
+    "massimo": 45416.9,
+    "stop_loss": 44417.7,
+    "parziale_eseguito": false
+  }
+}
