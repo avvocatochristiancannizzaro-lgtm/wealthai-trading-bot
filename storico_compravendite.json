@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "01/01 12:02:13",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7119,
+    "Sicurezza": "70%",
+    "Spiegazione": "Asset in portafoglio ben posizionato sopra la SMA 20: non si registrano segnali di ipercomprato estremo ne inversioni ribassiste."
+  },
+  {
+    "Data/Ora": "01/01 12:02:13",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 57.67,
+    "Sicurezza": "57%",
+    "Spiegazione": "Manca il momentum necessario per aprire il trade: la variazione oraria (+0.12%) non soddisfa il criterio minimo di ingresso."
+  },
+  {
+    "Data/Ora": "01/01 12:02:13",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1533.4,
+    "Sicurezza": "58%",
+    "Spiegazione": "Impostazione positiva ma la candela non supera il +0.3% e il prezzo e a ridosso della banda superiore."
+  },
+  {
+    "Data/Ora": "01/01 12:02:13",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46976.5,
+    "Sicurezza": "55%",
+    "Spiegazione": "Prezzo sopra la media ma la variazione della candela (+0.05%) e troppo debole per validare un breakout convincente."
+  },
+  {
     "Data/Ora": "01/01 11:02:14",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45837.7,
     "Sicurezza": "75%",
     "Spiegazione": "Asset già in portafoglio che consolida sopra la SMA a 20 periodi senza segnali di ipercomprato o cedimento strutturale."
-  },
-  {
-    "Data/Ora": "30/12 16:02:38",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7052,
-    "Sicurezza": "65%",
-    "Spiegazione": "Leggera flessione sotto la media ma sopra la banda inferiore; si evita la vendita per semplice rumore di fondo."
-  },
-  {
-    "Data/Ora": "30/12 16:02:38",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 56.39,
-    "Sicurezza": "70%",
-    "Spiegazione": "Asset in portafoglio con andamento piatto a ridosso della SMA 20; nessun segnale di uscita."
-  },
-  {
-    "Data/Ora": "30/12 16:02:38",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1484.23,
-    "Sicurezza": "60%",
-    "Spiegazione": "La candela oraria è negativa e l'RSI supera la soglia di breakout; non sussistono i criteri per l'acquisto."
-  },
-  {
-    "Data/Ora": "30/12 16:02:38",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 45977.8,
-    "Sicurezza": "70%",
-    "Spiegazione": "Posizione già in portafoglio; il prezzo resta sopra la SMA 20 con RSI neutrale, non ci sono condizioni di vendita."
   }
 ]
