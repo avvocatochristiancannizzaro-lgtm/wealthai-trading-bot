@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "01/01 04:02:07",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7036,
+    "Sicurezza": "60%",
+    "Spiegazione": "Asset in portafoglio che consolida sopra la banda inferiore. Assenza di segnali di ipercomprato o forti crolli: posizione mantenuta."
+  },
+  {
+    "Data/Ora": "01/01 04:02:07",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 56.96,
+    "Sicurezza": "55%",
+    "Spiegazione": "RSI neutrale e prezzo ancora bloccato sotto la resistenza della SMA 20 senza volumi di spinta sufficienti."
+  },
+  {
+    "Data/Ora": "01/01 04:02:07",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1512.03,
+    "Sicurezza": "50%",
+    "Spiegazione": "Trend debole e laterale senza spinta rialzista. Rapporto rischio/rendimento sfavorevole all'apertura di posizioni."
+  },
+  {
+    "Data/Ora": "01/01 04:02:07",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46732.8,
+    "Sicurezza": "50%",
+    "Spiegazione": "Prezzo sotto la SMA a 20 periodi e oscillatori neutrali. Mancano i presupposti di rottura o ipervenduto per entrare."
+  },
+  {
     "Data/Ora": "01/01 03:02:19",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46120.4,
     "Sicurezza": "70%",
     "Spiegazione": "L'asset e gia in portafoglio con trend positivo ma RSI sotto la soglia di vendita. Manteniamo la posizione."
-  },
-  {
-    "Data/Ora": "30/12 08:02:24",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.712,
-    "Sicurezza": "70%",
-    "Spiegazione": "Posizione aperta con oscillazioni contenute e RSI neutrale a 55.9. Si mantiene la posizione proteggendo il capitale."
-  },
-  {
-    "Data/Ora": "30/12 08:02:24",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 56.52,
-    "Sicurezza": "75%",
-    "Spiegazione": "Asset già detenuto in portafoglio con movimento stabile sopra la SMA 20. Non ci sono estremi tecnici per liquidare la posizione."
-  },
-  {
-    "Data/Ora": "30/12 08:02:24",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1481.91,
-    "Sicurezza": "80%",
-    "Spiegazione": "Già in portafoglio e vicino alla banda superiore. L'RSI a 68.9 non ha ancora superato la soglia critica di 72 per giustificare una vendita."
-  },
-  {
-    "Data/Ora": "30/12 08:02:24",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 45760.5,
-    "Sicurezza": "75%",
-    "Spiegazione": "Posizione già in portafoglio. Il trend rimane positivo sopra la SMA 20 con RSI a 60, senza segnali di inversione o ipercomprato."
   }
 ]
