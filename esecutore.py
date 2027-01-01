@@ -3,6 +3,7 @@ import os
 import time
 import ccxt
 import config
+import protezioni
 
 FILE_COOLDOWN = "cooldown_ordini.json"
 SECONDI_COOLDOWN = 1800  # 30 minuti di blocco sullo stesso asset dopo un acquisto
@@ -89,6 +90,11 @@ def esegui_piano_completo(piano: dict) -> list[str]:
     except Exception as e:
         return [f"⚠️ Impossibile verificare il patrimonio totale: {e}"]
 
+    # --- PUNTO 4: FILTRO REGIME DI MERCATO (BTC 4H) ---
+    in_crollo, var_btc_4h = protezioni.btc_in_crollo(soglia_pct=-3.0)
+    if in_crollo:
+        riepilogo.append(f"🛡️ MODALITÀ DIFENSIVA: BTC {var_btc_4h:+.2f}% in 4h — nuovi acquisti altcoin sospesi.")
+
     for op in azioni_attive:
         simbolo = op["simbolo"]
         azione = op["azione"]
@@ -102,6 +108,11 @@ def esegui_piano_completo(piano: dict) -> list[str]:
             asset_totali = float(saldo['total'].get(asset_base, 0.0) or 0.0)
 
             if azione == "COMPRA":
+                # Blocco acquisti altcoin se BTC è in forte calo nelle ultime 4 ore
+                if in_crollo and asset_base != "BTC":
+                    riepilogo.append(f"🛡️ {asset_base}: Acquisto bloccato per crollo BTC ({var_btc_4h:+.2f}% in 4h).")
+                    continue
+
                 ordini_aperti = exchange.fetch_open_orders(simbolo)
                 if len(ordini_aperti) > 0:
                     riepilogo.append(f"⏳ {asset_base}: Posizione già protetta con ordine attivo su Kraken.")
@@ -115,7 +126,7 @@ def esegui_piano_completo(piano: dict) -> list[str]:
                     riepilogo.append(f"⏱️ {asset_base}: In pausa di sicurezza post-acquisto (cooldown 30 min).")
                     continue
 
-                budget = min(eur_disponibili, config.CAPITALE_OPERATIVO_EUR * getattr(config, "QUOTA_PER_OPERAZIONE", 0.50))
+                budget = min(eur_disponibili, config.CAPITALE_OPERATIVO_EUR * getattr(config, "QUOTA_PER_OPERAZIONE", 0.25))
                 if budget < 5:
                     riepilogo.append(f"⚠️ {asset_base}: Liquidità EUR insufficiente (€{eur_disponibili:.2f}) per un nuovo acquisto.")
                     continue
@@ -125,6 +136,9 @@ def esegui_piano_completo(piano: dict) -> list[str]:
                 _registra_cooldown(simbolo)
 
                 sl = float(exchange.price_to_precision(simbolo, op["stop_loss"]))
+                # Registra la posizione per il Trailing Stop dinamico
+                protezioni.registra_ingresso(simbolo, prezzo, sl)
+
                 try:
                     exchange.create_order(simbolo, 'stop-loss', 'sell', qta, None, {'stopPrice': sl})
                     riepilogo.append(f"✅ COMPRATO {asset_base} (~€{budget:.2f}) con Stop-Loss attivo a €{sl}.")
@@ -144,6 +158,8 @@ def esegui_piano_completo(piano: dict) -> list[str]:
 
                 qta = float(exchange.amount_to_precision(simbolo, asset_liberi))
                 exchange.create_market_sell_order(simbolo, qta)
+                # Rimuove la posizione dal registro del Trailing Stop
+                protezioni.rimuovi_posizione(simbolo)
                 riepilogo.append(f"💰 VENDUTO {asset_base} (~€{qta * prezzo:.2f}) per incassare il risultato.")
 
         except Exception as e:
