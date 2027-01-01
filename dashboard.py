@@ -157,7 +157,6 @@ def carica_json(percorso):
 
 
 st.title("💎 WealthAI • Monitor Cloud Kraken")
-st.caption("Il bot gira automaticamente su GitHub Actions ogni 15 minuti (a PC spento).")
 
 if st.button("🔄 Aggiorna Dati Ora"):
     st.rerun()
@@ -253,7 +252,7 @@ with k3:
     <div class="kpi-card">
         <div class="kpi-label">Ultimo Ciclo Cloud</div>
         <div class="kpi-value">{ultimo_controllo}</div>
-        <div class="kpi-sub">GitHub Actions ogni 15 min</div>
+        <div class="kpi-sub">Monitoraggio automatico H24</div>
     </div>
     """, unsafe_allow_html=True)
 
@@ -323,6 +322,16 @@ with tab_pnl:
         )
         st.plotly_chart(fig_pnl, use_container_width=True)
 
+        csv_pnl = df_p.drop(columns=["dt"], errors="ignore").to_csv(
+            index=False, sep=";", decimal=","
+        ).encode("utf-8-sig")
+        st.download_button(
+            label="📥 Scarica dati grafico (Excel / CSV)",
+            data=csv_pnl,
+            file_name="andamento_portafoglio_wealthai.csv",
+            mime="text/csv",
+        )
+
         st.caption(f"Riferimento capitale iniziale: €{tesoriere.CAPITALE_RIFERIMENTO_EUR:.2f} • Confronto BTC su {tesoriere.BTC_BENCHMARK_QTY} BTC.")
 
 with tab_pf:
@@ -346,6 +355,16 @@ with tab_graf:
         paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)"
     )
     st.plotly_chart(fig, use_container_width=True)
+
+    csv_graf = df_g[["Ora", "open", "high", "low", "close", "volume"]].to_csv(
+        index=False, sep=";", decimal=","
+    ).encode("utf-8-sig")
+    st.download_button(
+        label=f"📥 Scarica storico {scelta} (Excel / CSV)",
+        data=csv_graf,
+        file_name=f"storico_{scelta.replace('/', '_')}.csv",
+        mime="text/csv",
+    )
 
 with tab_log:
     if storico:
