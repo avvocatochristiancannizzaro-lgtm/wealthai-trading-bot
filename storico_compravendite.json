@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "01/01 18:02:13",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7133,
+    "Sicurezza": "70%",
+    "Spiegazione": "Asset già in portafoglio con struttura rialzista intatta. L'indicatore RSI non mostra ipercomprato, posizione mantenuta."
+  },
+  {
+    "Data/Ora": "01/01 18:02:13",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 57.82,
+    "Sicurezza": "55%",
+    "Spiegazione": "Sebbene sopra la media mobile, la candela oraria è debole e non conferma un breakout con variazione superiore allo 0.3%."
+  },
+  {
+    "Data/Ora": "01/01 18:02:13",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1537.68,
+    "Sicurezza": "70%",
+    "Spiegazione": "Asset già in portafoglio con andamento stabile sopra la SMA 20. Nessun segnale di eccesso RSI per giustificare una vendita."
+  },
+  {
+    "Data/Ora": "01/01 18:02:13",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46684.4,
+    "Sicurezza": "60%",
+    "Spiegazione": "Prezzo al di sotto della media mobile a 20 periodi e RSI neutro. Assenza di segnali direzionali o ipervenduto."
+  },
+  {
     "Data/Ora": "01/01 17:02:04",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 46865.2,
     "Sicurezza": "68%",
     "Spiegazione": "L'asset e' in portafoglio e mantiene forza sopra la SMA 20. Con RSI sotto 72 si mantiene la posizione senza intervenire."
-  },
-  {
-    "Data/Ora": "30/12 22:02:26",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7048,
-    "Sicurezza": "70%",
-    "Spiegazione": "Oscillazione laterale priva di direzionalita chiara. Nessun segnale di vendita scattato, si attende l'evoluzione del trend."
-  },
-  {
-    "Data/Ora": "30/12 22:02:26",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 55.73,
-    "Sicurezza": "65%",
-    "Spiegazione": "Asset in portafoglio con lieve flessione sotto la SMA 20, ma ancora ben distante dalla banda inferiore; si mantiene la posizione."
-  },
-  {
-    "Data/Ora": "30/12 22:02:26",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1479.5,
-    "Sicurezza": "70%",
-    "Spiegazione": "Manca l'impulso rialzista minimo sulla candela oraria (+0.04% vs soglia +0.30%) per convalidare un segnale affidabile di acquisto."
-  },
-  {
-    "Data/Ora": "30/12 22:02:26",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46056.8,
-    "Sicurezza": "75%",
-    "Spiegazione": "Posizione gia in portafoglio; il prezzo scambia sopra la SMA a 20 periodi senza segnali di ipercomprato o debolezza critica."
   }
 ]
