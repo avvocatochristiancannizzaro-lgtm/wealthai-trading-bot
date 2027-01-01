@@ -33,25 +33,28 @@ class WealthComplicationService : ComplicationDataSourceService() {
             return
         }
 
-        val (totalStr, pnlStr) = fetchPublicPortfolio()
+        // Esegue la chiamata di rete in background per evitare NetworkOnMainThreadException
+        Thread {
+            val (totalStr, pnlStr) = fetchPublicPortfolio()
 
-        val launchIntent = Intent(this, MainActivity::class.java)
-        val pendingIntent = PendingIntent.getActivity(
-            this,
-            0,
-            launchIntent,
-            PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
-        )
+            val launchIntent = Intent(this, MainActivity::class.java)
+            val pendingIntent = PendingIntent.getActivity(
+                this,
+                0,
+                launchIntent,
+                PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
+            )
 
-        val data = ShortTextComplicationData.Builder(
-            text = PlainComplicationText.Builder(totalStr).build(),
-            contentDescription = PlainComplicationText.Builder("WealthAI: $totalStr ($pnlStr)").build()
-        )
-            .setTitle(PlainComplicationText.Builder(pnlStr).build())
-            .setTapAction(pendingIntent)
-            .build()
+            val data = ShortTextComplicationData.Builder(
+                text = PlainComplicationText.Builder(totalStr).build(),
+                contentDescription = PlainComplicationText.Builder("WealthAI: $totalStr ($pnlStr)").build()
+            )
+                .setTitle(PlainComplicationText.Builder(pnlStr).build())
+                .setTapAction(pendingIntent)
+                .build()
 
-        listener.onComplicationData(data)
+            listener.onComplicationData(data)
+        }.start()
     }
 
     private fun fetchPublicPortfolio(): Pair<String, String> {
