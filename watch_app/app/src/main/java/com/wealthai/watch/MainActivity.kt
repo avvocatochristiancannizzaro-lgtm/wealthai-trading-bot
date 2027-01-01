@@ -102,11 +102,11 @@ private fun WealthAiWatchApp() {
     }
 
     val bgBrush = Brush.verticalGradient(
-        colors = listOf(Color(0xFF101B33), Color(0xFF070B14))
+        colors = listOf(Color(0xFF0D1528), Color(0xFF05080F))
     )
     val cardBg = Color(0xFF0F172A)
-    val border = Color(0x3894A3B8)
-    val accent = Color(0xFF2563EB)
+    val border = Color(0x3338BDF8)
+    val accent = Color(0xFF0EA5E9)
 
     Box(
         modifier = Modifier
@@ -120,30 +120,30 @@ private fun WealthAiWatchApp() {
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.spacedBy(8.dp)
         ) {
-            // --- CARD RIEPILOGO PATRIMONIO (NIENTE SOVRAPPOSIZIONI) ---
+            // --- HERO CARD PATRIMONIO ---
             item {
                 val pnlPositive = state.pnlEur >= 0.0
-                val pnlColor = if (pnlPositive) Color(0xFF4ADE80) else Color(0xFFF87171)
-                val pillBg = if (pnlPositive) Color(0x2E22C55E) else Color(0x2EEF4444)
+                val pnlColor = if (pnlPositive) Color(0xFF34D399) else Color(0xFFF87171)
+                val pillBg = if (pnlPositive) Color(0x2E10B981) else Color(0x2EEF4444)
 
                 Column(
                     modifier = Modifier
                         .fillMaxWidth()
-                        .clip(RoundedCornerShape(18.dp))
+                        .clip(RoundedCornerShape(20.dp))
                         .background(
                             Brush.linearGradient(
-                                colors = listOf(Color(0xFF172554), Color(0xFF0F172A))
+                                colors = listOf(Color(0xFF172554), Color(0xFF0B1120))
                             )
                         )
-                        .border(1.dp, Color(0x5538BDF8), RoundedCornerShape(18.dp))
-                        .padding(horizontal = 12.dp, vertical = 10.dp),
+                        .border(1.dp, Color(0x6638BDF8), RoundedCornerShape(20.dp))
+                        .padding(horizontal = 12.dp, vertical = 11.dp),
                     horizontalAlignment = Alignment.CenterHorizontally,
                     verticalArrangement = Arrangement.spacedBy(3.dp)
                 ) {
                     Text(
-                        text = "WEALTHAI",
-                        color = Color(0xFF38BDF8),
-                        fontSize = 10.sp,
+                        text = "● WEALTHAI LIVE",
+                        color = Color(0xFF34D399),
+                        fontSize = 9.sp,
                         fontWeight = FontWeight.Bold,
                         letterSpacing = 1.sp,
                         maxLines = 1
@@ -151,7 +151,7 @@ private fun WealthAiWatchApp() {
                     Text(
                         text = String.format(Locale.ITALY, "€%.2f", state.totalEur),
                         color = Color.White,
-                        fontSize = 20.sp,
+                        fontSize = 22.sp,
                         fontWeight = FontWeight.ExtraBold,
                         maxLines = 1,
                         overflow = TextOverflow.Ellipsis
@@ -163,10 +163,15 @@ private fun WealthAiWatchApp() {
                             .padding(horizontal = 8.dp, vertical = 2.dp)
                     ) {
                         Text(
-                            text = String.format(Locale.ITALY, "P&L %+.2f€ (%+.1f%%)", state.pnlEur, state.pnlPct),
+                            text = String.format(
+                                Locale.ITALY,
+                                "P&L %+.2f€ (%+.1f%%)",
+                                state.pnlEur,
+                                state.pnlPct
+                            ),
                             color = pnlColor,
                             fontSize = 10.sp,
-                            fontWeight = FontWeight.SemiBold,
+                            fontWeight = FontWeight.Bold,
                             maxLines = 1
                         )
                     }
@@ -223,7 +228,18 @@ private fun WealthAiWatchApp() {
                 }
             }
 
-            // --- GRIGLIA 2x2 MERCATI ---
+            // --- TITOLO MERCATI ---
+            item {
+                Text(
+                    text = "Mercati (${state.tickers.size})",
+                    color = Color(0xFF38BDF8),
+                    fontSize = 11.sp,
+                    fontWeight = FontWeight.Bold,
+                    maxLines = 1
+                )
+            }
+
+            // --- GRIGLIA 2x2 PER TUTTE LE 8 CRIPTO ---
             val rows = state.tickers.chunked(2)
             items(rows) { pair ->
                 Row(
@@ -232,7 +248,7 @@ private fun WealthAiWatchApp() {
                 ) {
                     pair.forEach { ticker ->
                         val isUp = ticker.changePct >= 0.0
-                        val changeColor = if (isUp) Color(0xFF4ADE80) else Color(0xFFF87171)
+                        val changeColor = if (isUp) Color(0xFF34D399) else Color(0xFFF87171)
                         val priceStr = if (ticker.priceEur >= 10.0) {
                             String.format(Locale.ITALY, "€%.2f", ticker.priceEur)
                         } else {
@@ -242,9 +258,9 @@ private fun WealthAiWatchApp() {
                         Column(
                             modifier = Modifier
                                 .weight(1f)
-                                .clip(RoundedCornerShape(13.dp))
+                                .clip(RoundedCornerShape(14.dp))
                                 .background(cardBg)
-                                .border(1.dp, border, RoundedCornerShape(13.dp))
+                                .border(1.dp, border, RoundedCornerShape(14.dp))
                                 .padding(8.dp),
                             verticalArrangement = Arrangement.spacedBy(2.dp)
                         ) {
@@ -278,6 +294,9 @@ private fun WealthAiWatchApp() {
                             )
                         }
                     }
+                    if (pair.size == 1) {
+                        Spacer(modifier = Modifier.weight(1f))
+                    }
                 }
             }
 
@@ -308,7 +327,7 @@ private fun WealthAiWatchApp() {
                             .fillMaxWidth()
                             .clip(RoundedCornerShape(12.dp))
                             .background(cardBg)
-                            .border(1.dp, border, RoundedCornerShape(12.dp))
+                            .border(1.dp, Color(0x3394A3B8), RoundedCornerShape(12.dp))
                             .padding(horizontal = 10.dp, vertical = 7.dp),
                         horizontalArrangement = Arrangement.SpaceBetween,
                         verticalAlignment = Alignment.CenterVertically
@@ -330,7 +349,7 @@ private fun WealthAiWatchApp() {
                         }
                         Text(
                             text = String.format(Locale.ITALY, "€%.2f", item.valueEur),
-                            color = Color(0xFF4ADE80),
+                            color = Color(0xFF34D399),
                             fontSize = 11.sp,
                             fontWeight = FontWeight.Bold,
                             maxLines = 1
@@ -364,29 +383,28 @@ private fun WealthAiWatchApp() {
 
 private suspend fun loadWatchSnapshot(): WatchSnapshot = withContext(Dispatchers.IO) {
     val pairs = listOf(
-        "BTC" to "XXBTZEUR",
-        "ETH" to "XETHZEUR",
-        "SOL" to "SOLEUR",
-        "XRP" to "XXRPZEUR"
+        Triple("BTC", "XXBTZEUR", "BTCEUR"),
+        Triple("ETH", "XETHZEUR", "ETHEUR"),
+        Triple("SOL", "SOLEUR", "SOLEUR"),
+        Triple("XRP", "XXRPZEUR", "XRPEUR"),
+        Triple("ADA", "ADAEUR", "ADAEUR"),
+        Triple("LINK", "LINKEUR", "LINKEUR"),
+        Triple("DOT", "DOTEUR", "DOTEUR"),
+        Triple("AVAX", "AVAXEUR", "AVAXEUR")
     )
     val tickers = mutableListOf<WatchTicker>()
     val priceMap = mutableMapOf<String, Double>()
     var errorMsg: String? = null
 
     try {
-        val url = "https://api.kraken.com/0/public/Ticker?pair=BTCEUR,ETHEUR,SOLEUR,XRPEUR"
+        val url =
+            "https://api.kraken.com/0/public/Ticker?pair=BTCEUR,ETHEUR,SOLEUR,XRPEUR,ADAEUR,LINKEUR,DOTEUR,AVAXEUR"
         val jsonText = URL(url).readText()
         val root = JSONObject(jsonText)
         val result = root.optJSONObject("result")
 
         if (result != null) {
-            for ((label, krakenKey) in pairs) {
-                val altKey = when (label) {
-                    "BTC" -> "BTCEUR"
-                    "ETH" -> "ETHEUR"
-                    "XRP" -> "XRPEUR"
-                    else -> "SOLEUR"
-                }
+            for ((label, krakenKey, altKey) in pairs) {
                 val obj = result.optJSONObject(krakenKey) ?: result.optJSONObject(altKey)
                 if (obj != null) {
                     val last = obj.optJSONArray("c")?.optString(0)?.toDoubleOrNull() ?: 0.0
