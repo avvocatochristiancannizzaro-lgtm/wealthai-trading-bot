@@ -45,6 +45,7 @@ class OperazioneSingola(BaseModel):
     prezzo_attuale: float = Field(description="Prezzo attuale di riferimento in EUR")
     stop_loss: float = Field(description="Prezzo di uscita di sicurezza (2.0%-2.5% sotto il prezzo)")
     take_profit: float = Field(description="Prezzo obiettivo di guadagno (3.5%-4.5% sopra il prezzo)")
+    atr_pct: float = Field(description="Volatilità ATR(14) in percentuale sul prezzo attuale")
     fiducia: int = Field(description="Livello di sicurezza da 1 a 100")
     spiegazione_semplice: str = Field(description="Spiegazione chiara in italiano semplice (max 2 righe)")
 
@@ -63,11 +64,25 @@ def scarica_dati(simbolo: str, timeframe: str = None, limite: int = 100) -> pd.D
 
     df['RSI_14'] = ta.rsi(df['close'], length=14)
     df['SMA_20'] = ta.sma(df['close'], length=20)
+    df['EMA_50'] = ta.ema(df['close'], length=50)
+    df['ATR_14'] = ta.atr(df['high'], df['low'], df['close'], length=14)
     bb = ta.bbands(df['close'], length=20, std=2)
     if bb is not None and not bb.empty:
         df = pd.concat([df, bb], axis=1)
 
     return df
+
+
+def ottieni_trend_4h(simbolo: str) -> str:
+    """Ritorna il trend di fondo su 4h confrontando il prezzo con la EMA 50."""
+    try:
+        df4 = scarica_dati(simbolo, timeframe="4h", limite=60)
+        ultimo = df4.iloc[-1]
+        prezzo = float(ultimo['close'])
+        ema50 = float(ultimo['EMA_50']) if pd.notna(ultimo['EMA_50']) else prezzo
+        return "RIALZISTA" if prezzo >= ema50 else "RIBASSISTA"
+    except Exception:
+        return "NEUTRO"
 
 
 def _estrai_bollinger(df: pd.DataFrame, riga: pd.Series) -> tuple[float, float]:
@@ -137,12 +152,15 @@ def analizza_tutto_e_decidi(
             rsi = float(ultimo['RSI_14']) if pd.notna(ultimo['RSI_14']) else 50.0
             sma = float(ultimo['SMA_20']) if pd.notna(ultimo['SMA_20']) else float(ultimo['close'])
             prezzo = float(ultimo['close'])
+            atr = float(ultimo['ATR_14']) if pd.notna(ultimo['ATR_14']) else prezzo * 0.015
+            atr_pct = (atr / prezzo) * 100
+            trend_4h = ottieni_trend_4h(simbolo)
             var_candela = ((prezzo - float(precedente['close'])) / float(precedente['close'])) * 100
             dist_sma = ((prezzo - sma) / sma) * 100
 
             dettagli_mercato.append(
-                f"Asset: {simbolo} | Prezzo: {prezzo:.4f} EUR (Var candela: {var_candela:+.2f}%) | "
-                f"RSI(14): {rsi:.2f} | SMA(20): {sma:.4f} (Dist: {dist_sma:+.2f}%) | "
+                f"Asset: {simbolo} | Trend 4h(EMA50): {trend_4h} | Prezzo: {prezzo:.4f} EUR (Var: {var_candela:+.2f}%) | "
+                f"RSI(14): {rsi:.2f} | ATR(14): {atr_pct:.2f}% | SMA(20): {sma:.4f} (Dist: {dist_sma:+.2f}%) | "
                 f"BB_Inf: {bbl:.4f} | BB_Sup: {bbu:.4f}"
             )
         except Exception as e:
@@ -151,21 +169,21 @@ def analizza_tutto_e_decidi(
     controlla_e_registra_quota_ai()
 
     prompt = f"""
-    Sei un gestore quantitativo estremamente disciplinato (Timeframe {tf}, mercato spot EUR su Kraken).
-    La tua PRIORITÀ ASSOLUTA è PROTEGGERE IL CAPITALE ed evitare perdite dovute a commissioni,
-    spread e falsi segnali. Fare poche operazioni di alta qualità è molto meglio che operare spesso.
+    Sei un gestore quantitativo esperto Multi-Timeframe (direzione 4h + ingresso {tf}, mercato spot EUR su Kraken).
+    La tua PRIORITÀ ASSOLUTA è PROTEGGERE IL CAPITALE ed evitare falsi segnali contro-trend.
 
     Portafoglio attuale: {json.dumps(portafoglio_attuale, ensure_ascii=False)}
 
     Regole operative rigorose:
-    1. L'azione di DEFAULT è 'ATTENDI'. Se il mercato è laterale o ambiguo, NON operare.
-    2. Scegli 'COMPRA' SOLO se la moneta NON è già in portafoglio E rispetta una di queste condizioni forti:
-       - Ipervenduto con tenuta: RSI < 32, prezzo vicino o sotto BB_Inf, ma la candela attuale NON è in crollo (variazione >= 0%).
-       - Rottura confermata: prezzo sopra SMA_20 con RSI tra 50 e 60 e candela positiva chiara (variazione > +0.3%).
-       Non assegnare 'COMPRA' se la tua fiducia è inferiore a 75.
-    3. Scegli 'VENDI' se la moneta è già in portafoglio E mostra chiaro ipercomprato (RSI > 72) oppure forte inversione ribassista sotto BB_Inf/SMA_20 (non vendere per piccole oscillazioni).
-    4. Imposta sempre stop_loss tra 2.0% e 2.5% sotto il prezzo attuale (per evitare falsi stop dovuti al rumore) e take_profit tra 3.5% e 4.5% sopra il prezzo attuale (per coprire abbondantemente le commissioni Kraken).
-    5. Scrivi spiegazioni chiare in italiano semplice (massimo 2 righe).
+    1. L'azione di DEFAULT è 'ATTENDI'.
+    2. FILTRO MULTI-TIMEFRAME: Se Trend 4h è 'RIBASSISTA', NON scegliere 'COMPRA' su rotture minori; accetta un 'COMPRA' SOLO se c'è ipervenduto estremo (RSI < 28) con tenuta.
+    3. Se Trend 4h è 'RIALZISTA' (o 'NEUTRO') e la moneta NON è in portafoglio, scegli 'COMPRA' SOLO con:
+       - Ipervenduto con tenuta: RSI < 32, prezzo vicino/sotto BB_Inf, candela attuale >= 0%.
+       - Rottura confermata: prezzo sopra SMA_20, RSI tra 50 e 60, variazione > +0.3%.
+       Non assegnare 'COMPRA' se fiducia < 75.
+    4. Scegli 'VENDI' se la moneta è in portafoglio E mostra chiaro ipercomprato (RSI > 72) oppure forte inversione ribassista sotto BB_Inf/SMA_20.
+    5. Imposta stop_loss tra 2.0% e 2.5% sotto (o ~1.5x ATR) e take_profit tra 3.5% e 4.5% sopra. Riporta il valore numerico di atr_pct.
+    6. Scrivi spiegazioni chiare in italiano semplice (max 2 righe).
 
     Dati tecnici rilevati:
     {chr(10).join(dettagli_mercato)}
@@ -186,26 +204,21 @@ def analizza_tutto_e_decidi(
 
 def chiedi_all_assistente(domanda: str, contesto_mercato: str, monete_possedute: list) -> str:
     controlla_e_registra_quota_ai()
-
     prompt = f"""
     Sei l'assistente finanziario personale dell'utente dentro la sua dashboard crypto (exchange Kraken, valuta EUR).
     Rispondi in italiano chiaro, amichevole e sintetico (massimo 5-6 righe), basandoti sui dati reali forniti.
     Ricorda sempre la prudenza e non promettere mai guadagni garantiti.
 
-    Situazione attuale delle criptovalute principali:
+    Situazione attuale:
     {contesto_mercato}
 
-    Monete attualmente possedute nel portafoglio Kraken dell'utente:
+    Monete possedute:
     {json.dumps(monete_possedute, ensure_ascii=False)}
 
-    Domanda dell'utente:
+    Domanda:
     {domanda}
     """
-
-    risposta = client.models.generate_content(
-        model='gemini-3.8-flash',
-        contents=prompt,
-    )
+    risposta = client.models.generate_content(model='gemini-3.8-flash', contents=prompt)
     return risposta.text.strip()
 
 
