@@ -2617,5 +2617,14 @@
     "pnl_eur": -16.43,
     "pnl_pct": -17.75,
     "benchmark_btc_eur": 93.17
+  },
+  {
+    "timestamp": "2027-01-01 00:02:21",
+    "eur_liquidi": 56.56,
+    "valore_crypto": 19.58,
+    "patrimonio_totale": 76.14,
+    "pnl_eur": -16.43,
+    "pnl_pct": -17.75,
+    "benchmark_btc_eur": 93.23
   }
 ]
