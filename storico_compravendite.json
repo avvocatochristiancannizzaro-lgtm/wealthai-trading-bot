@@ -1,5 +1,37 @@
 [
   {
+    "Data/Ora": "01/01 10:02:24",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.7092,
+    "Sicurezza": "70%",
+    "Spiegazione": "Asset in portafoglio con RSI neutrale e tenuta sopra la SMA 20; non ci sono motivi per vendere."
+  },
+  {
+    "Data/Ora": "01/01 10:02:24",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 57.63,
+    "Sicurezza": "55%",
+    "Spiegazione": "Sebbene sopra la media mobile, la variazione oraria è contenuta e il prezzo tocca la banda superiore."
+  },
+  {
+    "Data/Ora": "01/01 10:02:24",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1529.3,
+    "Sicurezza": "55%",
+    "Spiegazione": "Prezzo a ridosso della banda di Bollinger superiore con debole spinta; rischio falso segnale elevato."
+  },
+  {
+    "Data/Ora": "01/01 10:02:24",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 46996.9,
+    "Sicurezza": "60%",
+    "Spiegazione": "Prezzo sopra SMA 20 ma la candela oraria manca della spinta necessaria (>+0.3%) per confermare l'ingresso."
+  },
+  {
     "Data/Ora": "01/01 09:02:19",
     "Moneta": "XRP",
     "Azione": "ATTENDI",
@@ -1566,37 +1598,5 @@
     "Prezzo (€)": 45854.7,
     "Sicurezza": "80%",
     "Spiegazione": "Già in portafoglio; il prezzo tiene sopra la media mobile a 20 periodi e non vi sono segnali di ipercomprato o panico."
-  },
-  {
-    "Data/Ora": "30/12 15:02:16",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7115,
-    "Sicurezza": "70%",
-    "Spiegazione": "Asset in portafoglio con oscillatori bilanciati e tenuta della SMA 20; non ci sono le condizioni di ipercomprato per uscire."
-  },
-  {
-    "Data/Ora": "30/12 15:02:16",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 56.94,
-    "Sicurezza": "70%",
-    "Spiegazione": "Già in portafoglio con andamento regolare sopra la media a 20 periodi. Manteniamo la posizione senza forzare vendite premature."
-  },
-  {
-    "Data/Ora": "30/12 15:02:16",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1492.29,
-    "Sicurezza": "80%",
-    "Spiegazione": "Asset non in portafoglio: l'RSI a 69.78 è troppo alto per un nuovo acquisto disciplinato e la candela oraria non mostra spinta."
-  },
-  {
-    "Data/Ora": "30/12 15:02:16",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46211.0,
-    "Sicurezza": "70%",
-    "Spiegazione": "Posizione già in portafoglio con prezzo solido sopra la SMA 20 e RSI a 65.63; nessun segnale di vendita estremo rilevato."
   }
 ]
