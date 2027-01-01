@@ -1,0 +1,39 @@
+name: WealthAI Report Giornaliero AI
+
+on:
+  schedule:
+    - cron: '0 20 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  genera-report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Installa librerie
+        run: pip install google-genai python-dotenv
+
+      - name: Genera report analisi AI
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python -u revisore_ai.py
+
+      - name: Salva report nel repository
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add report_analisi_ai.json
+          if ! git diff --quiet || ! git diff --staged --quiet; then
+            git commit -m "Aggiornamento report giornaliero AI"
+            git push origin main
+          fi
