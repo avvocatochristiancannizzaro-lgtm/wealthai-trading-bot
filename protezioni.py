@@ -20,12 +20,7 @@ def _salva_stato(stato: dict):
         json.dump(stato, f, indent=2)
 
 
-# --- PUNTO 4: FILTRO REGIME DI MERCATO (BTC 4H) ---
 def btc_in_crollo(soglia_pct: float = -3.0) -> tuple[bool, float]:
-    """
-    Ritorna (True, var_pct) se BTC/EUR ha perso più di `soglia_pct` nelle ultime 4 ore.
-    In quel caso blocca nuovi acquisti sulle altcoin.
-    """
     try:
         ex = ccxt.kraken({"enableRateLimit": True})
         ohlcv = ex.fetch_ohlcv("BTC/EUR", timeframe="1h", limit=5)
@@ -39,36 +34,45 @@ def btc_in_crollo(soglia_pct: float = -3.0) -> tuple[bool, float]:
         return False, 0.0
 
 
-# --- PUNTO 3: TRAILING STOP DINAMICO ---
 def registra_ingresso(simbolo: str, prezzo_ingresso: float, stop_loss_iniziale: float):
     stato = _carica_stato()
     stato[simbolo] = {
         "ingresso": float(prezzo_ingresso),
         "massimo": float(prezzo_ingresso),
         "stop_loss": float(stop_loss_iniziale),
+        "parziale_eseguito": False,
     }
     _salva_stato(stato)
 
 
+def segna_scale_out_eseguito(simbolo: str):
+    stato = _carica_stato()
+    if simbolo in stato:
+        stato[simbolo]["parziale_eseguito"] = True
+        # Porta lo Stop-Loss almeno a +0.6% (in pari al netto delle fee Kraken)
+        ingresso = float(stato[simbolo]["ingresso"])
+        stato[simbolo]["stop_loss"] = round(max(float(stato[simbolo]["stop_loss"]), ingresso * 1.006), 6)
+        _salva_stato(stato)
+
+
+def deve_fare_scale_out(simbolo: str, prezzo_attuale: float, soglia_pct: float = 2.5) -> bool:
+    stato = _carica_stato()
+    pos = stato.get(simbolo)
+    if not pos or pos.get("parziale_eseguito", False):
+        return False
+    ingresso = float(pos["ingresso"])
+    guadagno_pct = ((float(prezzo_attuale) - ingresso) / ingresso) * 100
+    return guadagno_pct >= soglia_pct
+
+
 def rimuovi_posizione(simbolo: str):
     stato = _carica_stato()
-    if simbolo in simbolo_in(stato):
+    if simbolo in stato:
         stato.pop(simbolo, None)
         _salva_stato(stato)
 
 
-def simbolo_in(stato: dict):
-    return stato.keys()
-
-
 def aggiorna_e_controlla_trailing_stop(simbolo: str, prezzo_attuale: float) -> tuple[bool, float]:
-    """
-    Aggiorna il massimo toccato e alza lo Stop-Loss a gradini:
-      - Se guadagno >= +2.0% -> SL almeno a +0.6% (copre ampiamente le fee Kraken)
-      - Se guadagno >= +4.0% -> SL almeno a +2.0%
-      - Oltre +4.0%          -> SL al 2.0% sotto il massimo toccato
-    Ritorna (True, sl_attivo) se il prezzo ha toccato lo Stop-Loss e va venduto.
-    """
     stato = _carica_stato()
     if simbolo not in stato:
         return False, 0.0
@@ -77,7 +81,6 @@ def aggiorna_e_controlla_trailing_stop(simbolo: str, prezzo_attuale: float) -> t
     ingresso = float(pos["ingresso"])
     massimo = max(float(pos["massimo"]), float(prezzo_attuale))
     sl_attivo = float(pos["stop_loss"])
-
     guadagno_max_pct = ((massimo - ingresso) / ingresso) * 100
 
     if guadagno_max_pct >= 4.0:
@@ -95,5 +98,4 @@ def aggiorna_e_controlla_trailing_stop(simbolo: str, prezzo_attuale: float) -> t
     stato[simbolo] = pos
     _salva_stato(stato)
 
-    scattato = float(prezzo_attuale) <= sl_attivo
-    return scattato, sl_attivo
+    return float(prezzo_attuale) <= sl_attivo, sl_attivo
