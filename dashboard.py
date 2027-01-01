@@ -12,6 +12,7 @@ import config
 
 FILE_STORICO_ORDINI = "storico_compravendite.json"
 FILE_STORICO_PATRIMONIO = "storico_patrimonio.json"
+FILE_REPORT_AI = "report_analisi_ai.json"
 
 st.set_page_config(
     page_title="WealthAI • Dashboard Kraken",
@@ -476,7 +477,7 @@ with tab_pnl:
             name="Bot (€)",
             mode="lines",
             line=dict(color="#38bdf8", width=3, shape="spline"),
-            fill="tonexty" if False else "none",
+            fill="none",
             hovertemplate="<b>€%{y:,.2f}</b><br>%{x|%d/%m %H:%M}<extra>Bot</extra>"
         ))
         if "benchmark_btc_eur" in df_p.columns and df_p["benchmark_btc_eur"].max() > 0:
@@ -597,6 +598,13 @@ with tab_pf:
         st.info("Nessuna criptovaluta rilevata in portafoglio.")
 
 with tab_log:
+    if os.path.exists(FILE_REPORT_AI):
+        rep = carica_json(FILE_REPORT_AI)
+        if isinstance(rep, dict) and rep.get("testo_analisi"):
+            st.markdown(f"### 🧠 Ultima Analisi Automatica ({rep.get('data', '')})")
+            st.info(rep["testo_analisi"])
+            st.divider()
+
     if storico:
         st.dataframe(pd.DataFrame(storico), use_container_width=True, hide_index=True)
     else:
