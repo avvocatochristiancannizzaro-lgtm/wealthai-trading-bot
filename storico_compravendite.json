@@ -1,5 +1,69 @@
 [
   {
+    "Data/Ora": "02/01 00:03:57",
+    "Moneta": "AVAX",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 5.132,
+    "Sicurezza": "90%",
+    "Spiegazione": "Quadro tecnico 4h negativo e assenza di divergenze rialziste affidabili. Si mantiene la liquidita."
+  },
+  {
+    "Data/Ora": "02/01 00:03:57",
+    "Moneta": "DOT",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.484,
+    "Sicurezza": "85%",
+    "Spiegazione": "Nonostante la tenuta momentanea a quota zero, il trend 4h sfavorevole impone di non entrare."
+  },
+  {
+    "Data/Ora": "02/01 00:03:57",
+    "Moneta": "LINK",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 6.826,
+    "Sicurezza": "90%",
+    "Spiegazione": "Trend superiore ribassista e debolezza sotto la media a 20 periodi. Si attende fuori dal mercato."
+  },
+  {
+    "Data/Ora": "02/01 00:03:57",
+    "Moneta": "ADA",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.1159,
+    "Sicurezza": "90%",
+    "Spiegazione": "Forte impostazione ribassista su 4h e nessun pattern di inversione confermato. Nessuna operativita."
+  },
+  {
+    "Data/Ora": "02/01 00:03:57",
+    "Moneta": "XRP",
+    "Azione": "VENDI",
+    "Prezzo (€)": 0.6918,
+    "Sicurezza": "80%",
+    "Spiegazione": "Cedimento sotto la SMA 20 e supporto BB inferiore con trend 4h negativo. Uscita dalla posizione a protezione del capitale."
+  },
+  {
+    "Data/Ora": "02/01 00:03:57",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 55.55,
+    "Sicurezza": "90%",
+    "Spiegazione": "Trend 4h ribassista e assenza di condizioni di ingresso valide. Si rimane flat in attesa di segnali chiari."
+  },
+  {
+    "Data/Ora": "02/01 00:03:57",
+    "Moneta": "ETH",
+    "Azione": "VENDI",
+    "Prezzo (€)": 1467.22,
+    "Sicurezza": "85%",
+    "Spiegazione": "Asset in portafoglio con trend 4h ribassista e violazione di BB_Inf e SMA 20. Chiusura cautelativa per limitare le perdite."
+  },
+  {
+    "Data/Ora": "02/01 00:03:57",
+    "Moneta": "BTC",
+    "Azione": "VENDI",
+    "Prezzo (€)": 44900.6,
+    "Sicurezza": "85%",
+    "Spiegazione": "Trend 4h ribassista con rottura confermata sotto BB inferiore e SMA 20. Si liquida la posizione per salvaguardare il capitale."
+  },
+  {
     "Data/Ora": "01/01 23:02:58",
     "Moneta": "AVAX",
     "Azione": "ATTENDI",
@@ -1534,69 +1598,5 @@
     "Prezzo (€)": 47928.6,
     "Sicurezza": "60%",
     "Spiegazione": "Prezzo sopra SMA20 ma RSI oltre 60 e candela flat, mancano i requisiti per un ingresso a basso rischio."
-  },
-  {
-    "Data/Ora": "31/12 10:02:35",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7153,
-    "Sicurezza": "65%",
-    "Spiegazione": "Asset già in portafoglio: RSI neutrale (49.39) e prezzo ancora sopra SMA_20, non ci sono condizioni di vendita."
-  },
-  {
-    "Data/Ora": "31/12 10:02:35",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 57.19,
-    "Sicurezza": "60%",
-    "Spiegazione": "RSI favorevole sopra SMA_20, ma la candela oraria (+0.09%) non supera la soglia di conferma del +0.3%."
-  },
-  {
-    "Data/Ora": "31/12 10:02:35",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1539.27,
-    "Sicurezza": "55%",
-    "Spiegazione": "RSI sopra 60 con candela leggermente negativa. Manca la spinta direzionale necessaria per giustificare un acquisto."
-  },
-  {
-    "Data/Ora": "31/12 10:02:35",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 47925.5,
-    "Sicurezza": "55%",
-    "Spiegazione": "Prezzo sopra la media ma con RSI a 63 e candela debole (-0.01%). Nessun segnale chiaro di rottura o ipervenduto."
-  },
-  {
-    "Data/Ora": "31/12 09:02:25",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7198,
-    "Sicurezza": "70%",
-    "Spiegazione": "Posizione già in portafoglio ben impostata sopra la media mobile a 20 periodi. Nessun segnale di vendita o ipercomprato estremo presente."
-  },
-  {
-    "Data/Ora": "31/12 09:02:25",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 57.34,
-    "Sicurezza": "55%",
-    "Spiegazione": "Sebbene l'RSI sia in zona favorevole (55.92), la candela non mostra forza impulsiva (-0.05%). Attendere una rottura chiara con espansione di volatilità."
-  },
-  {
-    "Data/Ora": "31/12 09:02:25",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1544.63,
-    "Sicurezza": "60%",
-    "Spiegazione": "Momentum debole con variazione oraria negativa (-0.02%) e RSI elevato a 67.09. Mancano i presupposti tecnici per un acquisto a basso rischio."
-  },
-  {
-    "Data/Ora": "31/12 09:02:25",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 48144.8,
-    "Sicurezza": "60%",
-    "Spiegazione": "Il prezzo si trova sopra la SMA 20 ma la candela è quasi piatta (+0.02%) e l'RSI a 67.40 si avvicina all'ipercomprato, sconsigliando ingressi tardivi."
   }
 ]
