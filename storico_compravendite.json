@@ -1,5 +1,69 @@
 [
   {
+    "Data/Ora": "02/01 14:02:56",
+    "Moneta": "AVAX",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 5.0,
+    "Sicurezza": "80%",
+    "Spiegazione": "RSI a 29.27 vicino ma ancora superiore alla soglia di sicurezza estrema di 28; prevale la cautela sul trend primario ribassista."
+  },
+  {
+    "Data/Ora": "02/01 14:02:56",
+    "Moneta": "DOT",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.4726,
+    "Sicurezza": "80%",
+    "Spiegazione": "Distanza negativa da SMA 20 e trend 4h negativo sconsigliano l'apertura di posizioni rialziste."
+  },
+  {
+    "Data/Ora": "02/01 14:02:56",
+    "Moneta": "LINK",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 6.6931,
+    "Sicurezza": "85%",
+    "Spiegazione": "Trend ribassista su 4h; pur con RSI vicino a 31, non sussistono le condizioni di sicurezza per comprare."
+  },
+  {
+    "Data/Ora": "02/01 14:02:56",
+    "Moneta": "ADA",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.1128,
+    "Sicurezza": "80%",
+    "Spiegazione": "Struttura 4h debole ma prezzo ancora sopra la banda inferiore, si rimane in attesa senza forzare uscite o entrate."
+  },
+  {
+    "Data/Ora": "02/01 14:02:56",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.6832,
+    "Sicurezza": "80%",
+    "Spiegazione": "Moneta in portafoglio con oscillazioni compresse all'interno delle bande di Bollinger, nessun segnale di vendita scattato."
+  },
+  {
+    "Data/Ora": "02/01 14:02:56",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 54.53,
+    "Sicurezza": "80%",
+    "Spiegazione": "Trend 4h discendente e assenza di pattern di inversione affidabili: si evita l'ingresso per proteggere il capitale."
+  },
+  {
+    "Data/Ora": "02/01 14:02:56",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1447.2,
+    "Sicurezza": "85%",
+    "Spiegazione": "Prezzo sotto SMA 20 in quadro 4h ribassista; l'RSI a 32.58 non raggiunge l'ipervenduto critico richiesto per intervenire."
+  },
+  {
+    "Data/Ora": "02/01 14:02:56",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 44528.9,
+    "Sicurezza": "85%",
+    "Spiegazione": "Trend 4h ribassista e RSI non sufficientemente estremo (<28) per nuovi acquisti. In portafoglio si mantiene monitorando il supporto."
+  },
+  {
     "Data/Ora": "02/01 13:03:07",
     "Moneta": "AVAX",
     "Azione": "ATTENDI",
@@ -1534,69 +1598,5 @@
     "Prezzo (€)": 47028.3,
     "Sicurezza": "85%",
     "Spiegazione": "Prezzo sotto la media mobile e RSI neutrale in candela negativa: mancano i presupposti sia di ipervenduto che di breakout."
-  },
-  {
-    "Data/Ora": "31/12 22:02:09",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7034,
-    "Sicurezza": "60%",
-    "Spiegazione": "Asset in portafoglio: nessun eccesso di ipercomprato né rotture ribassiste violente. Si mantiene la posizione."
-  },
-  {
-    "Data/Ora": "31/12 22:02:09",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 56.86,
-    "Sicurezza": "50%",
-    "Spiegazione": "Volatilità ridotta e candela oraria piatta all'interno delle bande di Bollinger. Nessuna opportunità ad alta probabilità."
-  },
-  {
-    "Data/Ora": "31/12 22:02:09",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1515.94,
-    "Sicurezza": "50%",
-    "Spiegazione": "Movimento debole e privo di momentum sotto la media mobile. Situazione neutrale che impone attesa."
-  },
-  {
-    "Data/Ora": "31/12 22:02:09",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46919.1,
-    "Sicurezza": "50%",
-    "Spiegazione": "Prezzo sotto la SMA a 20 periodi e oscillatori neutrali. Non ci sono segnali di breakout o ipervenduto."
-  },
-  {
-    "Data/Ora": "31/12 21:02:04",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7016,
-    "Sicurezza": "75%",
-    "Spiegazione": "Asset già in portafoglio; non emergono eccessi di ipercomprato né rotture critiche del supporto inferiore, si mantiene la posizione."
-  },
-  {
-    "Data/Ora": "31/12 21:02:04",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 56.48,
-    "Sicurezza": "70%",
-    "Spiegazione": "Trend debole e compresso all'interno delle bande di Bollinger, non ci sono catalizzatori per giustificare l'apertura del trade."
-  },
-  {
-    "Data/Ora": "31/12 21:02:04",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1506.37,
-    "Sicurezza": "70%",
-    "Spiegazione": "Movimento laterale sotto la media a 20 periodi e lontano da estremi di ipervenduto: nessun segnale di acquisto valido."
-  },
-  {
-    "Data/Ora": "31/12 21:02:04",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46732.2,
-    "Sicurezza": "70%",
-    "Spiegazione": "Prezzo sotto la SMA 20 con RSI neutrale a 42.81: mancano le condizioni tecniche per un ingresso ad alta probabilità."
   }
 ]
