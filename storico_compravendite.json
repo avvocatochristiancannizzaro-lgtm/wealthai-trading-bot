@@ -1,5 +1,69 @@
 [
   {
+    "Data/Ora": "02/01 12:02:55",
+    "Moneta": "AVAX",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 5.03,
+    "Sicurezza": "55%",
+    "Spiegazione": "RSI vicino all'ipervenduto ma trend superiore saldamente negativo. Si attende un setup più favorevole."
+  },
+  {
+    "Data/Ora": "02/01 12:02:55",
+    "Moneta": "DOT",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.4732,
+    "Sicurezza": "55%",
+    "Spiegazione": "Filtro 4h ribassista attivo e condizioni di acquisto non soddisfatte; priorità assoluta alla tutela della liquidità."
+  },
+  {
+    "Data/Ora": "02/01 12:02:55",
+    "Moneta": "LINK",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 6.7335,
+    "Sicurezza": "55%",
+    "Spiegazione": "Trend 4h discendente e assenza di pattern d'inversione affidabili. Si resta alla finestra."
+  },
+  {
+    "Data/Ora": "02/01 12:02:55",
+    "Moneta": "ADA",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.1119,
+    "Sicurezza": "65%",
+    "Spiegazione": "RSI in ipervenduto a 25.97 con lieve tenuta; essendo già in portafoglio, si attende il rimbalzo tecnico senza vendere."
+  },
+  {
+    "Data/Ora": "02/01 12:02:55",
+    "Moneta": "XRP",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 0.6845,
+    "Sicurezza": "60%",
+    "Spiegazione": "In portafoglio con movimento laterale debole sopra la banda inferiore. Si attende senza incrementare né liquidare."
+  },
+  {
+    "Data/Ora": "02/01 12:02:55",
+    "Moneta": "SOL",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 54.69,
+    "Sicurezza": "55%",
+    "Spiegazione": "Trend 4h ribassista e RSI a 35.8 non sufficientemente scarico per giustificare un acquisto contro-trend."
+  },
+  {
+    "Data/Ora": "02/01 12:02:55",
+    "Moneta": "ETH",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 1453.13,
+    "Sicurezza": "60%",
+    "Spiegazione": "Prezzo sotto la SMA20 in trend 4h debole, ma senza violazioni del supporto inferiore. Nessun motivo di vendita forzata."
+  },
+  {
+    "Data/Ora": "02/01 12:02:55",
+    "Moneta": "BTC",
+    "Azione": "ATTENDI",
+    "Prezzo (€)": 44725.1,
+    "Sicurezza": "60%",
+    "Spiegazione": "Trend 4h ribassista ma supporto Bollinger inferiore ancora intatto. Si mantiene la posizione in portafoglio attendendo stabilizzazione."
+  },
+  {
     "Data/Ora": "02/01 11:03:00",
     "Moneta": "AVAX",
     "Azione": "ATTENDI",
@@ -1534,69 +1598,5 @@
     "Prezzo (€)": 46591.0,
     "Sicurezza": "85%",
     "Spiegazione": "Prezzo sotto la SMA 20 con RSI a 40; mancano segnali confermati sia di ipervenduto che di forza per giustificare un ingresso."
-  },
-  {
-    "Data/Ora": "31/12 18:22:53",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.7016,
-    "Sicurezza": "80%",
-    "Spiegazione": "La posizione in portafoglio tiene sopra la banda inferiore con candela verde; si mantiene l'asset."
-  },
-  {
-    "Data/Ora": "31/12 18:22:53",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 56.27,
-    "Sicurezza": "85%",
-    "Spiegazione": "Fase interlocutoria con oscillatore RSI a 42. Conviene attendere una rottura o un rimbalzo solido."
-  },
-  {
-    "Data/Ora": "31/12 18:22:53",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1500.26,
-    "Sicurezza": "85%",
-    "Spiegazione": "Il trend orario rimane debole sotto la media a 20 periodi senza segnali di ipervenduto marcato."
-  },
-  {
-    "Data/Ora": "31/12 18:22:53",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46596.8,
-    "Sicurezza": "85%",
-    "Spiegazione": "Prezzo sotto la SMA 20 e RSI neutro-basso a 40. Non ci sono condizioni confermate di ingresso."
-  },
-  {
-    "Data/Ora": "31/12 18:02:26",
-    "Moneta": "XRP",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 0.6994,
-    "Sicurezza": "70%",
-    "Spiegazione": "Asset in portafoglio che tiene il supporto della banda inferiore con candela positiva; non sussistono condizioni di vendita."
-  },
-  {
-    "Data/Ora": "31/12 18:02:26",
-    "Moneta": "SOL",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 56.34,
-    "Sicurezza": "60%",
-    "Spiegazione": "Fase laterale debole sotto la media a 20 periodi senza momentum chiaro; prioritario proteggere il capitale."
-  },
-  {
-    "Data/Ora": "31/12 18:02:26",
-    "Moneta": "ETH",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 1500.38,
-    "Sicurezza": "65%",
-    "Spiegazione": "Quotazione vicina alla banda inferiore di Bollinger ma RSI a 40 non evidenzia ipervenduto sufficiente per entrare."
-  },
-  {
-    "Data/Ora": "31/12 18:02:26",
-    "Moneta": "BTC",
-    "Azione": "ATTENDI",
-    "Prezzo (€)": 46593.7,
-    "Sicurezza": "65%",
-    "Spiegazione": "Prezzo sotto la SMA a 20 periodi e RSI neutrale a 40; mancano conferme rialziste o segnali di ipervenduto estremo."
   }
 ]
